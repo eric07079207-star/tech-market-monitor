@@ -10,6 +10,11 @@ on:
     # Generate one AI summary daily at 07:00 Asia/Taipei.
     - cron: "0 23 * * *"
   workflow_dispatch:
+    inputs:
+      refresh_only:
+        description: Refresh data without retraining LSTM models
+        type: boolean
+        default: false
 
 concurrency:
   group: tech-market-monitor-cache-writer
@@ -42,15 +47,15 @@ jobs:
         run: python scripts/update_data.py
 
       - name: Install LSTM dependencies
-        if: github.event.schedule == '0 23 * * *' || github.event_name == 'workflow_dispatch'
+        if: github.event.schedule == '0 23 * * *' || (github.event_name == 'workflow_dispatch' && inputs.refresh_only != true)
         run: pip install "torch>=2.3"
 
       - name: Train LSTM model
-        if: github.event.schedule == '0 23 * * *' || github.event_name == 'workflow_dispatch'
+        if: github.event.schedule == '0 23 * * *' || (github.event_name == 'workflow_dispatch' && inputs.refresh_only != true)
         run: python scripts/train_lstm.py
 
       - name: Train TSLA specialist LSTM model
-        if: github.event.schedule == '0 23 * * *' || github.event_name == 'workflow_dispatch'
+        if: github.event.schedule == '0 23 * * *' || (github.event_name == 'workflow_dispatch' && inputs.refresh_only != true)
         env:
           LSTM_ARTIFACT_SUBDIR: tsla_specialist
         run: python scripts/train_lstm.py --symbols TSLA

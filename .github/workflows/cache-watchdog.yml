@@ -1,0 +1,26 @@
+name: Check market cache freshness
+
+on:
+  schedule:
+    # Three hours after each regular six-hour refresh window.
+    - cron: "15 3,9,15,21 * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  check-cache:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check cache timestamp
+        id: freshness
+        run: python scripts/check_refresh_freshness.py >> "$GITHUB_OUTPUT"
+      - name: Dispatch lightweight recovery refresh
+        if: steps.freshness.outputs.should_refresh == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run update-data.yml --ref main -f refresh_only=true
