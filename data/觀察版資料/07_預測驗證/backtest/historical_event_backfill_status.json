@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-01T08:42:10+00:00",
+  "updated_at_utc": "2026-12-02T15:17:26+00:00",
   "provider": "Google News RSS; GDELT DOC 2.0 fallback",
   "provider_coverage_start": "2006-01-01T00:00:00+00:00",
   "processed_sample_ids": [
@@ -229,6 +229,7 @@
     "HIST-20221007",
     "HIST-20221010",
     "HIST-20221014",
+    "HIST-20221017",
     "HIST-20221018",
     "HIST-20221019",
     "HIST-20221020",
@@ -255,6 +256,7 @@
     "HIST-20221122",
     "HIST-20221125",
     "HIST-20221128",
+    "HIST-20221129",
     "HIST-20221130",
     "HIST-20221201",
     "HIST-20221202",
@@ -263,6 +265,7 @@
     "HIST-20221220",
     "HIST-20221222",
     "HIST-20221223",
+    "HIST-20221228",
     "HIST-20221229",
     "HIST-20221230",
     "HIST-20230103",
@@ -293,6 +296,9 @@
     "HIST-20231019",
     "HIST-20231026",
     "HIST-20231027",
+    "HIST-20231127",
+    "HIST-20231213",
+    "HIST-20231220",
     "HIST-20240112",
     "HIST-20240116",
     "HIST-20240131",
@@ -323,6 +329,7 @@
     "HIST-20240718",
     "HIST-20240719",
     "HIST-20240722",
+    "HIST-20240724",
     "HIST-20240729",
     "HIST-20240730",
     "HIST-20240826",
@@ -331,6 +338,7 @@
     "HIST-20240903",
     "HIST-20240905",
     "HIST-20240906",
+    "HIST-20240909",
     "HIST-20240917",
     "HIST-20240918",
     "HIST-20240924",
@@ -453,6 +461,7 @@
     "HIST-20260406",
     "HIST-20260408",
     "HIST-20260409",
+    "HIST-20260410",
     "HIST-20260414",
     "HIST-20260416",
     "HIST-20260417",
@@ -771,6 +780,7 @@
     "HIST-20221007",
     "HIST-20221010",
     "HIST-20221014",
+    "HIST-20221017",
     "HIST-20221018",
     "HIST-20221019",
     "HIST-20221020",
@@ -797,6 +807,7 @@
     "HIST-20221122",
     "HIST-20221125",
     "HIST-20221128",
+    "HIST-20221129",
     "HIST-20221130",
     "HIST-20221201",
     "HIST-20221202",
@@ -805,6 +816,7 @@
     "HIST-20221220",
     "HIST-20221222",
     "HIST-20221223",
+    "HIST-20221228",
     "HIST-20221229",
     "HIST-20221230",
     "HIST-20230103",
@@ -835,6 +847,9 @@
     "HIST-20231019",
     "HIST-20231026",
     "HIST-20231027",
+    "HIST-20231127",
+    "HIST-20231213",
+    "HIST-20231220",
     "HIST-20240112",
     "HIST-20240116",
     "HIST-20240131",
@@ -865,6 +880,7 @@
     "HIST-20240718",
     "HIST-20240719",
     "HIST-20240722",
+    "HIST-20240724",
     "HIST-20240729",
     "HIST-20240730",
     "HIST-20240826",
@@ -873,6 +889,7 @@
     "HIST-20240903",
     "HIST-20240905",
     "HIST-20240906",
+    "HIST-20240909",
     "HIST-20240917",
     "HIST-20240918",
     "HIST-20240924",
@@ -995,6 +1012,7 @@
     "HIST-20260406",
     "HIST-20260408",
     "HIST-20260409",
+    "HIST-20260410",
     "HIST-20260414",
     "HIST-20260416",
     "HIST-20260417",
@@ -1086,18 +1104,26 @@
     "HIST-20261022",
     "HIST-20261023"
   ],
-  "processed_sample_windows": 540,
+  "processed_sample_windows": 549,
   "eligible_sample_windows": 500,
-  "article_rows": 22762,
+  "article_rows": 23144,
   "attempted_this_run": 12,
-  "articles_added_this_run": 523,
+  "articles_added_this_run": 352,
   "failures_this_run": [
     {
+      "sample_id": "HIST-20261030",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Asec.gov%20OR%20site%3Afederalreserve.gov%20OR%20site%3Abls.gov%20OR%20site%3Abea.gov%20OR%20site%3Aapple.com%20OR%20site%3Amicrosoft.com%20OR%20site%3Anvidia.com%20OR%20site%3Aamd.com%20OR%20site%3Atesla.com%"
+    },
+    {
+      "sample_id": "HIST-20240105",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Asec.gov%20OR%20site%3Afederalreserve.gov%20OR%20site%3Abls.gov%20OR%20site%3Abea.gov%20OR%20site%3Aapple.com%20OR%20site%3Amicrosoft.com%20OR%20site%3Anvidia.com%20OR%20site%3Aamd.com%20OR%20site%3Atesla.com%"
+    },
+    {
       "sample_id": "HIST-20241002",
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28NASDAQ%20OR%20%22stock%20market%22%20OR%20%22Federal%20Reserve%22%20OR%20inflation%20OR%20earnings%20OR%20tariff%20OR%20semiconductor%29%20after%3A2024-09-29%20before%3A2024-10-03&hl=en-US&gl=US&ceid=US:en"
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Asec.gov%20OR%20site%3Afederalreserve.gov%20OR%20site%3Abls.gov%20OR%20site%3Abea.gov%20OR%20site%3Aapple.com%20OR%20site%3Amicrosoft.com%20OR%20site%3Anvidia.com%20OR%20site%3Aamd.com%20OR%20site%3Atesla.com%"
     }
   ],
   "complete": true,
   "note": "Google 歷史索引不保證完整；僅保留當日以前、可追溯來源且通過跨出版者確認的事件。",
-  "official_event_rows": 3119
+  "official_event_rows": 3152
 }
