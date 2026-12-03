@@ -4,11 +4,11 @@
   "challenger": {
     "status": "usable",
     "rows": 799,
-    "accuracy": 0.49687108886107634,
-    "balanced_accuracy": 0.5152995652995653,
+    "accuracy": 0.4981226533166458,
+    "balanced_accuracy": 0.5164650664650665,
     "baseline_accuracy": 0.5369211514392991,
-    "edge_vs_baseline": -0.040050062578222745,
-    "predicted_positive_rate": 0.25156445556946183
+    "edge_vs_baseline": -0.03879849812265329,
+    "predicted_positive_rate": 0.2528160200250313
   },
   "incumbent": {
     "status": "usable",
@@ -22,7 +22,7 @@
   "promotion": {
     "promoted": false,
     "reason": "研究隔離：未經樣本外審查，不自動替換既有模型",
-    "evaluated_at_utc": "2026-12-02T18:06:17+00:00"
+    "evaluated_at_utc": "2026-12-03T22:04:24+00:00"
   },
   "promotion_rules": {
     "minimum_edge_vs_majority_baseline": 0.01,
@@ -32,14 +32,14 @@
   "threshold_calibration": {
     "objective": "robust_validation_balanced_accuracy",
     "status": "calibrated",
-    "robust_score": 0.5477293438159706,
-    "balanced_accuracy": 0.5654619758351102,
-    "accuracy": 0.5346784363177806,
-    "temporal_balanced_accuracy_mean": 0.5647065532448869,
-    "temporal_balanced_accuracy_std": 0.06922219350650377,
-    "regime_balanced_accuracy_mean": 0.5703215123705259,
-    "regime_balanced_accuracy_std": 0.0809458352318017,
-    "predicted_positive_rate": 0.4262295081967213,
+    "robust_score": 0.5470016486612796,
+    "balanced_accuracy": 0.5645095948827292,
+    "accuracy": 0.5334174022698613,
+    "temporal_balanced_accuracy_mean": 0.5637595835479172,
+    "temporal_balanced_accuracy_std": 0.0686214707368635,
+    "regime_balanced_accuracy_mean": 0.5683215123705259,
+    "regime_balanced_accuracy_std": 0.0775210570803578,
+    "predicted_positive_rate": 0.424968474148802,
     "temporal_block_count": 4,
     "regime_block_count": 5,
     "candidate_min": 0.25,
@@ -53,9 +53,9 @@
     "walk_forward_folds": [
       {
         "fold": 1,
-        "threshold": 0.5449999999999999,
+        "threshold": 0.54,
         "rows": 159,
-        "balanced_accuracy": 0.5207570207570208
+        "balanced_accuracy": 0.5216727716727717
       },
       {
         "fold": 2,
@@ -76,7 +76,7 @@
         "balanced_accuracy": 0.4548022598870056
       }
     ],
-    "walk_forward_balanced_accuracy_mean": 0.5383979643277642,
+    "walk_forward_balanced_accuracy_mean": 0.5386269020567019,
     "regime_threshold_min_rows": 60,
     "regime_thresholds": {
       "強勢反彈／轉折": 0.485,
