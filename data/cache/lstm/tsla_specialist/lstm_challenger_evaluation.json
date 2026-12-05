@@ -22,7 +22,7 @@
   "promotion": {
     "promoted": false,
     "reason": "研究隔離：未經樣本外審查，不自動替換既有模型",
-    "evaluated_at_utc": "2026-12-04T11:33:12+00:00"
+    "evaluated_at_utc": "2026-12-05T04:10:50+00:00"
   },
   "promotion_rules": {
     "minimum_edge_vs_majority_baseline": 0.01,
@@ -32,14 +32,14 @@
   "threshold_calibration": {
     "objective": "robust_validation_balanced_accuracy",
     "status": "calibrated",
-    "robust_score": 0.6083998834498835,
-    "balanced_accuracy": 0.5953525641025641,
-    "accuracy": 0.6,
-    "temporal_balanced_accuracy_mean": 0.5953525641025641,
+    "robust_score": 0.6115741026618384,
+    "balanced_accuracy": 0.5980738993710691,
+    "accuracy": 0.6039603960396039,
+    "temporal_balanced_accuracy_mean": 0.5980738993710691,
     "temporal_balanced_accuracy_std": 0.0,
-    "regime_balanced_accuracy_mean": 0.6608391608391608,
+    "regime_balanced_accuracy_mean": 0.6658249158249159,
     "regime_balanced_accuracy_std": 0.0,
-    "predicted_positive_rate": 0.38,
+    "predicted_positive_rate": 0.37623762376237624,
     "temporal_block_count": 0,
     "regime_block_count": 1,
     "candidate_min": 0.25,
@@ -67,10 +67,10 @@
         "fold": 4,
         "threshold": 0.505,
         "rows": 20,
-        "balanced_accuracy": 0.6309523809523809
+        "balanced_accuracy": 0.7142857142857143
       }
     ],
-    "walk_forward_balanced_accuracy_mean": 0.5588023088023087,
+    "walk_forward_balanced_accuracy_mean": 0.5865800865800866,
     "regime_threshold_min_rows": 60,
     "regime_thresholds": {},
     "regime_threshold_details": {}
