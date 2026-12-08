@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-08T08:01:34+00:00",
+  "generated_at_utc": "2026-12-08T17:44:36+00:00",
   "candidate_samples": 500,
-  "qualified_samples": 288,
+  "qualified_samples": 285,
   "regimes": [
     {
       "market_regime": "高波動／壓力",
       "candidate_samples": 100,
-      "qualified_samples": 58,
+      "qualified_samples": 55,
       "diagnostic_target": 30,
       "weight_target": 50,
       "diagnostic_completion_pct": 100.0,
@@ -56,17 +56,17 @@
   ],
   "sources": {
     "unique_source_count": 1706,
-    "official_article_ratio": 0.6046,
-    "official_event_evidence_count": 3359,
+    "official_article_ratio": 0.6047,
+    "official_event_evidence_count": 3369,
     "confirmed_cluster_count": 1508,
-    "cross_source_confirmation_ratio": 0.2932,
+    "cross_source_confirmation_ratio": 0.2915,
     "top_source_domain": "sec.gov",
-    "top_source_ratio": 0.2215
+    "top_source_ratio": 0.2218
   },
   "missing_reasons": [
     {
       "reason": "缺少跨來源新聞或官方事件",
-      "sample_count": 97
+      "sample_count": 100
     },
     {
       "reason": "缺少後續市場反應",
@@ -74,7 +74,7 @@
     },
     {
       "reason": "基本面：早於至少六家公司可同時比較的 SEC XBRL 起點 2012-07-31，不再等待",
-      "sample_count": 139
+      "sample_count": 140
     },
     {
       "reason": "基本面：僅 5/8 家具備營收與營運現金流",
