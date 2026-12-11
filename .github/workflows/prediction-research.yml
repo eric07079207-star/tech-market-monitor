@@ -1,6 +1,10 @@
 name: Prediction research and shadow monitoring
 
 on:
+  workflow_run:
+    workflows: ["Update market data"]
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
     inputs:
       mode:
@@ -22,6 +26,7 @@ permissions:
 
 jobs:
   research:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 35
     steps:

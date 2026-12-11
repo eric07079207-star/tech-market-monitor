@@ -8,6 +8,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+import exchange_calendars as xcals
 
 from .config import ALL_TICKERS, STOCK_TICKERS
 from .data import PRICE_CACHE, cache_path
@@ -303,13 +304,16 @@ def build_lstm_monitor_feature_table(
         current_date = pd.to_datetime(current["date"], utc=True)
         if seq is None or pd.isna(current.get("close")):
             continue
-        target_date = current_date + pd.offsets.BDay(target_horizon_days)
+        calendar = xcals.get_calendar("XNYS")
+        session = calendar.date_to_session(current_date.date(), direction="previous")
+        target_date = pd.Timestamp(calendar.session_offset(session, target_horizon_days))
+        target_date = target_date.tz_localize("UTC") if target_date.tzinfo is None else target_date.tz_convert("UTC")
         rows.append(
             {
                 "symbol": str(symbol),
                 "prediction_date": current_date,
                 "target_date": target_date,
-                "target_date_type": "estimated",
+                "target_date_type": "exchange_calendar",
                 "horizon_days": int(target_horizon_days),
                 "sequence_length": int(sequence_length),
                 "current_close": float(current["close"]),
@@ -679,12 +683,7 @@ def prediction_confidence(probability: float, sample_count: int) -> tuple[float 
     if not np.isfinite(probability):
         return None, "低信心"
     distance = abs(float(probability) - 0.5) * 2
-    if sample_count < 50 or distance < 0.16:
-        level = "低信心"
-    elif sample_count < 100 or distance < 0.30:
-        level = "中信心"
-    else:
-        level = "高信心"
+    level = "未校準（非勝率）"
     return float(distance), level
 
 

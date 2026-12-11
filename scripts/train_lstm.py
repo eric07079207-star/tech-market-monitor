@@ -237,6 +237,14 @@ def main() -> None:
     )
     monitor_features.to_parquet(LSTM_MONITOR_FEATURE_CACHE, index=False)
     challenger_quality = _backtest_quality(backtest)
+    from src.model_comparison import paired_comparison
+    paired = paired_comparison(
+        pd.read_parquet(LSTM_BACKTEST_CACHE) if LSTM_BACKTEST_CACHE.exists() else pd.DataFrame(),
+        backtest,
+    )
+    (LSTM_DIR / "lstm_paired_comparison.json").write_text(
+        json.dumps(paired, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
     promotion = _promotion_decision(challenger_quality, incumbent_quality)
     if not args.allow_promotion:
         promotion.update(promoted=False, reason="研究隔離：未經樣本外審查，不自動替換既有模型")
