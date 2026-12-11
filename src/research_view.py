@@ -40,6 +40,47 @@ def summary():
 
 
 def detail():
+    st.markdown("#### 前瞻方向偏差")
+    shadow_path = DIRECTORY / "shadow_predictions.parquet"
+    if shadow_path.exists():
+        shadow = pd.read_parquet(shadow_path)
+        settled = shadow.dropna(subset=["actual_return"])
+        diagnostics = []
+        for horizon, group in settled.groupby("horizon"):
+            actual = group.actual_return.gt(0)
+            predicted = group.probability.ge(group.threshold)
+            diagnostics.append({
+                "期限": int(horizon), "到期筆數": len(group),
+                "訊號日數": group.signal_date.nunique(),
+                "命中率": float(predicted.eq(actual).mean()),
+                "看多比例": float(predicted.mean()),
+                "固定看多": float(actual.mean()),
+                "固定看空": float(1 - actual.mean()),
+                "Brier": float(((group.probability - actual.astype(float)) ** 2).mean()),
+                "機率最低": float(group.probability.min()),
+                "機率最高": float(group.probability.max()),
+                "門檻最低": float(group.threshold.min()),
+                "門檻最高": float(group.threshold.max()),
+            })
+        st.dataframe(pd.DataFrame(diagnostics), hide_index=True,
+                     column_config={k: st.column_config.NumberColumn(format="percent")
+                                    for k in ["命中率", "看多比例", "固定看多", "固定看空",
+                                              "機率最低", "機率最高", "門檻最低", "門檻最高"]})
+        st.caption("固定方向基準只作同期診斷；不得依事後結果選方向。相同訊號日的股票並非獨立樣本。")
+    st.markdown("#### TSLA 新舊模型共同樣本")
+    paired_path = DIRECTORY.parent / "lstm/tsla_specialist/lstm_paired_comparison.json"
+    if paired_path.exists():
+        paired = json.loads(paired_path.read_text(encoding="utf-8"))
+        if paired.get("status") == "paired_retrospective_not_fresh_oos":
+            a, b, c = st.columns(3)
+            a.metric("共同樣本", paired["rows"])
+            b.metric("原模型命中率", f"{paired['incumbent_accuracy']:.2%}")
+            c.metric("挑戰模型命中率", f"{paired['challenger_accuracy']:.2%}")
+            st.caption("歷史共同樣本診斷，不是全新樣本外驗證；不自動升級模型。")
+        else:
+            st.warning("共同樣本比較未通過：" + str(paired.get("status")))
+    else:
+        st.info("等待下一次 TSLA 訓練產生共同樣本報告。")
     report = read_report()
     st.markdown("#### 樣本外模型比較")
     if not report:

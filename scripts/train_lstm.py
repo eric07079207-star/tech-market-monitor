@@ -277,6 +277,8 @@ def main() -> None:
                     "monitor_feature_rows": int(len(monitor_features)),
                     "prediction_date": str(incumbent_predictions.iloc[-1]["prediction_date"]),
                     "prediction_target_date": str(incumbent_predictions.iloc[-1]["target_date"]),
+                    "prediction_target_date_type": str(incumbent_predictions.iloc[-1].get("target_date_type", "unknown")),
+                    "prediction_confidence_level": "未校準（非勝率）",
                 }
             )
         save_lstm_status(incumbent_status)
