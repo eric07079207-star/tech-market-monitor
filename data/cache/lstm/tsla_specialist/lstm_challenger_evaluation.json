@@ -5,10 +5,10 @@
     "status": "usable",
     "rows": 102,
     "accuracy": 0.5686274509803921,
-    "balanced_accuracy": 0.575,
-    "baseline_accuracy": 0.5098039215686274,
-    "edge_vs_baseline": 0.05882352941176472,
-    "predicted_positive_rate": 0.17647058823529413
+    "balanced_accuracy": 0.5686274509803921,
+    "baseline_accuracy": 0.5,
+    "edge_vs_baseline": 0.06862745098039214,
+    "predicted_positive_rate": 0.16666666666666666
   },
   "incumbent": {
     "status": "usable",
@@ -22,7 +22,7 @@
   "promotion": {
     "promoted": false,
     "reason": "研究隔離：未經樣本外審查，不自動替換既有模型",
-    "evaluated_at_utc": "2026-12-11T11:59:14+00:00"
+    "evaluated_at_utc": "2026-12-12T12:12:05+00:00"
   },
   "promotion_rules": {
     "minimum_edge_vs_majority_baseline": 0.01,
@@ -32,14 +32,14 @@
   "threshold_calibration": {
     "objective": "robust_validation_balanced_accuracy",
     "status": "calibrated",
-    "robust_score": 0.6115741026618384,
-    "balanced_accuracy": 0.5980738993710691,
-    "accuracy": 0.6039603960396039,
-    "temporal_balanced_accuracy_mean": 0.5980738993710691,
+    "robust_score": 0.5723757224257224,
+    "balanced_accuracy": 0.5604395604395604,
+    "accuracy": 0.5643564356435643,
+    "temporal_balanced_accuracy_mean": 0.5604395604395604,
     "temporal_balanced_accuracy_std": 0.0,
-    "regime_balanced_accuracy_mean": 0.6658249158249159,
+    "regime_balanced_accuracy_mean": 0.6203703703703703,
     "regime_balanced_accuracy_std": 0.0,
-    "predicted_positive_rate": 0.37623762376237624,
+    "predicted_positive_rate": 0.36633663366336633,
     "temporal_block_count": 0,
     "regime_block_count": 1,
     "candidate_min": 0.25,
@@ -59,18 +59,18 @@
       },
       {
         "fold": 3,
-        "threshold": 0.48,
+        "threshold": 0.485,
         "rows": 20,
-        "balanced_accuracy": 0.5
+        "balanced_accuracy": 0.5357142857142857
       },
       {
         "fold": 4,
         "threshold": 0.505,
         "rows": 20,
-        "balanced_accuracy": 0.7142857142857143
+        "balanced_accuracy": 0.6428571428571428
       }
     ],
-    "walk_forward_balanced_accuracy_mean": 0.5865800865800866,
+    "walk_forward_balanced_accuracy_mean": 0.5746753246753246,
     "regime_threshold_min_rows": 60,
     "regime_thresholds": {},
     "regime_threshold_details": {}

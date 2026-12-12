@@ -1,0 +1,11 @@
+{
+  "status": "paired_retrospective_not_fresh_oos",
+  "rows": 761,
+  "signal_dates": 286,
+  "incumbent_accuracy": 0.4730617608409987,
+  "challenger_accuracy": 0.45466491458607095,
+  "accuracy_difference": -0.018396846254927768,
+  "challenger_up_rate": 0.2812089356110381,
+  "always_up_accuracy": 0.5532194480946123,
+  "always_down_accuracy": 0.4467805519053877
+}
