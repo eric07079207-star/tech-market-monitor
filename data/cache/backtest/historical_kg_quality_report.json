@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-11T11:55:47+00:00",
+  "generated_at_utc": "2026-12-12T02:32:36+00:00",
   "candidate_samples": 500,
-  "qualified_samples": 285,
+  "qualified_samples": 280,
   "regimes": [
     {
       "market_regime": "高波動／壓力",
       "candidate_samples": 100,
-      "qualified_samples": 60,
+      "qualified_samples": 55,
       "diagnostic_target": 30,
       "weight_target": 50,
       "diagnostic_completion_pct": 100.0,
@@ -56,17 +56,17 @@
   ],
   "sources": {
     "unique_source_count": 1800,
-    "official_article_ratio": 0.5954,
-    "official_event_evidence_count": 3434,
+    "official_article_ratio": 0.5962,
+    "official_event_evidence_count": 3492,
     "confirmed_cluster_count": 1645,
-    "cross_source_confirmation_ratio": 0.307,
+    "cross_source_confirmation_ratio": 0.3001,
     "top_source_domain": "sec.gov",
-    "top_source_ratio": 0.2135
+    "top_source_ratio": 0.215
   },
   "missing_reasons": [
     {
       "reason": "缺少跨來源新聞或官方事件",
-      "sample_count": 100
+      "sample_count": 101
     },
     {
       "reason": "缺少後續市場反應",
@@ -78,7 +78,7 @@
     },
     {
       "reason": "基本面：僅 5/8 家具備營收與營運現金流",
-      "sample_count": 32
+      "sample_count": 31
     },
     {
       "reason": "基本面：僅 4/8 家具備營收與營運現金流",
@@ -99,7 +99,7 @@
     {
       "check": "單一媒體偏重",
       "status": "正常",
-      "count": 21.4
+      "count": 21.5
     }
   ],
   "thresholds": {
