@@ -23,7 +23,7 @@
     "always_long_avg_return": 0.025592143371222554,
     "model_directional_avg_return": -0.01363005683984938,
     "leakage_rows": 0,
-    "evaluated_at_utc": "2026-12-15T00:41:15+00:00",
+    "evaluated_at_utc": "2026-12-15T15:28:21+00:00",
     "directional_return_edge_vs_always_long": -0.039222200211071936,
     "probability_calibration": [
       {
@@ -239,31 +239,31 @@
   },
   "rule_predictions": {
     "status": "可用",
-    "rows": 441,
+    "rows": 444,
     "by_horizon": [
       {
         "horizon": "20D",
-        "rows": 147,
-        "validated_rows": 127,
-        "accuracy": 0.3858267716535433,
-        "avg_return": -0.014510429091594066
+        "rows": 148,
+        "validated_rows": 128,
+        "accuracy": 0.390625,
+        "avg_return": -0.014731289040442186
       },
       {
         "horizon": "5D",
-        "rows": 147,
-        "validated_rows": 142,
-        "accuracy": 0.5774647887323944,
-        "avg_return": -0.00239040927211598
+        "rows": 148,
+        "validated_rows": 143,
+        "accuracy": 0.5804195804195804,
+        "avg_return": -0.002549021234553069
       },
       {
         "horizon": "60D",
-        "rows": 147,
-        "validated_rows": 87,
-        "accuracy": 0.40229885057471265,
-        "avg_return": -0.016625436580110838
+        "rows": 148,
+        "validated_rows": 88,
+        "accuracy": 0.3977272727272727,
+        "avg_return": -0.01809215916664857
       }
     ],
-    "evaluated_at_utc": "2026-12-15T00:41:15+00:00"
+    "evaluated_at_utc": "2026-12-15T15:28:21+00:00"
   },
   "leakage_audit": {
     "status": "可用",
