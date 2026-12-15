@@ -1,13 +1,18 @@
 {
-  "scanned_at_utc": "2026-12-15T00:42:31.221088+00:00",
+  "scanned_at_utc": "2026-12-15T16:31:07.877820+00:00",
   "source_last_date": "2026-12-14",
   "rows": 512,
   "settled": 280,
-  "waiting": [],
-  "status": "shadow_updated",
+  "waiting": [
+    "1D: cached signal 2026-12-14 is too old for a new next-open prediction",
+    "5D: cached signal 2026-12-14 is too old for a new next-open prediction",
+    "10D: cached signal 2026-12-14 is too old for a new next-open prediction",
+    "20D: cached signal 2026-12-14 is too old for a new next-open prediction"
+  ],
+  "status": "waiting_for_next_close",
   "model_status": "unproven_no_production_promotion",
   "integrity": {
-    "unfinished_or_non_session_rows_excluded": 3,
+    "unfinished_or_non_session_rows_excluded": 17,
     "last_completed_session": "2026-12-14",
     "missing_sessions_policy": "no forward-fill of prices or targets"
   },
@@ -36,7 +41,7 @@
     {
       "horizon": 1,
       "feature": "ret60",
-      "psi": 0.11337879753086497,
+      "psi": 0.11432320872198928,
       "warning": false
     },
     {
@@ -72,7 +77,7 @@
     {
       "horizon": 1,
       "feature": "volume_ratio",
-      "psi": 0.031170333195657776,
+      "psi": 0.031581440594117625,
       "warning": false
     },
     {
@@ -84,7 +89,7 @@
     {
       "horizon": 1,
       "feature": "gap",
-      "psi": 0.21238060073636178,
+      "psi": 0.2108249615493201,
       "warning": false
     },
     {
@@ -240,7 +245,7 @@
     {
       "horizon": 5,
       "feature": "ret60",
-      "psi": 0.11394030081355247,
+      "psi": 0.11493177827000256,
       "warning": false
     },
     {
@@ -276,7 +281,7 @@
     {
       "horizon": 5,
       "feature": "volume_ratio",
-      "psi": 0.03116370758423853,
+      "psi": 0.03157504490464692,
       "warning": false
     },
     {
@@ -288,7 +293,7 @@
     {
       "horizon": 5,
       "feature": "gap",
-      "psi": 0.21231950195074695,
+      "psi": 0.21076369415810467,
       "warning": false
     },
     {
@@ -474,13 +479,13 @@
     {
       "horizon": 10,
       "feature": "vol60",
-      "psi": 0.9462308514498853,
+      "psi": 0.9493612390384579,
       "warning": true
     },
     {
       "horizon": 10,
       "feature": "volume_ratio",
-      "psi": 0.03114078703184736,
+      "psi": 0.0315521251684501,
       "warning": false
     },
     {
@@ -492,7 +497,7 @@
     {
       "horizon": 10,
       "feature": "gap",
-      "psi": 0.21231928521926904,
+      "psi": 0.21076347682809782,
       "warning": false
     },
     {
@@ -684,7 +689,7 @@
     {
       "horizon": 20,
       "feature": "volume_ratio",
-      "psi": 0.029740104993941696,
+      "psi": 0.030151444780441777,
       "warning": false
     },
     {
@@ -696,7 +701,7 @@
     {
       "horizon": 20,
       "feature": "gap",
-      "psi": 0.21304146740510396,
+      "psi": 0.21148565780403553,
       "warning": false
     },
     {
