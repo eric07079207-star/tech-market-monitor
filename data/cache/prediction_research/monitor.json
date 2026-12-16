@@ -1,6 +1,6 @@
 {
-  "scanned_at_utc": "2026-12-15T19:49:43.959380+00:00",
-  "source_last_date": "2026-12-14",
+  "scanned_at_utc": "2026-12-16T01:59:45.494460+00:00",
+  "source_last_date": "2026-12-15",
   "rows": 512,
   "settled": 280,
   "waiting": [
@@ -12,8 +12,8 @@
   "status": "waiting_for_next_close",
   "model_status": "unproven_no_production_promotion",
   "integrity": {
-    "unfinished_or_non_session_rows_excluded": 17,
-    "last_completed_session": "2026-12-14",
+    "unfinished_or_non_session_rows_excluded": 3,
+    "last_completed_session": "2026-12-15",
     "missing_sessions_policy": "no forward-fill of prices or targets"
   },
   "last_research_drift_warning_count": 82,
