@@ -1,5 +1,5 @@
 {
-  "scanned_at_utc": "2026-12-16T23:50:41.571907+00:00",
+  "scanned_at_utc": "2026-12-17T03:07:22.917823+00:00",
   "source_last_date": "2026-12-16",
   "rows": 544,
   "settled": 328,
@@ -72,13 +72,13 @@
     {
       "horizon": 1,
       "feature": "volume_ratio",
-      "psi": 0.03099354011009621,
+      "psi": 0.03228656847507718,
       "warning": false
     },
     {
       "horizon": 1,
       "feature": "range",
-      "psi": 0.2896569594173404,
+      "psi": 0.2894843383739034,
       "warning": true
     },
     {
@@ -276,13 +276,13 @@
     {
       "horizon": 5,
       "feature": "volume_ratio",
-      "psi": 0.03098677474879044,
+      "psi": 0.03228145217104619,
       "warning": false
     },
     {
       "horizon": 5,
       "feature": "range",
-      "psi": 0.2896892328317763,
+      "psi": 0.2895165979760827,
       "warning": true
     },
     {
@@ -480,13 +480,13 @@
     {
       "horizon": 10,
       "feature": "volume_ratio",
-      "psi": 0.03096034511099546,
+      "psi": 0.032253484209613104,
       "warning": false
     },
     {
       "horizon": 10,
       "feature": "range",
-      "psi": 0.29016096616845677,
+      "psi": 0.28998993143319274,
       "warning": true
     },
     {
@@ -684,13 +684,13 @@
     {
       "horizon": 20,
       "feature": "volume_ratio",
-      "psi": 0.02983256862120642,
+      "psi": 0.030986702692177084,
       "warning": false
     },
     {
       "horizon": 20,
       "feature": "range",
-      "psi": 0.29123426019159343,
+      "psi": 0.29106323679953233,
       "warning": true
     },
     {
