@@ -1,5 +1,5 @@
 {
-  "scanned_at_utc": "2026-12-17T06:30:43.791617+00:00",
+  "scanned_at_utc": "2026-12-17T12:30:46.705464+00:00",
   "source_last_date": "2026-12-16",
   "rows": 544,
   "settled": 328,
@@ -7,7 +7,7 @@
   "status": "shadow_updated",
   "model_status": "unproven_no_production_promotion",
   "integrity": {
-    "unfinished_or_non_session_rows_excluded": 3,
+    "unfinished_or_non_session_rows_excluded": 4,
     "last_completed_session": "2026-12-16",
     "missing_sessions_policy": "no forward-fill of prices or targets"
   },
