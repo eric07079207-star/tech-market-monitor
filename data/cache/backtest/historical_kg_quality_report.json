@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-19T04:00:51+00:00",
+  "generated_at_utc": "2026-12-19T11:33:50+00:00",
   "candidate_samples": 500,
-  "qualified_samples": 290,
+  "qualified_samples": 291,
   "regimes": [
     {
       "market_regime": "高波動／壓力",
       "candidate_samples": 100,
-      "qualified_samples": 60,
+      "qualified_samples": 62,
       "diagnostic_target": 30,
       "weight_target": 50,
       "diagnostic_completion_pct": 100.0,
@@ -46,7 +46,7 @@
     {
       "market_regime": "正常／溫和上漲",
       "candidate_samples": 150,
-      "qualified_samples": 83,
+      "qualified_samples": 82,
       "diagnostic_target": 30,
       "weight_target": 50,
       "diagnostic_completion_pct": 100.0,
@@ -56,12 +56,12 @@
   ],
   "sources": {
     "unique_source_count": 2017,
-    "official_article_ratio": 0.5677,
-    "official_event_evidence_count": 3730,
+    "official_article_ratio": 0.5679,
+    "official_event_evidence_count": 3746,
     "confirmed_cluster_count": 1955,
-    "cross_source_confirmation_ratio": 0.3176,
+    "cross_source_confirmation_ratio": 0.3199,
     "top_source_domain": "sec.gov",
-    "top_source_ratio": 0.1977
+    "top_source_ratio": 0.1981
   },
   "missing_reasons": [
     {
@@ -78,7 +78,7 @@
     },
     {
       "reason": "基本面：僅 5/8 家具備營收與營運現金流",
-      "sample_count": 32
+      "sample_count": 30
     },
     {
       "reason": "基本面：僅 4/8 家具備營收與營運現金流",
