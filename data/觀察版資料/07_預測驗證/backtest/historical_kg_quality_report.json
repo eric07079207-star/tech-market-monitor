@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-19T20:56:23+00:00",
+  "generated_at_utc": "2026-12-19T21:38:07+00:00",
   "candidate_samples": 500,
-  "qualified_samples": 291,
+  "qualified_samples": 298,
   "regimes": [
     {
       "market_regime": "高波動／壓力",
       "candidate_samples": 100,
-      "qualified_samples": 62,
+      "qualified_samples": 66,
       "diagnostic_target": 30,
       "weight_target": 50,
       "diagnostic_completion_pct": 100.0,
@@ -46,7 +46,7 @@
     {
       "market_regime": "正常／溫和上漲",
       "candidate_samples": 150,
-      "qualified_samples": 82,
+      "qualified_samples": 85,
       "diagnostic_target": 30,
       "weight_target": 50,
       "diagnostic_completion_pct": 100.0,
@@ -55,18 +55,18 @@
     }
   ],
   "sources": {
-    "unique_source_count": 2017,
-    "official_article_ratio": 0.5679,
+    "unique_source_count": 2048,
+    "official_article_ratio": 0.5613,
     "official_event_evidence_count": 3746,
-    "confirmed_cluster_count": 1955,
-    "cross_source_confirmation_ratio": 0.3199,
+    "confirmed_cluster_count": 1998,
+    "cross_source_confirmation_ratio": 0.3252,
     "top_source_domain": "sec.gov",
-    "top_source_ratio": 0.1981
+    "top_source_ratio": 0.195
   },
   "missing_reasons": [
     {
       "reason": "缺少跨來源新聞或官方事件",
-      "sample_count": 88
+      "sample_count": 81
     },
     {
       "reason": "缺少後續市場反應",
@@ -99,7 +99,7 @@
     {
       "check": "單一媒體偏重",
       "status": "正常",
-      "count": 19.8
+      "count": 19.5
     }
   ],
   "thresholds": {
