@@ -12394,1073 +12394,1049 @@ date,series,label,value,source,provider_series
 2026-12-16,DGS2,US 2Y Yield,4.71,US Treasury,BC_2YEAR
 2026-12-17,DGS2,US 2Y Yield,4.81,US Treasury,BC_2YEAR
 2026-12-18,DGS2,US 2Y Yield,4.81,US Treasury,BC_2YEAR
-2006-06-24,ICSA,US Initial Jobless Claims,304172.0,DOL,eta539_c3_aggregate
-2006-07-01,ICSA,US Initial Jobless Claims,417572.0,DOL,eta539_c3_aggregate
-2006-07-08,ICSA,US Initial Jobless Claims,376890.0,DOL,eta539_c3_aggregate
-2006-07-15,ICSA,US Initial Jobless Claims,288547.0,DOL,eta539_c3_aggregate
-2006-07-22,ICSA,US Initial Jobless Claims,259728.0,DOL,eta539_c3_aggregate
-2006-07-29,ICSA,US Initial Jobless Claims,274988.0,DOL,eta539_c3_aggregate
-2006-08-05,ICSA,US Initial Jobless Claims,255785.0,DOL,eta539_c3_aggregate
-2006-08-12,ICSA,US Initial Jobless Claims,251909.0,DOL,eta539_c3_aggregate
-2006-08-19,ICSA,US Initial Jobless Claims,250761.0,DOL,eta539_c3_aggregate
-2006-08-26,ICSA,US Initial Jobless Claims,259260.0,DOL,eta539_c3_aggregate
-2006-09-02,ICSA,US Initial Jobless Claims,239779.0,DOL,eta539_c3_aggregate
-2006-09-09,ICSA,US Initial Jobless Claims,266199.0,DOL,eta539_c3_aggregate
-2006-09-16,ICSA,US Initial Jobless Claims,261089.0,DOL,eta539_c3_aggregate
-2006-09-23,ICSA,US Initial Jobless Claims,248884.0,DOL,eta539_c3_aggregate
-2006-09-30,ICSA,US Initial Jobless Claims,307102.0,DOL,eta539_c3_aggregate
-2006-10-07,ICSA,US Initial Jobless Claims,271318.0,DOL,eta539_c3_aggregate
-2006-10-14,ICSA,US Initial Jobless Claims,290926.0,DOL,eta539_c3_aggregate
-2006-10-21,ICSA,US Initial Jobless Claims,300644.0,DOL,eta539_c3_aggregate
-2006-10-28,ICSA,US Initial Jobless Claims,326173.0,DOL,eta539_c3_aggregate
-2006-11-04,ICSA,US Initial Jobless Claims,285815.0,DOL,eta539_c3_aggregate
-2006-11-11,ICSA,US Initial Jobless Claims,367466.0,DOL,eta539_c3_aggregate
-2006-11-18,ICSA,US Initial Jobless Claims,323123.0,DOL,eta539_c3_aggregate
-2006-11-25,ICSA,US Initial Jobless Claims,448492.0,DOL,eta539_c3_aggregate
-2006-12-02,ICSA,US Initial Jobless Claims,383451.0,DOL,eta539_c3_aggregate
-2006-12-09,ICSA,US Initial Jobless Claims,360979.0,DOL,eta539_c3_aggregate
-2006-12-16,ICSA,US Initial Jobless Claims,424629.0,DOL,eta539_c3_aggregate
-2006-12-23,ICSA,US Initial Jobless Claims,499555.0,DOL,eta539_c3_aggregate
-2006-12-30,ICSA,US Initial Jobless Claims,505176.0,DOL,eta539_c3_aggregate
-2007-01-06,ICSA,US Initial Jobless Claims,506080.0,DOL,eta539_c3_aggregate
-2007-01-13,ICSA,US Initial Jobless Claims,366868.0,DOL,eta539_c3_aggregate
-2007-01-20,ICSA,US Initial Jobless Claims,359341.0,DOL,eta539_c3_aggregate
-2007-01-27,ICSA,US Initial Jobless Claims,338452.0,DOL,eta539_c3_aggregate
-2007-02-03,ICSA,US Initial Jobless Claims,362530.0,DOL,eta539_c3_aggregate
-2007-02-10,ICSA,US Initial Jobless Claims,305458.0,DOL,eta539_c3_aggregate
-2007-02-17,ICSA,US Initial Jobless Claims,298348.0,DOL,eta539_c3_aggregate
-2007-02-24,ICSA,US Initial Jobless Claims,319382.0,DOL,eta539_c3_aggregate
-2007-03-03,ICSA,US Initial Jobless Claims,298342.0,DOL,eta539_c3_aggregate
-2007-03-10,ICSA,US Initial Jobless Claims,276631.0,DOL,eta539_c3_aggregate
-2007-03-17,ICSA,US Initial Jobless Claims,272839.0,DOL,eta539_c3_aggregate
-2007-03-24,ICSA,US Initial Jobless Claims,267863.0,DOL,eta539_c3_aggregate
-2007-03-31,ICSA,US Initial Jobless Claims,327793.0,DOL,eta539_c3_aggregate
-2007-04-07,ICSA,US Initial Jobless Claims,317432.0,DOL,eta539_c3_aggregate
-2007-04-14,ICSA,US Initial Jobless Claims,303490.0,DOL,eta539_c3_aggregate
-2007-04-21,ICSA,US Initial Jobless Claims,267259.0,DOL,eta539_c3_aggregate
-2007-04-28,ICSA,US Initial Jobless Claims,274408.0,DOL,eta539_c3_aggregate
-2007-05-05,ICSA,US Initial Jobless Claims,258169.0,DOL,eta539_c3_aggregate
-2007-05-12,ICSA,US Initial Jobless Claims,269961.0,DOL,eta539_c3_aggregate
-2007-05-19,ICSA,US Initial Jobless Claims,272976.0,DOL,eta539_c3_aggregate
-2007-05-26,ICSA,US Initial Jobless Claims,262810.0,DOL,eta539_c3_aggregate
-2007-06-02,ICSA,US Initial Jobless Claims,301608.0,DOL,eta539_c3_aggregate
-2007-06-09,ICSA,US Initial Jobless Claims,290457.0,DOL,eta539_c3_aggregate
-2007-06-16,ICSA,US Initial Jobless Claims,291839.0,DOL,eta539_c3_aggregate
-2007-06-23,ICSA,US Initial Jobless Claims,299956.0,DOL,eta539_c3_aggregate
-2007-06-30,ICSA,US Initial Jobless Claims,416692.0,DOL,eta539_c3_aggregate
-2007-07-07,ICSA,US Initial Jobless Claims,383478.0,DOL,eta539_c3_aggregate
-2007-07-14,ICSA,US Initial Jobless Claims,297892.0,DOL,eta539_c3_aggregate
-2007-07-21,ICSA,US Initial Jobless Claims,256842.0,DOL,eta539_c3_aggregate
-2007-07-28,ICSA,US Initial Jobless Claims,270047.0,DOL,eta539_c3_aggregate
-2007-08-04,ICSA,US Initial Jobless Claims,265915.0,DOL,eta539_c3_aggregate
-2007-08-11,ICSA,US Initial Jobless Claims,256653.0,DOL,eta539_c3_aggregate
-2007-08-18,ICSA,US Initial Jobless Claims,265055.0,DOL,eta539_c3_aggregate
-2007-08-25,ICSA,US Initial Jobless Claims,257057.0,DOL,eta539_c3_aggregate
-2007-09-01,ICSA,US Initial Jobless Claims,245252.0,DOL,eta539_c3_aggregate
-2007-09-08,ICSA,US Initial Jobless Claims,261614.0,DOL,eta539_c3_aggregate
-2007-09-15,ICSA,US Initial Jobless Claims,247035.0,DOL,eta539_c3_aggregate
-2007-09-22,ICSA,US Initial Jobless Claims,254993.0,DOL,eta539_c3_aggregate
-2007-09-29,ICSA,US Initial Jobless Claims,297872.0,DOL,eta539_c3_aggregate
-2007-10-06,ICSA,US Initial Jobless Claims,306098.0,DOL,eta539_c3_aggregate
-2007-10-13,ICSA,US Initial Jobless Claims,307163.0,DOL,eta539_c3_aggregate
-2007-10-20,ICSA,US Initial Jobless Claims,301828.0,DOL,eta539_c3_aggregate
-2007-10-27,ICSA,US Initial Jobless Claims,325290.0,DOL,eta539_c3_aggregate
-2007-11-03,ICSA,US Initial Jobless Claims,351373.0,DOL,eta539_c3_aggregate
-2007-11-10,ICSA,US Initial Jobless Claims,322641.0,DOL,eta539_c3_aggregate
-2007-11-17,ICSA,US Initial Jobless Claims,323676.0,DOL,eta539_c3_aggregate
-2007-11-24,ICSA,US Initial Jobless Claims,462180.0,DOL,eta539_c3_aggregate
-2007-12-01,ICSA,US Initial Jobless Claims,422519.0,DOL,eta539_c3_aggregate
-2007-12-08,ICSA,US Initial Jobless Claims,392356.0,DOL,eta539_c3_aggregate
-2007-12-15,ICSA,US Initial Jobless Claims,454456.0,DOL,eta539_c3_aggregate
-2007-12-22,ICSA,US Initial Jobless Claims,507521.0,DOL,eta539_c3_aggregate
-2007-12-29,ICSA,US Initial Jobless Claims,521729.0,DOL,eta539_c3_aggregate
-2008-01-05,ICSA,US Initial Jobless Claims,547232.0,DOL,eta539_c3_aggregate
-2008-01-12,ICSA,US Initial Jobless Claims,414896.0,DOL,eta539_c3_aggregate
-2008-01-19,ICSA,US Initial Jobless Claims,368918.0,DOL,eta539_c3_aggregate
-2008-01-26,ICSA,US Initial Jobless Claims,379528.0,DOL,eta539_c3_aggregate
-2008-02-02,ICSA,US Initial Jobless Claims,376993.0,DOL,eta539_c3_aggregate
-2008-02-09,ICSA,US Initial Jobless Claims,325256.0,DOL,eta539_c3_aggregate
-2008-02-16,ICSA,US Initial Jobless Claims,329419.0,DOL,eta539_c3_aggregate
-2008-02-23,ICSA,US Initial Jobless Claims,344176.0,DOL,eta539_c3_aggregate
-2008-03-01,ICSA,US Initial Jobless Claims,340695.0,DOL,eta539_c3_aggregate
-2008-03-08,ICSA,US Initial Jobless Claims,335223.0,DOL,eta539_c3_aggregate
-2008-03-15,ICSA,US Initial Jobless Claims,315198.0,DOL,eta539_c3_aggregate
-2008-03-22,ICSA,US Initial Jobless Claims,340224.0,DOL,eta539_c3_aggregate
-2008-03-29,ICSA,US Initial Jobless Claims,356220.0,DOL,eta539_c3_aggregate
-2008-04-05,ICSA,US Initial Jobless Claims,370111.0,DOL,eta539_c3_aggregate
-2008-04-12,ICSA,US Initial Jobless Claims,327392.0,DOL,eta539_c3_aggregate
-2008-04-19,ICSA,US Initial Jobless Claims,337092.0,DOL,eta539_c3_aggregate
-2008-04-26,ICSA,US Initial Jobless Claims,334715.0,DOL,eta539_c3_aggregate
-2008-05-03,ICSA,US Initial Jobless Claims,324718.0,DOL,eta539_c3_aggregate
-2008-05-10,ICSA,US Initial Jobless Claims,319191.0,DOL,eta539_c3_aggregate
-2008-05-17,ICSA,US Initial Jobless Claims,326005.0,DOL,eta539_c3_aggregate
-2008-05-24,ICSA,US Initial Jobless Claims,300323.0,DOL,eta539_c3_aggregate
-2008-05-31,ICSA,US Initial Jobless Claims,372433.0,DOL,eta539_c3_aggregate
-2008-06-07,ICSA,US Initial Jobless Claims,348739.0,DOL,eta539_c3_aggregate
-2008-06-14,ICSA,US Initial Jobless Claims,357603.0,DOL,eta539_c3_aggregate
-2008-06-21,ICSA,US Initial Jobless Claims,367455.0,DOL,eta539_c3_aggregate
-2008-06-28,ICSA,US Initial Jobless Claims,400874.0,DOL,eta539_c3_aggregate
-2008-07-05,ICSA,US Initial Jobless Claims,475375.0,DOL,eta539_c3_aggregate
-2008-07-12,ICSA,US Initial Jobless Claims,402886.0,DOL,eta539_c3_aggregate
-2008-07-19,ICSA,US Initial Jobless Claims,373441.0,DOL,eta539_c3_aggregate
-2008-07-26,ICSA,US Initial Jobless Claims,380945.0,DOL,eta539_c3_aggregate
-2008-08-02,ICSA,US Initial Jobless Claims,371943.0,DOL,eta539_c3_aggregate
-2008-08-09,ICSA,US Initial Jobless Claims,341039.0,DOL,eta539_c3_aggregate
-2008-08-16,ICSA,US Initial Jobless Claims,342692.0,DOL,eta539_c3_aggregate
-2008-08-23,ICSA,US Initial Jobless Claims,359639.0,DOL,eta539_c3_aggregate
-2008-08-30,ICSA,US Initial Jobless Claims,335406.0,DOL,eta539_c3_aggregate
-2008-09-06,ICSA,US Initial Jobless Claims,378009.0,DOL,eta539_c3_aggregate
-2008-09-13,ICSA,US Initial Jobless Claims,396524.0,DOL,eta539_c3_aggregate
-2008-09-20,ICSA,US Initial Jobless Claims,390940.0,DOL,eta539_c3_aggregate
-2008-09-27,ICSA,US Initial Jobless Claims,425847.0,DOL,eta539_c3_aggregate
-2008-10-04,ICSA,US Initial Jobless Claims,452789.0,DOL,eta539_c3_aggregate
-2008-10-11,ICSA,US Initial Jobless Claims,414846.0,DOL,eta539_c3_aggregate
-2008-10-18,ICSA,US Initial Jobless Claims,448001.0,DOL,eta539_c3_aggregate
-2008-10-25,ICSA,US Initial Jobless Claims,465041.0,DOL,eta539_c3_aggregate
-2008-11-01,ICSA,US Initial Jobless Claims,537264.0,DOL,eta539_c3_aggregate
-2008-11-08,ICSA,US Initial Jobless Claims,511484.0,DOL,eta539_c3_aggregate
-2008-11-15,ICSA,US Initial Jobless Claims,607311.0,DOL,eta539_c3_aggregate
-2008-11-22,ICSA,US Initial Jobless Claims,535996.0,DOL,eta539_c3_aggregate
-2008-11-29,ICSA,US Initial Jobless Claims,757969.0,DOL,eta539_c3_aggregate
-2008-12-06,ICSA,US Initial Jobless Claims,628060.0,DOL,eta539_c3_aggregate
-2008-12-13,ICSA,US Initial Jobless Claims,717287.0,DOL,eta539_c3_aggregate
-2008-12-20,ICSA,US Initial Jobless Claims,714591.0,DOL,eta539_c3_aggregate
-2008-12-27,ICSA,US Initial Jobless Claims,729730.0,DOL,eta539_c3_aggregate
-2009-01-03,ICSA,US Initial Jobless Claims,954161.0,DOL,eta539_c3_aggregate
-2009-01-10,ICSA,US Initial Jobless Claims,760786.0,DOL,eta539_c3_aggregate
-2009-01-17,ICSA,US Initial Jobless Claims,617876.0,DOL,eta539_c3_aggregate
-2009-01-24,ICSA,US Initial Jobless Claims,678700.0,DOL,eta539_c3_aggregate
-2009-01-31,ICSA,US Initial Jobless Claims,707734.0,DOL,eta539_c3_aggregate
-2009-02-07,ICSA,US Initial Jobless Claims,616850.0,DOL,eta539_c3_aggregate
-2009-02-14,ICSA,US Initial Jobless Claims,602880.0,DOL,eta539_c3_aggregate
-2009-02-21,ICSA,US Initial Jobless Claims,642075.0,DOL,eta539_c3_aggregate
-2009-02-28,ICSA,US Initial Jobless Claims,649289.0,DOL,eta539_c3_aggregate
-2009-03-07,ICSA,US Initial Jobless Claims,595617.0,DOL,eta539_c3_aggregate
-2009-03-14,ICSA,US Initial Jobless Claims,585530.0,DOL,eta539_c3_aggregate
-2009-03-21,ICSA,US Initial Jobless Claims,595535.0,DOL,eta539_c3_aggregate
-2009-03-28,ICSA,US Initial Jobless Claims,618533.0,DOL,eta539_c3_aggregate
-2009-04-04,ICSA,US Initial Jobless Claims,606545.0,DOL,eta539_c3_aggregate
-2009-04-11,ICSA,US Initial Jobless Claims,592416.0,DOL,eta539_c3_aggregate
-2009-04-18,ICSA,US Initial Jobless Claims,578840.0,DOL,eta539_c3_aggregate
-2009-04-25,ICSA,US Initial Jobless Claims,532458.0,DOL,eta539_c3_aggregate
-2009-05-02,ICSA,US Initial Jobless Claims,566717.0,DOL,eta539_c3_aggregate
-2009-05-09,ICSA,US Initial Jobless Claims,536641.0,DOL,eta539_c3_aggregate
-2009-05-16,ICSA,US Initial Jobless Claims,534756.0,DOL,eta539_c3_aggregate
-2009-05-23,ICSA,US Initial Jobless Claims,496728.0,DOL,eta539_c3_aggregate
-2009-05-30,ICSA,US Initial Jobless Claims,577418.0,DOL,eta539_c3_aggregate
-2009-06-06,ICSA,US Initial Jobless Claims,558856.0,DOL,eta539_c3_aggregate
-2009-06-13,ICSA,US Initial Jobless Claims,569064.0,DOL,eta539_c3_aggregate
-2009-06-20,ICSA,US Initial Jobless Claims,559552.0,DOL,eta539_c3_aggregate
-2009-06-27,ICSA,US Initial Jobless Claims,582000.0,DOL,eta539_c3_aggregate
-2009-07-04,ICSA,US Initial Jobless Claims,673182.0,DOL,eta539_c3_aggregate
-2009-07-11,ICSA,US Initial Jobless Claims,586374.0,DOL,eta539_c3_aggregate
-2009-07-18,ICSA,US Initial Jobless Claims,512519.0,DOL,eta539_c3_aggregate
-2009-07-25,ICSA,US Initial Jobless Claims,467828.0,DOL,eta539_c3_aggregate
-2009-08-01,ICSA,US Initial Jobless Claims,483526.0,DOL,eta539_c3_aggregate
-2009-08-08,ICSA,US Initial Jobless Claims,458801.0,DOL,eta539_c3_aggregate
-2009-08-15,ICSA,US Initial Jobless Claims,457636.0,DOL,eta539_c3_aggregate
-2009-08-22,ICSA,US Initial Jobless Claims,458116.0,DOL,eta539_c3_aggregate
-2009-08-29,ICSA,US Initial Jobless Claims,467763.0,DOL,eta539_c3_aggregate
-2009-09-05,ICSA,US Initial Jobless Claims,411799.0,DOL,eta539_c3_aggregate
-2009-09-12,ICSA,US Initial Jobless Claims,438840.0,DOL,eta539_c3_aggregate
-2009-09-19,ICSA,US Initial Jobless Claims,446920.0,DOL,eta539_c3_aggregate
-2009-09-26,ICSA,US Initial Jobless Claims,453383.0,DOL,eta539_c3_aggregate
-2009-10-03,ICSA,US Initial Jobless Claims,511560.0,DOL,eta539_c3_aggregate
-2009-10-10,ICSA,US Initial Jobless Claims,463141.0,DOL,eta539_c3_aggregate
-2009-10-17,ICSA,US Initial Jobless Claims,497161.0,DOL,eta539_c3_aggregate
-2009-10-24,ICSA,US Initial Jobless Claims,485388.0,DOL,eta539_c3_aggregate
-2009-10-31,ICSA,US Initial Jobless Claims,534151.0,DOL,eta539_c3_aggregate
-2009-11-07,ICSA,US Initial Jobless Claims,477189.0,DOL,eta539_c3_aggregate
-2009-11-14,ICSA,US Initial Jobless Claims,544651.0,DOL,eta539_c3_aggregate
-2009-11-21,ICSA,US Initial Jobless Claims,460367.0,DOL,eta539_c3_aggregate
-2009-11-28,ICSA,US Initial Jobless Claims,670182.0,DOL,eta539_c3_aggregate
-2009-12-05,ICSA,US Initial Jobless Claims,559100.0,DOL,eta539_c3_aggregate
-2009-12-12,ICSA,US Initial Jobless Claims,568811.0,DOL,eta539_c3_aggregate
-2009-12-19,ICSA,US Initial Jobless Claims,559751.0,DOL,eta539_c3_aggregate
-2009-12-26,ICSA,US Initial Jobless Claims,649467.0,DOL,eta539_c3_aggregate
-2010-01-02,ICSA,US Initial Jobless Claims,823314.0,DOL,eta539_c3_aggregate
-2010-01-09,ICSA,US Initial Jobless Claims,656102.0,DOL,eta539_c3_aggregate
-2010-01-16,ICSA,US Initial Jobless Claims,505380.0,DOL,eta539_c3_aggregate
-2010-01-23,ICSA,US Initial Jobless Claims,536071.0,DOL,eta539_c3_aggregate
-2010-01-30,ICSA,US Initial Jobless Claims,509640.0,DOL,eta539_c3_aggregate
-2010-02-06,ICSA,US Initial Jobless Claims,479943.0,DOL,eta539_c3_aggregate
-2010-02-13,ICSA,US Initial Jobless Claims,456005.0,DOL,eta539_c3_aggregate
-2010-02-20,ICSA,US Initial Jobless Claims,472563.0,DOL,eta539_c3_aggregate
-2010-02-27,ICSA,US Initial Jobless Claims,460532.0,DOL,eta539_c3_aggregate
-2010-03-06,ICSA,US Initial Jobless Claims,436324.0,DOL,eta539_c3_aggregate
-2010-03-13,ICSA,US Initial Jobless Claims,410779.0,DOL,eta539_c3_aggregate
-2010-03-20,ICSA,US Initial Jobless Claims,410308.0,DOL,eta539_c3_aggregate
-2010-03-27,ICSA,US Initial Jobless Claims,418776.0,DOL,eta539_c3_aggregate
-2010-04-03,ICSA,US Initial Jobless Claims,511557.0,DOL,eta539_c3_aggregate
-2010-04-10,ICSA,US Initial Jobless Claims,434288.0,DOL,eta539_c3_aggregate
-2010-04-17,ICSA,US Initial Jobless Claims,427250.0,DOL,eta539_c3_aggregate
-2010-04-24,ICSA,US Initial Jobless Claims,397534.0,DOL,eta539_c3_aggregate
-2010-05-01,ICSA,US Initial Jobless Claims,412462.0,DOL,eta539_c3_aggregate
-2010-05-08,ICSA,US Initial Jobless Claims,412900.0,DOL,eta539_c3_aggregate
-2010-05-15,ICSA,US Initial Jobless Claims,409305.0,DOL,eta539_c3_aggregate
-2010-05-22,ICSA,US Initial Jobless Claims,417305.0,DOL,eta539_c3_aggregate
-2010-05-29,ICSA,US Initial Jobless Claims,397362.0,DOL,eta539_c3_aggregate
-2010-06-05,ICSA,US Initial Jobless Claims,446055.0,DOL,eta539_c3_aggregate
-2010-06-12,ICSA,US Initial Jobless Claims,425144.0,DOL,eta539_c3_aggregate
-2010-06-19,ICSA,US Initial Jobless Claims,443106.0,DOL,eta539_c3_aggregate
-2010-06-26,ICSA,US Initial Jobless Claims,468517.0,DOL,eta539_c3_aggregate
-2010-07-03,ICSA,US Initial Jobless Claims,513897.0,DOL,eta539_c3_aggregate
-2010-07-10,ICSA,US Initial Jobless Claims,499765.0,DOL,eta539_c3_aggregate
-2010-07-17,ICSA,US Initial Jobless Claims,412174.0,DOL,eta539_c3_aggregate
-2010-07-24,ICSA,US Initial Jobless Claims,400774.0,DOL,eta539_c3_aggregate
-2010-07-31,ICSA,US Initial Jobless Claims,423918.0,DOL,eta539_c3_aggregate
-2010-08-07,ICSA,US Initial Jobless Claims,404117.0,DOL,eta539_c3_aggregate
-2010-08-14,ICSA,US Initial Jobless Claims,383258.0,DOL,eta539_c3_aggregate
-2010-08-21,ICSA,US Initial Jobless Claims,381419.0,DOL,eta539_c3_aggregate
-2010-08-28,ICSA,US Initial Jobless Claims,380417.0,DOL,eta539_c3_aggregate
-2010-09-04,ICSA,US Initial Jobless Claims,340295.0,DOL,eta539_c3_aggregate
-2010-09-11,ICSA,US Initial Jobless Claims,380847.0,DOL,eta539_c3_aggregate
-2010-09-18,ICSA,US Initial Jobless Claims,371387.0,DOL,eta539_c3_aggregate
-2010-09-25,ICSA,US Initial Jobless Claims,371918.0,DOL,eta539_c3_aggregate
-2010-10-02,ICSA,US Initial Jobless Claims,461258.0,DOL,eta539_c3_aggregate
-2010-10-09,ICSA,US Initial Jobless Claims,392565.0,DOL,eta539_c3_aggregate
-2010-10-16,ICSA,US Initial Jobless Claims,406843.0,DOL,eta539_c3_aggregate
-2010-10-23,ICSA,US Initial Jobless Claims,419705.0,DOL,eta539_c3_aggregate
-2010-10-30,ICSA,US Initial Jobless Claims,450930.0,DOL,eta539_c3_aggregate
-2010-11-06,ICSA,US Initial Jobless Claims,408325.0,DOL,eta539_c3_aggregate
-2010-11-13,ICSA,US Initial Jobless Claims,463019.0,DOL,eta539_c3_aggregate
-2010-11-20,ICSA,US Initial Jobless Claims,411727.0,DOL,eta539_c3_aggregate
-2010-11-27,ICSA,US Initial Jobless Claims,583493.0,DOL,eta539_c3_aggregate
-2010-12-04,ICSA,US Initial Jobless Claims,489647.0,DOL,eta539_c3_aggregate
-2010-12-11,ICSA,US Initial Jobless Claims,493898.0,DOL,eta539_c3_aggregate
-2010-12-18,ICSA,US Initial Jobless Claims,523867.0,DOL,eta539_c3_aggregate
-2010-12-25,ICSA,US Initial Jobless Claims,577306.0,DOL,eta539_c3_aggregate
-2011-01-01,ICSA,US Initial Jobless Claims,771826.0,DOL,eta539_c3_aggregate
-2011-01-08,ICSA,US Initial Jobless Claims,547781.0,DOL,eta539_c3_aggregate
-2011-01-15,ICSA,US Initial Jobless Claims,484405.0,DOL,eta539_c3_aggregate
-2011-01-22,ICSA,US Initial Jobless Claims,462681.0,DOL,eta539_c3_aggregate
-2011-01-29,ICSA,US Initial Jobless Claims,439144.0,DOL,eta539_c3_aggregate
-2011-02-05,ICSA,US Initial Jobless Claims,422664.0,DOL,eta539_c3_aggregate
-2011-02-12,ICSA,US Initial Jobless Claims,379125.0,DOL,eta539_c3_aggregate
-2011-02-19,ICSA,US Initial Jobless Claims,352402.0,DOL,eta539_c3_aggregate
-2011-02-26,ICSA,US Initial Jobless Claims,405817.0,DOL,eta539_c3_aggregate
-2011-03-05,ICSA,US Initial Jobless Claims,370065.0,DOL,eta539_c3_aggregate
-2011-03-12,ICSA,US Initial Jobless Claims,352756.0,DOL,eta539_c3_aggregate
-2011-03-19,ICSA,US Initial Jobless Claims,355726.0,DOL,eta539_c3_aggregate
-2011-03-26,ICSA,US Initial Jobless Claims,352451.0,DOL,eta539_c3_aggregate
-2011-04-02,ICSA,US Initial Jobless Claims,446255.0,DOL,eta539_c3_aggregate
-2011-04-09,ICSA,US Initial Jobless Claims,380488.0,DOL,eta539_c3_aggregate
-2011-04-16,ICSA,US Initial Jobless Claims,386305.0,DOL,eta539_c3_aggregate
-2011-04-23,ICSA,US Initial Jobless Claims,414723.0,DOL,eta539_c3_aggregate
-2011-04-30,ICSA,US Initial Jobless Claims,395806.0,DOL,eta539_c3_aggregate
-2011-05-07,ICSA,US Initial Jobless Claims,359687.0,DOL,eta539_c3_aggregate
-2011-05-14,ICSA,US Initial Jobless Claims,375238.0,DOL,eta539_c3_aggregate
-2011-05-21,ICSA,US Initial Jobless Claims,379570.0,DOL,eta539_c3_aggregate
-2011-05-28,ICSA,US Initial Jobless Claims,365922.0,DOL,eta539_c3_aggregate
-2011-06-04,ICSA,US Initial Jobless Claims,398956.0,DOL,eta539_c3_aggregate
-2011-06-11,ICSA,US Initial Jobless Claims,393121.0,DOL,eta539_c3_aggregate
-2011-06-18,ICSA,US Initial Jobless Claims,404835.0,DOL,eta539_c3_aggregate
-2011-06-25,ICSA,US Initial Jobless Claims,424331.0,DOL,eta539_c3_aggregate
-2011-07-02,ICSA,US Initial Jobless Claims,473118.0,DOL,eta539_c3_aggregate
-2011-07-09,ICSA,US Initial Jobless Claims,468598.0,DOL,eta539_c3_aggregate
-2011-07-16,ICSA,US Initial Jobless Claims,367977.0,DOL,eta539_c3_aggregate
-2011-07-23,ICSA,US Initial Jobless Claims,339766.0,DOL,eta539_c3_aggregate
-2011-07-30,ICSA,US Initial Jobless Claims,353094.0,DOL,eta539_c3_aggregate
-2011-08-06,ICSA,US Initial Jobless Claims,344735.0,DOL,eta539_c3_aggregate
-2011-08-13,ICSA,US Initial Jobless Claims,343829.0,DOL,eta539_c3_aggregate
-2011-08-20,ICSA,US Initial Jobless Claims,335834.0,DOL,eta539_c3_aggregate
-2011-08-27,ICSA,US Initial Jobless Claims,347429.0,DOL,eta539_c3_aggregate
-2011-09-03,ICSA,US Initial Jobless Claims,327683.0,DOL,eta539_c3_aggregate
-2011-09-10,ICSA,US Initial Jobless Claims,352393.0,DOL,eta539_c3_aggregate
-2011-09-17,ICSA,US Initial Jobless Claims,326751.0,DOL,eta539_c3_aggregate
-2011-09-24,ICSA,US Initial Jobless Claims,331370.0,DOL,eta539_c3_aggregate
-2011-10-01,ICSA,US Initial Jobless Claims,404752.0,DOL,eta539_c3_aggregate
-2011-10-08,ICSA,US Initial Jobless Claims,356479.0,DOL,eta539_c3_aggregate
-2011-10-15,ICSA,US Initial Jobless Claims,375916.0,DOL,eta539_c3_aggregate
-2011-10-22,ICSA,US Initial Jobless Claims,368288.0,DOL,eta539_c3_aggregate
-2011-10-29,ICSA,US Initial Jobless Claims,401201.0,DOL,eta539_c3_aggregate
-2011-11-05,ICSA,US Initial Jobless Claims,361516.0,DOL,eta539_c3_aggregate
-2011-11-12,ICSA,US Initial Jobless Claims,438478.0,DOL,eta539_c3_aggregate
-2011-11-19,ICSA,US Initial Jobless Claims,371430.0,DOL,eta539_c3_aggregate
-2011-11-26,ICSA,US Initial Jobless Claims,527089.0,DOL,eta539_c3_aggregate
-2011-12-03,ICSA,US Initial Jobless Claims,434727.0,DOL,eta539_c3_aggregate
-2011-12-10,ICSA,US Initial Jobless Claims,419764.0,DOL,eta539_c3_aggregate
-2011-12-17,ICSA,US Initial Jobless Claims,496237.0,DOL,eta539_c3_aggregate
-2011-12-24,ICSA,US Initial Jobless Claims,538757.0,DOL,eta539_c3_aggregate
-2011-12-31,ICSA,US Initial Jobless Claims,644884.0,DOL,eta539_c3_aggregate
-2012-01-07,ICSA,US Initial Jobless Claims,524119.0,DOL,eta539_c3_aggregate
-2012-01-14,ICSA,US Initial Jobless Claims,415633.0,DOL,eta539_c3_aggregate
-2012-01-21,ICSA,US Initial Jobless Claims,420469.0,DOL,eta539_c3_aggregate
-2012-01-28,ICSA,US Initial Jobless Claims,399846.0,DOL,eta539_c3_aggregate
-2012-02-04,ICSA,US Initial Jobless Claims,363509.0,DOL,eta539_c3_aggregate
-2012-02-11,ICSA,US Initial Jobless Claims,345206.0,DOL,eta539_c3_aggregate
-2012-02-18,ICSA,US Initial Jobless Claims,333152.0,DOL,eta539_c3_aggregate
-2012-02-25,ICSA,US Initial Jobless Claims,367364.0,DOL,eta539_c3_aggregate
-2012-03-03,ICSA,US Initial Jobless Claims,338572.0,DOL,eta539_c3_aggregate
-2012-03-10,ICSA,US Initial Jobless Claims,318389.0,DOL,eta539_c3_aggregate
-2012-03-17,ICSA,US Initial Jobless Claims,322236.0,DOL,eta539_c3_aggregate
-2012-03-24,ICSA,US Initial Jobless Claims,314662.0,DOL,eta539_c3_aggregate
-2012-03-31,ICSA,US Initial Jobless Claims,388833.0,DOL,eta539_c3_aggregate
-2012-04-07,ICSA,US Initial Jobless Claims,368982.0,DOL,eta539_c3_aggregate
-2012-04-14,ICSA,US Initial Jobless Claims,368737.0,DOL,eta539_c3_aggregate
-2012-04-21,ICSA,US Initial Jobless Claims,332307.0,DOL,eta539_c3_aggregate
-2012-04-28,ICSA,US Initial Jobless Claims,340270.0,DOL,eta539_c3_aggregate
-2012-05-05,ICSA,US Initial Jobless Claims,324275.0,DOL,eta539_c3_aggregate
-2012-05-12,ICSA,US Initial Jobless Claims,329515.0,DOL,eta539_c3_aggregate
-2012-05-19,ICSA,US Initial Jobless Claims,345259.0,DOL,eta539_c3_aggregate
-2012-05-26,ICSA,US Initial Jobless Claims,323239.0,DOL,eta539_c3_aggregate
-2012-06-02,ICSA,US Initial Jobless Claims,375100.0,DOL,eta539_c3_aggregate
-2012-06-09,ICSA,US Initial Jobless Claims,363397.0,DOL,eta539_c3_aggregate
-2012-06-16,ICSA,US Initial Jobless Claims,369728.0,DOL,eta539_c3_aggregate
-2012-06-23,ICSA,US Initial Jobless Claims,368710.0,DOL,eta539_c3_aggregate
-2012-06-30,ICSA,US Initial Jobless Claims,441341.0,DOL,eta539_c3_aggregate
-2012-07-07,ICSA,US Initial Jobless Claims,453926.0,DOL,eta539_c3_aggregate
-2012-07-14,ICSA,US Initial Jobless Claims,339258.0,DOL,eta539_c3_aggregate
-2012-07-21,ICSA,US Initial Jobless Claims,311443.0,DOL,eta539_c3_aggregate
-2012-07-28,ICSA,US Initial Jobless Claims,319289.0,DOL,eta539_c3_aggregate
-2012-08-04,ICSA,US Initial Jobless Claims,316752.0,DOL,eta539_c3_aggregate
-2012-08-11,ICSA,US Initial Jobless Claims,311015.0,DOL,eta539_c3_aggregate
-2012-08-18,ICSA,US Initial Jobless Claims,311751.0,DOL,eta539_c3_aggregate
-2012-08-25,ICSA,US Initial Jobless Claims,308628.0,DOL,eta539_c3_aggregate
-2012-09-01,ICSA,US Initial Jobless Claims,298821.0,DOL,eta539_c3_aggregate
-2012-09-08,ICSA,US Initial Jobless Claims,329468.0,DOL,eta539_c3_aggregate
-2012-09-15,ICSA,US Initial Jobless Claims,302579.0,DOL,eta539_c3_aggregate
-2012-09-22,ICSA,US Initial Jobless Claims,299856.0,DOL,eta539_c3_aggregate
-2012-09-29,ICSA,US Initial Jobless Claims,328828.0,DOL,eta539_c3_aggregate
-2012-10-06,ICSA,US Initial Jobless Claims,361379.0,DOL,eta539_c3_aggregate
-2012-10-13,ICSA,US Initial Jobless Claims,344133.0,DOL,eta539_c3_aggregate
-2012-10-20,ICSA,US Initial Jobless Claims,338710.0,DOL,eta539_c3_aggregate
-2012-10-27,ICSA,US Initial Jobless Claims,360441.0,DOL,eta539_c3_aggregate
-2012-11-03,ICSA,US Initial Jobless Claims,477046.0,DOL,eta539_c3_aggregate
-2012-11-10,ICSA,US Initial Jobless Claims,402717.0,DOL,eta539_c3_aggregate
-2012-11-17,ICSA,US Initial Jobless Claims,358055.0,DOL,eta539_c3_aggregate
-2012-11-24,ICSA,US Initial Jobless Claims,498888.0,DOL,eta539_c3_aggregate
-2012-12-01,ICSA,US Initial Jobless Claims,427886.0,DOL,eta539_c3_aggregate
-2012-12-08,ICSA,US Initial Jobless Claims,400004.0,DOL,eta539_c3_aggregate
-2012-12-15,ICSA,US Initial Jobless Claims,456667.0,DOL,eta539_c3_aggregate
-2012-12-22,ICSA,US Initial Jobless Claims,489182.0,DOL,eta539_c3_aggregate
-2012-12-29,ICSA,US Initial Jobless Claims,556528.0,DOL,eta539_c3_aggregate
-2013-01-05,ICSA,US Initial Jobless Claims,556505.0,DOL,eta539_c3_aggregate
-2013-01-12,ICSA,US Initial Jobless Claims,436167.0,DOL,eta539_c3_aggregate
-2013-01-19,ICSA,US Initial Jobless Claims,368512.0,DOL,eta539_c3_aggregate
-2013-01-26,ICSA,US Initial Jobless Claims,387942.0,DOL,eta539_c3_aggregate
-2013-02-02,ICSA,US Initial Jobless Claims,360354.0,DOL,eta539_c3_aggregate
-2013-02-09,ICSA,US Initial Jobless Claims,350057.0,DOL,eta539_c3_aggregate
-2013-02-16,ICSA,US Initial Jobless Claims,309652.0,DOL,eta539_c3_aggregate
-2013-02-23,ICSA,US Initial Jobless Claims,334625.0,DOL,eta539_c3_aggregate
-2013-03-02,ICSA,US Initial Jobless Claims,316689.0,DOL,eta539_c3_aggregate
-2013-03-09,ICSA,US Initial Jobless Claims,300569.0,DOL,eta539_c3_aggregate
-2013-03-16,ICSA,US Initial Jobless Claims,315294.0,DOL,eta539_c3_aggregate
-2013-03-23,ICSA,US Initial Jobless Claims,316554.0,DOL,eta539_c3_aggregate
-2013-03-30,ICSA,US Initial Jobless Claims,356177.0,DOL,eta539_c3_aggregate
-2013-04-06,ICSA,US Initial Jobless Claims,358509.0,DOL,eta539_c3_aggregate
-2013-04-13,ICSA,US Initial Jobless Claims,325276.0,DOL,eta539_c3_aggregate
-2013-04-20,ICSA,US Initial Jobless Claims,300802.0,DOL,eta539_c3_aggregate
-2013-04-27,ICSA,US Initial Jobless Claims,300868.0,DOL,eta539_c3_aggregate
-2013-05-04,ICSA,US Initial Jobless Claims,319188.0,DOL,eta539_c3_aggregate
-2013-05-11,ICSA,US Initial Jobless Claims,302201.0,DOL,eta539_c3_aggregate
-2013-05-18,ICSA,US Initial Jobless Claims,318383.0,DOL,eta539_c3_aggregate
-2013-05-25,ICSA,US Initial Jobless Claims,293847.0,DOL,eta539_c3_aggregate
-2013-06-01,ICSA,US Initial Jobless Claims,332191.0,DOL,eta539_c3_aggregate
-2013-06-08,ICSA,US Initial Jobless Claims,335911.0,DOL,eta539_c3_aggregate
-2013-06-15,ICSA,US Initial Jobless Claims,335931.0,DOL,eta539_c3_aggregate
-2013-06-22,ICSA,US Initial Jobless Claims,334030.0,DOL,eta539_c3_aggregate
-2013-06-29,ICSA,US Initial Jobless Claims,383222.0,DOL,eta539_c3_aggregate
-2013-07-06,ICSA,US Initial Jobless Claims,410019.0,DOL,eta539_c3_aggregate
-2013-07-13,ICSA,US Initial Jobless Claims,339245.0,DOL,eta539_c3_aggregate
-2013-07-20,ICSA,US Initial Jobless Claims,280614.0,DOL,eta539_c3_aggregate
-2013-07-27,ICSA,US Initial Jobless Claims,287880.0,DOL,eta539_c3_aggregate
-2013-08-03,ICSA,US Initial Jobless Claims,281743.0,DOL,eta539_c3_aggregate
-2013-08-10,ICSA,US Initial Jobless Claims,280390.0,DOL,eta539_c3_aggregate
-2013-08-17,ICSA,US Initial Jobless Claims,279031.0,DOL,eta539_c3_aggregate
-2013-08-24,ICSA,US Initial Jobless Claims,268529.0,DOL,eta539_c3_aggregate
-2013-08-31,ICSA,US Initial Jobless Claims,228921.0,DOL,eta539_c3_aggregate
-2013-09-07,ICSA,US Initial Jobless Claims,272310.0,DOL,eta539_c3_aggregate
-2013-09-14,ICSA,US Initial Jobless Claims,254533.0,DOL,eta539_c3_aggregate
-2013-09-21,ICSA,US Initial Jobless Claims,251717.0,DOL,eta539_c3_aggregate
-2013-09-28,ICSA,US Initial Jobless Claims,335112.0,DOL,eta539_c3_aggregate
-2013-10-05,ICSA,US Initial Jobless Claims,360162.0,DOL,eta539_c3_aggregate
-2013-10-12,ICSA,US Initial Jobless Claims,311440.0,DOL,eta539_c3_aggregate
-2013-10-19,ICSA,US Initial Jobless Claims,324694.0,DOL,eta539_c3_aggregate
-2013-10-26,ICSA,US Initial Jobless Claims,331163.0,DOL,eta539_c3_aggregate
-2013-11-02,ICSA,US Initial Jobless Claims,363280.0,DOL,eta539_c3_aggregate
-2013-11-09,ICSA,US Initial Jobless Claims,326370.0,DOL,eta539_c3_aggregate
-2013-11-16,ICSA,US Initial Jobless Claims,368528.0,DOL,eta539_c3_aggregate
-2013-11-23,ICSA,US Initial Jobless Claims,321401.0,DOL,eta539_c3_aggregate
-2013-11-30,ICSA,US Initial Jobless Claims,462271.0,DOL,eta539_c3_aggregate
-2013-12-07,ICSA,US Initial Jobless Claims,413845.0,DOL,eta539_c3_aggregate
-2013-12-14,ICSA,US Initial Jobless Claims,417534.0,DOL,eta539_c3_aggregate
-2013-12-21,ICSA,US Initial Jobless Claims,452015.0,DOL,eta539_c3_aggregate
-2013-12-28,ICSA,US Initial Jobless Claims,487738.0,DOL,eta539_c3_aggregate
-2014-01-04,ICSA,US Initial Jobless Claims,533794.0,DOL,eta539_c3_aggregate
-2014-01-11,ICSA,US Initial Jobless Claims,414991.0,DOL,eta539_c3_aggregate
-2014-01-18,ICSA,US Initial Jobless Claims,357104.0,DOL,eta539_c3_aggregate
-2014-01-25,ICSA,US Initial Jobless Claims,357039.0,DOL,eta539_c3_aggregate
-2014-02-01,ICSA,US Initial Jobless Claims,359730.0,DOL,eta539_c3_aggregate
-2014-02-08,ICSA,US Initial Jobless Claims,321924.0,DOL,eta539_c3_aggregate
-2014-02-15,ICSA,US Initial Jobless Claims,312103.0,DOL,eta539_c3_aggregate
-2014-02-22,ICSA,US Initial Jobless Claims,317102.0,DOL,eta539_c3_aggregate
-2014-03-01,ICSA,US Initial Jobless Claims,301580.0,DOL,eta539_c3_aggregate
-2014-03-08,ICSA,US Initial Jobless Claims,285230.0,DOL,eta539_c3_aggregate
-2014-03-15,ICSA,US Initial Jobless Claims,273438.0,DOL,eta539_c3_aggregate
-2014-03-22,ICSA,US Initial Jobless Claims,294299.0,DOL,eta539_c3_aggregate
-2014-03-29,ICSA,US Initial Jobless Claims,298601.0,DOL,eta539_c3_aggregate
-2014-04-05,ICSA,US Initial Jobless Claims,318220.0,DOL,eta539_c3_aggregate
-2014-04-12,ICSA,US Initial Jobless Claims,298695.0,DOL,eta539_c3_aggregate
-2014-04-19,ICSA,US Initial Jobless Claims,317647.0,DOL,eta539_c3_aggregate
-2014-04-26,ICSA,US Initial Jobless Claims,288281.0,DOL,eta539_c3_aggregate
-2014-05-03,ICSA,US Initial Jobless Claims,270157.0,DOL,eta539_c3_aggregate
-2014-05-10,ICSA,US Initial Jobless Claims,286835.0,DOL,eta539_c3_aggregate
-2014-05-17,ICSA,US Initial Jobless Claims,274841.0,DOL,eta539_c3_aggregate
-2014-05-24,ICSA,US Initial Jobless Claims,263665.0,DOL,eta539_c3_aggregate
-2014-05-31,ICSA,US Initial Jobless Claims,312823.0,DOL,eta539_c3_aggregate
-2014-06-07,ICSA,US Initial Jobless Claims,300672.0,DOL,eta539_c3_aggregate
-2014-06-14,ICSA,US Initial Jobless Claims,304528.0,DOL,eta539_c3_aggregate
-2014-06-21,ICSA,US Initial Jobless Claims,305380.0,DOL,eta539_c3_aggregate
-2014-06-28,ICSA,US Initial Jobless Claims,322368.0,DOL,eta539_c3_aggregate
-2014-07-05,ICSA,US Initial Jobless Claims,370126.0,DOL,eta539_c3_aggregate
-2014-07-12,ICSA,US Initial Jobless Claims,286563.0,DOL,eta539_c3_aggregate
-2014-07-19,ICSA,US Initial Jobless Claims,257209.0,DOL,eta539_c3_aggregate
-2014-07-26,ICSA,US Initial Jobless Claims,247480.0,DOL,eta539_c3_aggregate
-2014-08-02,ICSA,US Initial Jobless Claims,268974.0,DOL,eta539_c3_aggregate
-2014-08-09,ICSA,US Initial Jobless Claims,249068.0,DOL,eta539_c3_aggregate
-2014-08-16,ICSA,US Initial Jobless Claims,248516.0,DOL,eta539_c3_aggregate
-2014-08-23,ICSA,US Initial Jobless Claims,249348.0,DOL,eta539_c3_aggregate
-2014-08-30,ICSA,US Initial Jobless Claims,234411.0,DOL,eta539_c3_aggregate
-2014-09-06,ICSA,US Initial Jobless Claims,241819.0,DOL,eta539_c3_aggregate
-2014-09-13,ICSA,US Initial Jobless Claims,239360.0,DOL,eta539_c3_aggregate
-2014-09-20,ICSA,US Initial Jobless Claims,227012.0,DOL,eta539_c3_aggregate
-2014-09-27,ICSA,US Initial Jobless Claims,257130.0,DOL,eta539_c3_aggregate
-2014-10-04,ICSA,US Initial Jobless Claims,273350.0,DOL,eta539_c3_aggregate
-2014-10-11,ICSA,US Initial Jobless Claims,255717.0,DOL,eta539_c3_aggregate
-2014-10-18,ICSA,US Initial Jobless Claims,270867.0,DOL,eta539_c3_aggregate
-2014-10-25,ICSA,US Initial Jobless Claims,266462.0,DOL,eta539_c3_aggregate
-2014-11-01,ICSA,US Initial Jobless Claims,308881.0,DOL,eta539_c3_aggregate
-2014-11-08,ICSA,US Initial Jobless Claims,285698.0,DOL,eta539_c3_aggregate
-2014-11-15,ICSA,US Initial Jobless Claims,356569.0,DOL,eta539_c3_aggregate
-2014-11-22,ICSA,US Initial Jobless Claims,293935.0,DOL,eta539_c3_aggregate
-2014-11-29,ICSA,US Initial Jobless Claims,388665.0,DOL,eta539_c3_aggregate
-2014-12-06,ICSA,US Initial Jobless Claims,327213.0,DOL,eta539_c3_aggregate
-2014-12-13,ICSA,US Initial Jobless Claims,340148.0,DOL,eta539_c3_aggregate
-2014-12-20,ICSA,US Initial Jobless Claims,389201.0,DOL,eta539_c3_aggregate
-2014-12-27,ICSA,US Initial Jobless Claims,438601.0,DOL,eta539_c3_aggregate
-2015-01-03,ICSA,US Initial Jobless Claims,528902.0,DOL,eta539_c3_aggregate
-2015-01-10,ICSA,US Initial Jobless Claims,382838.0,DOL,eta539_c3_aggregate
-2015-01-17,ICSA,US Initial Jobless Claims,281314.0,DOL,eta539_c3_aggregate
-2015-01-24,ICSA,US Initial Jobless Claims,306090.0,DOL,eta539_c3_aggregate
-2015-01-31,ICSA,US Initial Jobless Claims,323469.0,DOL,eta539_c3_aggregate
-2015-02-07,ICSA,US Initial Jobless Claims,277210.0,DOL,eta539_c3_aggregate
-2015-02-14,ICSA,US Initial Jobless Claims,279917.0,DOL,eta539_c3_aggregate
-2015-02-21,ICSA,US Initial Jobless Claims,315058.0,DOL,eta539_c3_aggregate
-2015-02-28,ICSA,US Initial Jobless Claims,277261.0,DOL,eta539_c3_aggregate
-2015-03-07,ICSA,US Initial Jobless Claims,259657.0,DOL,eta539_c3_aggregate
-2015-03-14,ICSA,US Initial Jobless Claims,247334.0,DOL,eta539_c3_aggregate
-2015-03-21,ICSA,US Initial Jobless Claims,239313.0,DOL,eta539_c3_aggregate
-2015-03-28,ICSA,US Initial Jobless Claims,253031.0,DOL,eta539_c3_aggregate
-2015-04-04,ICSA,US Initial Jobless Claims,307724.0,DOL,eta539_c3_aggregate
-2015-04-11,ICSA,US Initial Jobless Claims,279198.0,DOL,eta539_c3_aggregate
-2015-04-18,ICSA,US Initial Jobless Claims,250262.0,DOL,eta539_c3_aggregate
-2015-04-25,ICSA,US Initial Jobless Claims,235756.0,DOL,eta539_c3_aggregate
-2015-05-02,ICSA,US Initial Jobless Claims,242285.0,DOL,eta539_c3_aggregate
-2015-05-09,ICSA,US Initial Jobless Claims,243042.0,DOL,eta539_c3_aggregate
-2015-05-16,ICSA,US Initial Jobless Claims,252730.0,DOL,eta539_c3_aggregate
-2015-05-23,ICSA,US Initial Jobless Claims,230231.0,DOL,eta539_c3_aggregate
-2015-05-30,ICSA,US Initial Jobless Claims,274858.0,DOL,eta539_c3_aggregate
-2015-06-06,ICSA,US Initial Jobless Claims,258213.0,DOL,eta539_c3_aggregate
-2015-06-13,ICSA,US Initial Jobless Claims,262762.0,DOL,eta539_c3_aggregate
-2015-06-20,ICSA,US Initial Jobless Claims,274121.0,DOL,eta539_c3_aggregate
-2015-06-27,ICSA,US Initial Jobless Claims,302969.0,DOL,eta539_c3_aggregate
-2015-07-04,ICSA,US Initial Jobless Claims,343687.0,DOL,eta539_c3_aggregate
-2015-07-11,ICSA,US Initial Jobless Claims,262132.0,DOL,eta539_c3_aggregate
-2015-07-18,ICSA,US Initial Jobless Claims,228949.0,DOL,eta539_c3_aggregate
-2015-07-25,ICSA,US Initial Jobless Claims,223075.0,DOL,eta539_c3_aggregate
-2015-08-01,ICSA,US Initial Jobless Claims,238593.0,DOL,eta539_c3_aggregate
-2015-08-08,ICSA,US Initial Jobless Claims,228627.0,DOL,eta539_c3_aggregate
-2015-08-15,ICSA,US Initial Jobless Claims,226114.0,DOL,eta539_c3_aggregate
-2015-08-22,ICSA,US Initial Jobless Claims,229499.0,DOL,eta539_c3_aggregate
-2015-08-29,ICSA,US Initial Jobless Claims,231791.0,DOL,eta539_c3_aggregate
-2015-09-05,ICSA,US Initial Jobless Claims,198165.0,DOL,eta539_c3_aggregate
-2015-09-12,ICSA,US Initial Jobless Claims,218369.0,DOL,eta539_c3_aggregate
-2015-09-19,ICSA,US Initial Jobless Claims,214439.0,DOL,eta539_c3_aggregate
-2015-09-26,ICSA,US Initial Jobless Claims,226512.0,DOL,eta539_c3_aggregate
-2015-10-03,ICSA,US Initial Jobless Claims,255876.0,DOL,eta539_c3_aggregate
-2015-10-10,ICSA,US Initial Jobless Claims,231985.0,DOL,eta539_c3_aggregate
-2015-10-17,ICSA,US Initial Jobless Claims,244618.0,DOL,eta539_c3_aggregate
-2015-10-24,ICSA,US Initial Jobless Claims,257682.0,DOL,eta539_c3_aggregate
-2015-10-31,ICSA,US Initial Jobless Claims,290334.0,DOL,eta539_c3_aggregate
-2015-11-07,ICSA,US Initial Jobless Claims,264084.0,DOL,eta539_c3_aggregate
-2015-11-14,ICSA,US Initial Jobless Claims,304753.0,DOL,eta539_c3_aggregate
-2015-11-21,ICSA,US Initial Jobless Claims,262141.0,DOL,eta539_c3_aggregate
-2015-11-28,ICSA,US Initial Jobless Claims,383633.0,DOL,eta539_c3_aggregate
-2015-12-05,ICSA,US Initial Jobless Claims,312632.0,DOL,eta539_c3_aggregate
-2015-12-12,ICSA,US Initial Jobless Claims,319092.0,DOL,eta539_c3_aggregate
-2015-12-19,ICSA,US Initial Jobless Claims,345954.0,DOL,eta539_c3_aggregate
-2015-12-26,ICSA,US Initial Jobless Claims,404631.0,DOL,eta539_c3_aggregate
-2016-01-02,ICSA,US Initial Jobless Claims,501834.0,DOL,eta539_c3_aggregate
-2016-01-09,ICSA,US Initial Jobless Claims,377886.0,DOL,eta539_c3_aggregate
-2016-01-16,ICSA,US Initial Jobless Claims,294991.0,DOL,eta539_c3_aggregate
-2016-01-23,ICSA,US Initial Jobless Claims,311081.0,DOL,eta539_c3_aggregate
-2016-01-30,ICSA,US Initial Jobless Claims,290087.0,DOL,eta539_c3_aggregate
-2016-02-06,ICSA,US Initial Jobless Claims,257644.0,DOL,eta539_c3_aggregate
-2016-02-13,ICSA,US Initial Jobless Claims,248157.0,DOL,eta539_c3_aggregate
-2016-02-20,ICSA,US Initial Jobless Claims,265084.0,DOL,eta539_c3_aggregate
-2016-02-27,ICSA,US Initial Jobless Claims,247018.0,DOL,eta539_c3_aggregate
-2016-03-05,ICSA,US Initial Jobless Claims,236238.0,DOL,eta539_c3_aggregate
-2016-03-12,ICSA,US Initial Jobless Claims,230175.0,DOL,eta539_c3_aggregate
-2016-03-19,ICSA,US Initial Jobless Claims,235086.0,DOL,eta539_c3_aggregate
-2016-03-26,ICSA,US Initial Jobless Claims,244548.0,DOL,eta539_c3_aggregate
-2016-04-02,ICSA,US Initial Jobless Claims,269842.0,DOL,eta539_c3_aggregate
-2016-04-09,ICSA,US Initial Jobless Claims,241779.0,DOL,eta539_c3_aggregate
-2016-04-16,ICSA,US Initial Jobless Claims,244504.0,DOL,eta539_c3_aggregate
-2016-04-23,ICSA,US Initial Jobless Claims,242848.0,DOL,eta539_c3_aggregate
-2016-04-30,ICSA,US Initial Jobless Claims,261382.0,DOL,eta539_c3_aggregate
-2016-05-07,ICSA,US Initial Jobless Claims,244249.0,DOL,eta539_c3_aggregate
-2016-05-14,ICSA,US Initial Jobless Claims,240258.0,DOL,eta539_c3_aggregate
-2016-05-21,ICSA,US Initial Jobless Claims,246196.0,DOL,eta539_c3_aggregate
-2016-05-28,ICSA,US Initial Jobless Claims,231732.0,DOL,eta539_c3_aggregate
-2016-06-04,ICSA,US Initial Jobless Claims,265485.0,DOL,eta539_c3_aggregate
-2016-06-11,ICSA,US Initial Jobless Claims,247344.0,DOL,eta539_c3_aggregate
-2016-06-18,ICSA,US Initial Jobless Claims,263119.0,DOL,eta539_c3_aggregate
-2016-06-25,ICSA,US Initial Jobless Claims,266849.0,DOL,eta539_c3_aggregate
-2016-07-02,ICSA,US Initial Jobless Claims,298016.0,DOL,eta539_c3_aggregate
-2016-07-09,ICSA,US Initial Jobless Claims,267753.0,DOL,eta539_c3_aggregate
-2016-07-16,ICSA,US Initial Jobless Claims,230879.0,DOL,eta539_c3_aggregate
-2016-07-23,ICSA,US Initial Jobless Claims,218652.0,DOL,eta539_c3_aggregate
-2016-07-30,ICSA,US Initial Jobless Claims,230772.0,DOL,eta539_c3_aggregate
-2016-08-06,ICSA,US Initial Jobless Claims,219001.0,DOL,eta539_c3_aggregate
-2016-08-13,ICSA,US Initial Jobless Claims,216543.0,DOL,eta539_c3_aggregate
-2016-08-20,ICSA,US Initial Jobless Claims,215220.0,DOL,eta539_c3_aggregate
-2016-08-27,ICSA,US Initial Jobless Claims,217107.0,DOL,eta539_c3_aggregate
-2016-09-03,ICSA,US Initial Jobless Claims,192574.0,DOL,eta539_c3_aggregate
-2016-09-10,ICSA,US Initial Jobless Claims,204982.0,DOL,eta539_c3_aggregate
-2016-09-17,ICSA,US Initial Jobless Claims,197716.0,DOL,eta539_c3_aggregate
-2016-09-24,ICSA,US Initial Jobless Claims,199998.0,DOL,eta539_c3_aggregate
-2016-10-01,ICSA,US Initial Jobless Claims,237972.0,DOL,eta539_c3_aggregate
-2016-10-08,ICSA,US Initial Jobless Claims,233129.0,DOL,eta539_c3_aggregate
-2016-10-15,ICSA,US Initial Jobless Claims,236593.0,DOL,eta539_c3_aggregate
-2016-10-22,ICSA,US Initial Jobless Claims,244984.0,DOL,eta539_c3_aggregate
-2016-10-29,ICSA,US Initial Jobless Claims,257868.0,DOL,eta539_c3_aggregate
-2016-11-05,ICSA,US Initial Jobless Claims,223358.0,DOL,eta539_c3_aggregate
-2016-11-12,ICSA,US Initial Jobless Claims,287017.0,DOL,eta539_c3_aggregate
-2016-11-19,ICSA,US Initial Jobless Claims,249375.0,DOL,eta539_c3_aggregate
-2016-11-26,ICSA,US Initial Jobless Claims,350960.0,DOL,eta539_c3_aggregate
-2016-12-03,ICSA,US Initial Jobless Claims,304479.0,DOL,eta539_c3_aggregate
-2016-12-10,ICSA,US Initial Jobless Claims,314520.0,DOL,eta539_c3_aggregate
-2016-12-17,ICSA,US Initial Jobless Claims,342564.0,DOL,eta539_c3_aggregate
-2016-12-24,ICSA,US Initial Jobless Claims,349928.0,DOL,eta539_c3_aggregate
-2016-12-31,ICSA,US Initial Jobless Claims,414080.0,DOL,eta539_c3_aggregate
-2017-01-07,ICSA,US Initial Jobless Claims,351977.0,DOL,eta539_c3_aggregate
-2017-01-14,ICSA,US Initial Jobless Claims,283184.0,DOL,eta539_c3_aggregate
-2017-01-21,ICSA,US Initial Jobless Claims,280192.0,DOL,eta539_c3_aggregate
-2017-01-28,ICSA,US Initial Jobless Claims,259115.0,DOL,eta539_c3_aggregate
-2017-02-04,ICSA,US Initial Jobless Claims,245273.0,DOL,eta539_c3_aggregate
-2017-02-11,ICSA,US Initial Jobless Claims,238685.0,DOL,eta539_c3_aggregate
-2017-02-18,ICSA,US Initial Jobless Claims,212312.0,DOL,eta539_c3_aggregate
-2017-02-25,ICSA,US Initial Jobless Claims,243407.0,DOL,eta539_c3_aggregate
-2017-03-04,ICSA,US Initial Jobless Claims,221708.0,DOL,eta539_c3_aggregate
-2017-03-11,ICSA,US Initial Jobless Claims,224257.0,DOL,eta539_c3_aggregate
-2017-03-18,ICSA,US Initial Jobless Claims,227867.0,DOL,eta539_c3_aggregate
-2017-03-25,ICSA,US Initial Jobless Claims,207961.0,DOL,eta539_c3_aggregate
-2017-04-01,ICSA,US Initial Jobless Claims,239460.0,DOL,eta539_c3_aggregate
-2017-04-08,ICSA,US Initial Jobless Claims,225509.0,DOL,eta539_c3_aggregate
-2017-04-15,ICSA,US Initial Jobless Claims,241117.0,DOL,eta539_c3_aggregate
-2017-04-22,ICSA,US Initial Jobless Claims,210640.0,DOL,eta539_c3_aggregate
-2017-04-29,ICSA,US Initial Jobless Claims,214701.0,DOL,eta539_c3_aggregate
-2017-05-06,ICSA,US Initial Jobless Claims,206640.0,DOL,eta539_c3_aggregate
-2017-05-13,ICSA,US Initial Jobless Claims,210176.0,DOL,eta539_c3_aggregate
-2017-05-20,ICSA,US Initial Jobless Claims,231785.0,DOL,eta539_c3_aggregate
-2017-05-27,ICSA,US Initial Jobless Claims,212426.0,DOL,eta539_c3_aggregate
-2017-06-03,ICSA,US Initial Jobless Claims,234130.0,DOL,eta539_c3_aggregate
-2017-06-10,ICSA,US Initial Jobless Claims,228524.0,DOL,eta539_c3_aggregate
-2017-06-17,ICSA,US Initial Jobless Claims,239259.0,DOL,eta539_c3_aggregate
-2017-06-24,ICSA,US Initial Jobless Claims,252497.0,DOL,eta539_c3_aggregate
-2017-07-01,ICSA,US Initial Jobless Claims,283932.0,DOL,eta539_c3_aggregate
-2017-07-08,ICSA,US Initial Jobless Claims,257346.0,DOL,eta539_c3_aggregate
-2017-07-15,ICSA,US Initial Jobless Claims,220122.0,DOL,eta539_c3_aggregate
-2017-07-22,ICSA,US Initial Jobless Claims,198465.0,DOL,eta539_c3_aggregate
-2017-07-29,ICSA,US Initial Jobless Claims,211514.0,DOL,eta539_c3_aggregate
-2017-08-05,ICSA,US Initial Jobless Claims,198009.0,DOL,eta539_c3_aggregate
-2017-08-12,ICSA,US Initial Jobless Claims,194811.0,DOL,eta539_c3_aggregate
-2017-08-19,ICSA,US Initial Jobless Claims,195983.0,DOL,eta539_c3_aggregate
-2017-08-26,ICSA,US Initial Jobless Claims,250357.0,DOL,eta539_c3_aggregate
-2017-09-02,ICSA,US Initial Jobless Claims,211717.0,DOL,eta539_c3_aggregate
-2017-09-09,ICSA,US Initial Jobless Claims,211986.0,DOL,eta539_c3_aggregate
-2017-09-16,ICSA,US Initial Jobless Claims,212507.0,DOL,eta539_c3_aggregate
-2017-09-23,ICSA,US Initial Jobless Claims,203912.0,DOL,eta539_c3_aggregate
-2017-09-30,ICSA,US Initial Jobless Claims,228880.0,DOL,eta539_c3_aggregate
-2017-10-07,ICSA,US Initial Jobless Claims,205362.0,DOL,eta539_c3_aggregate
-2017-10-14,ICSA,US Initial Jobless Claims,215578.0,DOL,eta539_c3_aggregate
-2017-10-21,ICSA,US Initial Jobless Claims,215741.0,DOL,eta539_c3_aggregate
-2017-10-28,ICSA,US Initial Jobless Claims,241736.0,DOL,eta539_c3_aggregate
-2017-11-04,ICSA,US Initial Jobless Claims,236375.0,DOL,eta539_c3_aggregate
-2017-11-11,ICSA,US Initial Jobless Claims,274711.0,DOL,eta539_c3_aggregate
-2017-11-18,ICSA,US Initial Jobless Claims,224599.0,DOL,eta539_c3_aggregate
-2017-11-25,ICSA,US Initial Jobless Claims,325542.0,DOL,eta539_c3_aggregate
-2017-12-02,ICSA,US Initial Jobless Claims,281729.0,DOL,eta539_c3_aggregate
-2017-12-09,ICSA,US Initial Jobless Claims,286985.0,DOL,eta539_c3_aggregate
-2017-12-16,ICSA,US Initial Jobless Claims,324846.0,DOL,eta539_c3_aggregate
-2017-12-23,ICSA,US Initial Jobless Claims,351136.0,DOL,eta539_c3_aggregate
-2017-12-30,ICSA,US Initial Jobless Claims,403513.0,DOL,eta539_c3_aggregate
-2018-01-06,ICSA,US Initial Jobless Claims,354257.0,DOL,eta539_c3_aggregate
-2018-01-13,ICSA,US Initial Jobless Claims,259970.0,DOL,eta539_c3_aggregate
-2018-01-20,ICSA,US Initial Jobless Claims,267568.0,DOL,eta539_c3_aggregate
-2018-01-27,ICSA,US Initial Jobless Claims,243057.0,DOL,eta539_c3_aggregate
-2018-02-03,ICSA,US Initial Jobless Claims,232960.0,DOL,eta539_c3_aggregate
-2018-02-10,ICSA,US Initial Jobless Claims,212244.0,DOL,eta539_c3_aggregate
-2018-02-17,ICSA,US Initial Jobless Claims,196033.0,DOL,eta539_c3_aggregate
-2018-02-24,ICSA,US Initial Jobless Claims,225607.0,DOL,eta539_c3_aggregate
-2018-03-03,ICSA,US Initial Jobless Claims,204896.0,DOL,eta539_c3_aggregate
-2018-03-10,ICSA,US Initial Jobless Claims,198322.0,DOL,eta539_c3_aggregate
-2018-03-17,ICSA,US Initial Jobless Claims,195180.0,DOL,eta539_c3_aggregate
-2018-03-24,ICSA,US Initial Jobless Claims,200731.0,DOL,eta539_c3_aggregate
-2018-03-31,ICSA,US Initial Jobless Claims,231465.0,DOL,eta539_c3_aggregate
-2018-04-07,ICSA,US Initial Jobless Claims,225765.0,DOL,eta539_c3_aggregate
-2018-04-14,ICSA,US Initial Jobless Claims,199800.0,DOL,eta539_c3_aggregate
-2018-04-21,ICSA,US Initial Jobless Claims,186204.0,DOL,eta539_c3_aggregate
-2018-04-28,ICSA,US Initial Jobless Claims,189992.0,DOL,eta539_c3_aggregate
-2018-05-05,ICSA,US Initial Jobless Claims,194986.0,DOL,eta539_c3_aggregate
-2018-05-12,ICSA,US Initial Jobless Claims,206816.0,DOL,eta539_c3_aggregate
-2018-05-19,ICSA,US Initial Jobless Claims,202632.0,DOL,eta539_c3_aggregate
-2018-05-26,ICSA,US Initial Jobless Claims,191351.0,DOL,eta539_c3_aggregate
-2018-06-02,ICSA,US Initial Jobless Claims,217080.0,DOL,eta539_c3_aggregate
-2018-06-09,ICSA,US Initial Jobless Claims,205755.0,DOL,eta539_c3_aggregate
-2018-06-16,ICSA,US Initial Jobless Claims,222484.0,DOL,eta539_c3_aggregate
-2018-06-23,ICSA,US Initial Jobless Claims,231249.0,DOL,eta539_c3_aggregate
-2018-06-30,ICSA,US Initial Jobless Claims,264653.0,DOL,eta539_c3_aggregate
-2018-07-07,ICSA,US Initial Jobless Claims,231859.0,DOL,eta539_c3_aggregate
-2018-07-14,ICSA,US Initial Jobless Claims,201013.0,DOL,eta539_c3_aggregate
-2018-07-21,ICSA,US Initial Jobless Claims,179699.0,DOL,eta539_c3_aggregate
-2018-07-28,ICSA,US Initial Jobless Claims,184876.0,DOL,eta539_c3_aggregate
-2018-08-04,ICSA,US Initial Jobless Claims,179877.0,DOL,eta539_c3_aggregate
-2018-08-11,ICSA,US Initial Jobless Claims,173102.0,DOL,eta539_c3_aggregate
-2018-08-18,ICSA,US Initial Jobless Claims,175540.0,DOL,eta539_c3_aggregate
-2018-08-25,ICSA,US Initial Jobless Claims,173380.0,DOL,eta539_c3_aggregate
-2018-09-01,ICSA,US Initial Jobless Claims,162437.0,DOL,eta539_c3_aggregate
-2018-09-08,ICSA,US Initial Jobless Claims,173397.0,DOL,eta539_c3_aggregate
-2018-09-15,ICSA,US Initial Jobless Claims,172627.0,DOL,eta539_c3_aggregate
-2018-09-22,ICSA,US Initial Jobless Claims,171557.0,DOL,eta539_c3_aggregate
-2018-09-29,ICSA,US Initial Jobless Claims,193703.0,DOL,eta539_c3_aggregate
-2018-10-06,ICSA,US Initial Jobless Claims,190314.0,DOL,eta539_c3_aggregate
-2018-10-13,ICSA,US Initial Jobless Claims,198347.0,DOL,eta539_c3_aggregate
-2018-10-20,ICSA,US Initial Jobless Claims,198323.0,DOL,eta539_c3_aggregate
-2018-10-27,ICSA,US Initial Jobless Claims,214529.0,DOL,eta539_c3_aggregate
-2018-11-03,ICSA,US Initial Jobless Claims,235654.0,DOL,eta539_c3_aggregate
-2018-11-10,ICSA,US Initial Jobless Claims,226134.0,DOL,eta539_c3_aggregate
-2018-11-17,ICSA,US Initial Jobless Claims,218344.0,DOL,eta539_c3_aggregate
-2018-11-24,ICSA,US Initial Jobless Claims,317483.0,DOL,eta539_c3_aggregate
-2018-12-01,ICSA,US Initial Jobless Claims,260967.0,DOL,eta539_c3_aggregate
-2018-12-08,ICSA,US Initial Jobless Claims,254652.0,DOL,eta539_c3_aggregate
-2018-12-15,ICSA,US Initial Jobless Claims,291216.0,DOL,eta539_c3_aggregate
-2018-12-22,ICSA,US Initial Jobless Claims,327088.0,DOL,eta539_c3_aggregate
-2018-12-29,ICSA,US Initial Jobless Claims,350293.0,DOL,eta539_c3_aggregate
-2019-01-05,ICSA,US Initial Jobless Claims,343267.0,DOL,eta539_c3_aggregate
-2019-01-12,ICSA,US Initial Jobless Claims,268836.0,DOL,eta539_c3_aggregate
-2019-01-19,ICSA,US Initial Jobless Claims,249984.0,DOL,eta539_c3_aggregate
-2019-01-26,ICSA,US Initial Jobless Claims,253858.0,DOL,eta539_c3_aggregate
-2019-02-02,ICSA,US Initial Jobless Claims,242331.0,DOL,eta539_c3_aggregate
-2019-02-09,ICSA,US Initial Jobless Claims,210200.0,DOL,eta539_c3_aggregate
-2019-02-16,ICSA,US Initial Jobless Claims,202497.0,DOL,eta539_c3_aggregate
-2019-02-23,ICSA,US Initial Jobless Claims,220030.0,DOL,eta539_c3_aggregate
-2019-03-02,ICSA,US Initial Jobless Claims,208756.0,DOL,eta539_c3_aggregate
-2019-03-09,ICSA,US Initial Jobless Claims,194023.0,DOL,eta539_c3_aggregate
-2019-03-16,ICSA,US Initial Jobless Claims,189690.0,DOL,eta539_c3_aggregate
-2019-03-23,ICSA,US Initial Jobless Claims,183493.0,DOL,eta539_c3_aggregate
-2019-03-30,ICSA,US Initial Jobless Claims,195760.0,DOL,eta539_c3_aggregate
-2019-04-06,ICSA,US Initial Jobless Claims,195860.0,DOL,eta539_c3_aggregate
-2019-04-13,ICSA,US Initial Jobless Claims,211459.0,DOL,eta539_c3_aggregate
-2019-04-20,ICSA,US Initial Jobless Claims,204344.0,DOL,eta539_c3_aggregate
-2019-04-27,ICSA,US Initial Jobless Claims,203709.0,DOL,eta539_c3_aggregate
-2019-05-04,ICSA,US Initial Jobless Claims,187965.0,DOL,eta539_c3_aggregate
-2019-05-11,ICSA,US Initial Jobless Claims,191625.0,DOL,eta539_c3_aggregate
-2019-05-18,ICSA,US Initial Jobless Claims,197845.0,DOL,eta539_c3_aggregate
-2019-05-25,ICSA,US Initial Jobless Claims,189107.0,DOL,eta539_c3_aggregate
-2019-06-01,ICSA,US Initial Jobless Claims,219916.0,DOL,eta539_c3_aggregate
-2019-06-08,ICSA,US Initial Jobless Claims,205530.0,DOL,eta539_c3_aggregate
-2019-06-15,ICSA,US Initial Jobless Claims,225549.0,DOL,eta539_c3_aggregate
-2019-06-22,ICSA,US Initial Jobless Claims,224259.0,DOL,eta539_c3_aggregate
-2019-06-29,ICSA,US Initial Jobless Claims,230496.0,DOL,eta539_c3_aggregate
-2019-07-06,ICSA,US Initial Jobless Claims,243013.0,DOL,eta539_c3_aggregate
-2019-07-13,ICSA,US Initial Jobless Claims,195962.0,DOL,eta539_c3_aggregate
-2019-07-20,ICSA,US Initial Jobless Claims,178659.0,DOL,eta539_c3_aggregate
-2019-07-27,ICSA,US Initial Jobless Claims,179512.0,DOL,eta539_c3_aggregate
-2019-08-03,ICSA,US Initial Jobless Claims,186624.0,DOL,eta539_c3_aggregate
-2019-08-10,ICSA,US Initial Jobless Claims,171107.0,DOL,eta539_c3_aggregate
-2019-08-17,ICSA,US Initial Jobless Claims,176466.0,DOL,eta539_c3_aggregate
-2019-08-24,ICSA,US Initial Jobless Claims,179259.0,DOL,eta539_c3_aggregate
-2019-08-31,ICSA,US Initial Jobless Claims,159997.0,DOL,eta539_c3_aggregate
-2019-09-07,ICSA,US Initial Jobless Claims,172741.0,DOL,eta539_c3_aggregate
-2019-09-14,ICSA,US Initial Jobless Claims,174971.0,DOL,eta539_c3_aggregate
-2019-09-21,ICSA,US Initial Jobless Claims,172234.0,DOL,eta539_c3_aggregate
-2019-09-28,ICSA,US Initial Jobless Claims,187676.0,DOL,eta539_c3_aggregate
-2019-10-05,ICSA,US Initial Jobless Claims,201153.0,DOL,eta539_c3_aggregate
-2019-10-12,ICSA,US Initial Jobless Claims,186250.0,DOL,eta539_c3_aggregate
-2019-10-19,ICSA,US Initial Jobless Claims,198300.0,DOL,eta539_c3_aggregate
-2019-10-26,ICSA,US Initial Jobless Claims,205170.0,DOL,eta539_c3_aggregate
-2019-11-02,ICSA,US Initial Jobless Claims,238539.0,DOL,eta539_c3_aggregate
-2019-11-09,ICSA,US Initial Jobless Claims,227330.0,DOL,eta539_c3_aggregate
-2019-11-16,ICSA,US Initial Jobless Claims,251954.0,DOL,eta539_c3_aggregate
-2019-11-23,ICSA,US Initial Jobless Claims,216443.0,DOL,eta539_c3_aggregate
-2019-11-30,ICSA,US Initial Jobless Claims,317298.0,DOL,eta539_c3_aggregate
-2019-12-07,ICSA,US Initial Jobless Claims,270118.0,DOL,eta539_c3_aggregate
-2019-12-14,ICSA,US Initial Jobless Claims,286960.0,DOL,eta539_c3_aggregate
-2019-12-21,ICSA,US Initial Jobless Claims,312060.0,DOL,eta539_c3_aggregate
-2019-12-28,ICSA,US Initial Jobless Claims,334725.0,DOL,eta539_c3_aggregate
-2020-01-04,ICSA,US Initial Jobless Claims,337311.0,DOL,eta539_c3_aggregate
-2020-01-11,ICSA,US Initial Jobless Claims,280912.0,DOL,eta539_c3_aggregate
-2020-01-18,ICSA,US Initial Jobless Claims,227769.0,DOL,eta539_c3_aggregate
-2020-01-25,ICSA,US Initial Jobless Claims,224082.0,DOL,eta539_c3_aggregate
-2020-02-01,ICSA,US Initial Jobless Claims,218942.0,DOL,eta539_c3_aggregate
-2020-02-08,ICSA,US Initial Jobless Claims,208729.0,DOL,eta539_c3_aggregate
-2020-02-15,ICSA,US Initial Jobless Claims,198479.0,DOL,eta539_c3_aggregate
-2020-02-22,ICSA,US Initial Jobless Claims,216246.0,DOL,eta539_c3_aggregate
-2020-02-29,ICSA,US Initial Jobless Claims,199574.0,DOL,eta539_c3_aggregate
-2020-03-07,ICSA,US Initial Jobless Claims,251400.0,DOL,eta539_c3_aggregate
-2020-03-14,ICSA,US Initial Jobless Claims,2912512.0,DOL,eta539_c3_aggregate
-2020-03-21,ICSA,US Initial Jobless Claims,5977331.0,DOL,eta539_c3_aggregate
-2020-03-28,ICSA,US Initial Jobless Claims,6154646.0,DOL,eta539_c3_aggregate
-2020-04-04,ICSA,US Initial Jobless Claims,4889512.0,DOL,eta539_c3_aggregate
-2020-04-11,ICSA,US Initial Jobless Claims,4212417.0,DOL,eta539_c3_aggregate
-2020-04-18,ICSA,US Initial Jobless Claims,3454491.0,DOL,eta539_c3_aggregate
-2020-04-25,ICSA,US Initial Jobless Claims,2781480.0,DOL,eta539_c3_aggregate
-2020-05-02,ICSA,US Initial Jobless Claims,2314018.0,DOL,eta539_c3_aggregate
-2020-05-09,ICSA,US Initial Jobless Claims,2151940.0,DOL,eta539_c3_aggregate
-2020-05-16,ICSA,US Initial Jobless Claims,1886372.0,DOL,eta539_c3_aggregate
-2020-05-23,ICSA,US Initial Jobless Claims,1601033.0,DOL,eta539_c3_aggregate
-2020-05-30,ICSA,US Initial Jobless Claims,1545945.0,DOL,eta539_c3_aggregate
-2020-06-06,ICSA,US Initial Jobless Claims,1445811.0,DOL,eta539_c3_aggregate
-2020-06-13,ICSA,US Initial Jobless Claims,1435402.0,DOL,eta539_c3_aggregate
-2020-06-20,ICSA,US Initial Jobless Claims,1414981.0,DOL,eta539_c3_aggregate
-2020-06-27,ICSA,US Initial Jobless Claims,1381527.0,DOL,eta539_c3_aggregate
-2020-07-04,ICSA,US Initial Jobless Claims,1497065.0,DOL,eta539_c3_aggregate
-2020-07-11,ICSA,US Initial Jobless Claims,1361948.0,DOL,eta539_c3_aggregate
-2020-07-18,ICSA,US Initial Jobless Claims,1194333.0,DOL,eta539_c3_aggregate
-2020-07-25,ICSA,US Initial Jobless Claims,976509.0,DOL,eta539_c3_aggregate
-2020-08-01,ICSA,US Initial Jobless Claims,825231.0,DOL,eta539_c3_aggregate
-2020-08-08,ICSA,US Initial Jobless Claims,872829.0,DOL,eta539_c3_aggregate
-2020-08-15,ICSA,US Initial Jobless Claims,808297.0,DOL,eta539_c3_aggregate
-2020-08-22,ICSA,US Initial Jobless Claims,819255.0,DOL,eta539_c3_aggregate
-2020-08-29,ICSA,US Initial Jobless Claims,849869.0,DOL,eta539_c3_aggregate
-2020-09-05,ICSA,US Initial Jobless Claims,779879.0,DOL,eta539_c3_aggregate
-2020-09-12,ICSA,US Initial Jobless Claims,808576.0,DOL,eta539_c3_aggregate
-2020-09-19,ICSA,US Initial Jobless Claims,726401.0,DOL,eta539_c3_aggregate
-2020-09-26,ICSA,US Initial Jobless Claims,717549.0,DOL,eta539_c3_aggregate
-2020-10-03,ICSA,US Initial Jobless Claims,815521.0,DOL,eta539_c3_aggregate
-2020-10-10,ICSA,US Initial Jobless Claims,753200.0,DOL,eta539_c3_aggregate
-2020-10-17,ICSA,US Initial Jobless Claims,726431.0,DOL,eta539_c3_aggregate
-2020-10-24,ICSA,US Initial Jobless Claims,730922.0,DOL,eta539_c3_aggregate
-2020-10-31,ICSA,US Initial Jobless Claims,716974.0,DOL,eta539_c3_aggregate
-2020-11-07,ICSA,US Initial Jobless Claims,706918.0,DOL,eta539_c3_aggregate
-2020-11-14,ICSA,US Initial Jobless Claims,825462.0,DOL,eta539_c3_aggregate
-2020-11-21,ICSA,US Initial Jobless Claims,708969.0,DOL,eta539_c3_aggregate
-2020-11-28,ICSA,US Initial Jobless Claims,943854.0,DOL,eta539_c3_aggregate
-2020-12-05,ICSA,US Initial Jobless Claims,926149.0,DOL,eta539_c3_aggregate
-2020-12-12,ICSA,US Initial Jobless Claims,852442.0,DOL,eta539_c3_aggregate
-2020-12-19,ICSA,US Initial Jobless Claims,821822.0,DOL,eta539_c3_aggregate
-2020-12-26,ICSA,US Initial Jobless Claims,896146.0,DOL,eta539_c3_aggregate
-2021-01-02,ICSA,US Initial Jobless Claims,1079805.0,DOL,eta539_c3_aggregate
-2021-01-09,ICSA,US Initial Jobless Claims,927163.0,DOL,eta539_c3_aggregate
-2021-01-16,ICSA,US Initial Jobless Claims,831217.0,DOL,eta539_c3_aggregate
-2021-01-23,ICSA,US Initial Jobless Claims,841374.0,DOL,eta539_c3_aggregate
-2021-01-30,ICSA,US Initial Jobless Claims,858091.0,DOL,eta539_c3_aggregate
-2021-02-06,ICSA,US Initial Jobless Claims,825926.0,DOL,eta539_c3_aggregate
-2021-02-13,ICSA,US Initial Jobless Claims,705536.0,DOL,eta539_c3_aggregate
-2021-02-20,ICSA,US Initial Jobless Claims,747144.0,DOL,eta539_c3_aggregate
-2021-02-27,ICSA,US Initial Jobless Claims,712955.0,DOL,eta539_c3_aggregate
-2021-03-06,ICSA,US Initial Jobless Claims,748732.0,DOL,eta539_c3_aggregate
-2021-03-13,ICSA,US Initial Jobless Claims,629207.0,DOL,eta539_c3_aggregate
-2021-03-20,ICSA,US Initial Jobless Claims,698836.0,DOL,eta539_c3_aggregate
-2021-03-27,ICSA,US Initial Jobless Claims,665499.0,DOL,eta539_c3_aggregate
-2021-04-03,ICSA,US Initial Jobless Claims,617822.0,DOL,eta539_c3_aggregate
-2021-04-10,ICSA,US Initial Jobless Claims,580770.0,DOL,eta539_c3_aggregate
-2021-04-17,ICSA,US Initial Jobless Claims,608945.0,DOL,eta539_c3_aggregate
-2021-04-24,ICSA,US Initial Jobless Claims,507686.0,DOL,eta539_c3_aggregate
-2021-05-01,ICSA,US Initial Jobless Claims,486737.0,DOL,eta539_c3_aggregate
-2021-05-08,ICSA,US Initial Jobless Claims,449550.0,DOL,eta539_c3_aggregate
-2021-05-15,ICSA,US Initial Jobless Claims,414212.0,DOL,eta539_c3_aggregate
-2021-05-22,ICSA,US Initial Jobless Claims,428540.0,DOL,eta539_c3_aggregate
-2021-05-29,ICSA,US Initial Jobless Claims,363314.0,DOL,eta539_c3_aggregate
-2021-06-05,ICSA,US Initial Jobless Claims,405993.0,DOL,eta539_c3_aggregate
-2021-06-12,ICSA,US Initial Jobless Claims,395780.0,DOL,eta539_c3_aggregate
-2021-06-19,ICSA,US Initial Jobless Claims,361721.0,DOL,eta539_c3_aggregate
-2021-06-26,ICSA,US Initial Jobless Claims,381496.0,DOL,eta539_c3_aggregate
-2021-07-03,ICSA,US Initial Jobless Claims,387589.0,DOL,eta539_c3_aggregate
-2021-07-10,ICSA,US Initial Jobless Claims,410072.0,DOL,eta539_c3_aggregate
-2021-07-17,ICSA,US Initial Jobless Claims,341077.0,DOL,eta539_c3_aggregate
-2021-07-24,ICSA,US Initial Jobless Claims,324366.0,DOL,eta539_c3_aggregate
-2021-07-31,ICSA,US Initial Jobless Claims,322041.0,DOL,eta539_c3_aggregate
-2021-08-07,ICSA,US Initial Jobless Claims,308601.0,DOL,eta539_c3_aggregate
-2021-08-14,ICSA,US Initial Jobless Claims,297986.0,DOL,eta539_c3_aggregate
-2021-08-21,ICSA,US Initial Jobless Claims,291353.0,DOL,eta539_c3_aggregate
-2021-08-28,ICSA,US Initial Jobless Claims,285060.0,DOL,eta539_c3_aggregate
-2021-09-04,ICSA,US Initial Jobless Claims,265205.0,DOL,eta539_c3_aggregate
-2021-09-11,ICSA,US Initial Jobless Claims,305869.0,DOL,eta539_c3_aggregate
-2021-09-18,ICSA,US Initial Jobless Claims,300498.0,DOL,eta539_c3_aggregate
-2021-09-25,ICSA,US Initial Jobless Claims,261652.0,DOL,eta539_c3_aggregate
-2021-10-02,ICSA,US Initial Jobless Claims,280099.0,DOL,eta539_c3_aggregate
-2021-10-09,ICSA,US Initial Jobless Claims,256663.0,DOL,eta539_c3_aggregate
-2021-10-16,ICSA,US Initial Jobless Claims,246794.0,DOL,eta539_c3_aggregate
-2021-10-23,ICSA,US Initial Jobless Claims,241203.0,DOL,eta539_c3_aggregate
-2021-10-30,ICSA,US Initial Jobless Claims,256535.0,DOL,eta539_c3_aggregate
-2021-11-06,ICSA,US Initial Jobless Claims,239987.0,DOL,eta539_c3_aggregate
-2021-11-13,ICSA,US Initial Jobless Claims,252893.0,DOL,eta539_c3_aggregate
-2021-11-20,ICSA,US Initial Jobless Claims,216142.0,DOL,eta539_c3_aggregate
-2021-11-27,ICSA,US Initial Jobless Claims,283180.0,DOL,eta539_c3_aggregate
-2021-12-04,ICSA,US Initial Jobless Claims,264933.0,DOL,eta539_c3_aggregate
-2021-12-11,ICSA,US Initial Jobless Claims,254410.0,DOL,eta539_c3_aggregate
-2021-12-18,ICSA,US Initial Jobless Claims,256884.0,DOL,eta539_c3_aggregate
-2021-12-25,ICSA,US Initial Jobless Claims,314335.0,DOL,eta539_c3_aggregate
-2022-01-01,ICSA,US Initial Jobless Claims,414464.0,DOL,eta539_c3_aggregate
-2022-01-08,ICSA,US Initial Jobless Claims,336498.0,DOL,eta539_c3_aggregate
-2022-01-15,ICSA,US Initial Jobless Claims,267179.0,DOL,eta539_c3_aggregate
-2022-01-22,ICSA,US Initial Jobless Claims,257843.0,DOL,eta539_c3_aggregate
-2022-01-29,ICSA,US Initial Jobless Claims,231117.0,DOL,eta539_c3_aggregate
-2022-02-05,ICSA,US Initial Jobless Claims,240054.0,DOL,eta539_c3_aggregate
-2022-02-12,ICSA,US Initial Jobless Claims,216128.0,DOL,eta539_c3_aggregate
-2022-02-19,ICSA,US Initial Jobless Claims,196210.0,DOL,eta539_c3_aggregate
-2022-02-26,ICSA,US Initial Jobless Claims,220054.0,DOL,eta539_c3_aggregate
-2022-03-05,ICSA,US Initial Jobless Claims,204111.0,DOL,eta539_c3_aggregate
-2022-03-12,ICSA,US Initial Jobless Claims,182263.0,DOL,eta539_c3_aggregate
-2022-03-19,ICSA,US Initial Jobless Claims,196751.0,DOL,eta539_c3_aggregate
-2022-03-26,ICSA,US Initial Jobless Claims,194293.0,DOL,eta539_c3_aggregate
-2022-04-02,ICSA,US Initial Jobless Claims,223276.0,DOL,eta539_c3_aggregate
-2022-04-09,ICSA,US Initial Jobless Claims,196793.0,DOL,eta539_c3_aggregate
-2022-04-16,ICSA,US Initial Jobless Claims,202602.0,DOL,eta539_c3_aggregate
-2022-04-23,ICSA,US Initial Jobless Claims,196033.0,DOL,eta539_c3_aggregate
-2022-04-30,ICSA,US Initial Jobless Claims,185500.0,DOL,eta539_c3_aggregate
-2022-05-07,ICSA,US Initial Jobless Claims,199326.0,DOL,eta539_c3_aggregate
-2022-05-14,ICSA,US Initial Jobless Claims,187412.0,DOL,eta539_c3_aggregate
-2022-05-21,ICSA,US Initial Jobless Claims,183115.0,DOL,eta539_c3_aggregate
-2022-05-28,ICSA,US Initial Jobless Claims,186222.0,DOL,eta539_c3_aggregate
-2022-06-04,ICSA,US Initial Jobless Claims,205606.0,DOL,eta539_c3_aggregate
-2022-06-11,ICSA,US Initial Jobless Claims,205952.0,DOL,eta539_c3_aggregate
-2022-06-18,ICSA,US Initial Jobless Claims,206673.0,DOL,eta539_c3_aggregate
-2022-06-25,ICSA,US Initial Jobless Claims,218340.0,DOL,eta539_c3_aggregate
-2022-07-02,ICSA,US Initial Jobless Claims,242985.0,DOL,eta539_c3_aggregate
-2022-07-09,ICSA,US Initial Jobless Claims,236538.0,DOL,eta539_c3_aggregate
-2022-07-16,ICSA,US Initial Jobless Claims,200543.0,DOL,eta539_c3_aggregate
-2022-07-23,ICSA,US Initial Jobless Claims,195843.0,DOL,eta539_c3_aggregate
-2022-07-30,ICSA,US Initial Jobless Claims,196013.0,DOL,eta539_c3_aggregate
-2022-08-06,ICSA,US Initial Jobless Claims,186948.0,DOL,eta539_c3_aggregate
-2022-08-13,ICSA,US Initial Jobless Claims,178788.0,DOL,eta539_c3_aggregate
-2022-08-20,ICSA,US Initial Jobless Claims,173484.0,DOL,eta539_c3_aggregate
-2022-08-27,ICSA,US Initial Jobless Claims,172417.0,DOL,eta539_c3_aggregate
-2022-09-03,ICSA,US Initial Jobless Claims,151732.0,DOL,eta539_c3_aggregate
-2022-09-10,ICSA,US Initial Jobless Claims,168367.0,DOL,eta539_c3_aggregate
-2022-09-17,ICSA,US Initial Jobless Claims,153167.0,DOL,eta539_c3_aggregate
-2022-09-24,ICSA,US Initial Jobless Claims,167009.0,DOL,eta539_c3_aggregate
-2022-10-01,ICSA,US Initial Jobless Claims,197932.0,DOL,eta539_c3_aggregate
-2022-10-08,ICSA,US Initial Jobless Claims,178427.0,DOL,eta539_c3_aggregate
-2022-10-15,ICSA,US Initial Jobless Claims,183795.0,DOL,eta539_c3_aggregate
-2022-10-22,ICSA,US Initial Jobless Claims,185598.0,DOL,eta539_c3_aggregate
-2022-10-29,ICSA,US Initial Jobless Claims,205613.0,DOL,eta539_c3_aggregate
-2022-11-05,ICSA,US Initial Jobless Claims,199762.0,DOL,eta539_c3_aggregate
-2022-11-12,ICSA,US Initial Jobless Claims,248712.0,DOL,eta539_c3_aggregate
-2022-11-19,ICSA,US Initial Jobless Claims,198972.0,DOL,eta539_c3_aggregate
-2022-11-26,ICSA,US Initial Jobless Claims,287193.0,DOL,eta539_c3_aggregate
-2022-12-03,ICSA,US Initial Jobless Claims,249249.0,DOL,eta539_c3_aggregate
-2022-12-10,ICSA,US Initial Jobless Claims,247924.0,DOL,eta539_c3_aggregate
-2022-12-17,ICSA,US Initial Jobless Claims,269310.0,DOL,eta539_c3_aggregate
-2022-12-24,ICSA,US Initial Jobless Claims,277734.0,DOL,eta539_c3_aggregate
-2022-12-31,ICSA,US Initial Jobless Claims,341852.0,DOL,eta539_c3_aggregate
-2023-01-07,ICSA,US Initial Jobless Claims,291258.0,DOL,eta539_c3_aggregate
-2023-01-14,ICSA,US Initial Jobless Claims,227219.0,DOL,eta539_c3_aggregate
-2023-01-21,ICSA,US Initial Jobless Claims,226864.0,DOL,eta539_c3_aggregate
-2023-01-28,ICSA,US Initial Jobless Claims,236051.0,DOL,eta539_c3_aggregate
-2023-02-04,ICSA,US Initial Jobless Claims,227239.0,DOL,eta539_c3_aggregate
-2023-02-11,ICSA,US Initial Jobless Claims,210654.0,DOL,eta539_c3_aggregate
-2023-02-18,ICSA,US Initial Jobless Claims,192754.0,DOL,eta539_c3_aggregate
-2023-02-25,ICSA,US Initial Jobless Claims,229442.0,DOL,eta539_c3_aggregate
-2023-03-04,ICSA,US Initial Jobless Claims,210034.0,DOL,eta539_c3_aggregate
-2023-03-11,ICSA,US Initial Jobless Claims,203418.0,DOL,eta539_c3_aggregate
-2023-03-18,ICSA,US Initial Jobless Claims,213471.0,DOL,eta539_c3_aggregate
-2023-03-25,ICSA,US Initial Jobless Claims,194675.0,DOL,eta539_c3_aggregate
-2023-04-01,ICSA,US Initial Jobless Claims,222846.0,DOL,eta539_c3_aggregate
-2023-04-08,ICSA,US Initial Jobless Claims,215934.0,DOL,eta539_c3_aggregate
-2023-04-15,ICSA,US Initial Jobless Claims,202335.0,DOL,eta539_c3_aggregate
-2023-04-22,ICSA,US Initial Jobless Claims,191316.0,DOL,eta539_c3_aggregate
-2023-04-29,ICSA,US Initial Jobless Claims,203248.0,DOL,eta539_c3_aggregate
-2023-05-06,ICSA,US Initial Jobless Claims,198814.0,DOL,eta539_c3_aggregate
-2023-05-13,ICSA,US Initial Jobless Claims,201344.0,DOL,eta539_c3_aggregate
-2023-05-20,ICSA,US Initial Jobless Claims,206848.0,DOL,eta539_c3_aggregate
-2023-05-27,ICSA,US Initial Jobless Claims,219411.0,DOL,eta539_c3_aggregate
-2023-06-03,ICSA,US Initial Jobless Claims,249978.0,DOL,eta539_c3_aggregate
-2023-06-10,ICSA,US Initial Jobless Claims,248887.0,DOL,eta539_c3_aggregate
-2023-06-17,ICSA,US Initial Jobless Claims,228937.0,DOL,eta539_c3_aggregate
-2023-06-24,ICSA,US Initial Jobless Claims,250956.0,DOL,eta539_c3_aggregate
-2023-07-01,ICSA,US Initial Jobless Claims,257403.0,DOL,eta539_c3_aggregate
-2023-07-08,ICSA,US Initial Jobless Claims,257185.0,DOL,eta539_c3_aggregate
-2023-07-15,ICSA,US Initial Jobless Claims,212841.0,DOL,eta539_c3_aggregate
-2023-07-22,ICSA,US Initial Jobless Claims,204930.0,DOL,eta539_c3_aggregate
-2023-07-29,ICSA,US Initial Jobless Claims,227254.0,DOL,eta539_c3_aggregate
-2023-08-05,ICSA,US Initial Jobless Claims,213175.0,DOL,eta539_c3_aggregate
-2023-08-12,ICSA,US Initial Jobless Claims,198973.0,DOL,eta539_c3_aggregate
-2023-08-19,ICSA,US Initial Jobless Claims,192988.0,DOL,eta539_c3_aggregate
-2023-08-26,ICSA,US Initial Jobless Claims,190796.0,DOL,eta539_c3_aggregate
-2023-09-02,ICSA,US Initial Jobless Claims,175099.0,DOL,eta539_c3_aggregate
-2023-09-09,ICSA,US Initial Jobless Claims,176014.0,DOL,eta539_c3_aggregate
-2023-09-16,ICSA,US Initial Jobless Claims,175035.0,DOL,eta539_c3_aggregate
-2023-09-23,ICSA,US Initial Jobless Claims,174119.0,DOL,eta539_c3_aggregate
-2023-09-30,ICSA,US Initial Jobless Claims,198669.0,DOL,eta539_c3_aggregate
-2023-10-07,ICSA,US Initial Jobless Claims,181484.0,DOL,eta539_c3_aggregate
-2023-10-14,ICSA,US Initial Jobless Claims,193303.0,DOL,eta539_c3_aggregate
-2023-10-21,ICSA,US Initial Jobless Claims,198015.0,DOL,eta539_c3_aggregate
-2023-10-28,ICSA,US Initial Jobless Claims,213465.0,DOL,eta539_c3_aggregate
-2023-11-04,ICSA,US Initial Jobless Claims,216644.0,DOL,eta539_c3_aggregate
-2023-11-11,ICSA,US Initial Jobless Claims,240287.0,DOL,eta539_c3_aggregate
-2023-11-18,ICSA,US Initial Jobless Claims,199126.0,DOL,eta539_c3_aggregate
-2023-11-25,ICSA,US Initial Jobless Claims,293874.0,DOL,eta539_c3_aggregate
-2023-12-02,ICSA,US Initial Jobless Claims,248459.0,DOL,eta539_c3_aggregate
-2023-12-09,ICSA,US Initial Jobless Claims,240349.0,DOL,eta539_c3_aggregate
-2023-12-16,ICSA,US Initial Jobless Claims,274093.0,DOL,eta539_c3_aggregate
-2023-12-23,ICSA,US Initial Jobless Claims,268716.0,DOL,eta539_c3_aggregate
-2023-12-30,ICSA,US Initial Jobless Claims,317806.0,DOL,eta539_c3_aggregate
-2024-01-06,ICSA,US Initial Jobless Claims,290419.0,DOL,eta539_c3_aggregate
-2024-01-13,ICSA,US Initial Jobless Claims,249164.0,DOL,eta539_c3_aggregate
-2024-01-20,ICSA,US Initial Jobless Claims,263005.0,DOL,eta539_c3_aggregate
-2024-01-27,ICSA,US Initial Jobless Claims,233963.0,DOL,eta539_c3_aggregate
-2024-02-03,ICSA,US Initial Jobless Claims,223284.0,DOL,eta539_c3_aggregate
-2024-02-10,ICSA,US Initial Jobless Claims,198624.0,DOL,eta539_c3_aggregate
-2024-02-17,ICSA,US Initial Jobless Claims,194760.0,DOL,eta539_c3_aggregate
-2024-02-24,ICSA,US Initial Jobless Claims,213765.0,DOL,eta539_c3_aggregate
-2024-03-02,ICSA,US Initial Jobless Claims,202087.0,DOL,eta539_c3_aggregate
-2024-03-09,ICSA,US Initial Jobless Claims,191285.0,DOL,eta539_c3_aggregate
-2024-03-16,ICSA,US Initial Jobless Claims,193400.0,DOL,eta539_c3_aggregate
-2024-03-23,ICSA,US Initial Jobless Claims,196719.0,DOL,eta539_c3_aggregate
-2024-03-30,ICSA,US Initial Jobless Claims,214697.0,DOL,eta539_c3_aggregate
-2024-04-06,ICSA,US Initial Jobless Claims,208441.0,DOL,eta539_c3_aggregate
-2024-04-13,ICSA,US Initial Jobless Claims,202014.0,DOL,eta539_c3_aggregate
-2024-04-20,ICSA,US Initial Jobless Claims,189040.0,DOL,eta539_c3_aggregate
-2024-04-27,ICSA,US Initial Jobless Claims,209546.0,DOL,eta539_c3_aggregate
-2024-05-04,ICSA,US Initial Jobless Claims,197111.0,DOL,eta539_c3_aggregate
-2024-05-11,ICSA,US Initial Jobless Claims,192194.0,DOL,eta539_c3_aggregate
-2024-05-18,ICSA,US Initial Jobless Claims,196613.0,DOL,eta539_c3_aggregate
-2024-05-25,ICSA,US Initial Jobless Claims,195680.0,DOL,eta539_c3_aggregate
-2024-06-01,ICSA,US Initial Jobless Claims,235409.0,DOL,eta539_c3_aggregate
-2024-06-08,ICSA,US Initial Jobless Claims,227315.0,DOL,eta539_c3_aggregate
-2024-06-15,ICSA,US Initial Jobless Claims,224549.0,DOL,eta539_c3_aggregate
-2024-06-22,ICSA,US Initial Jobless Claims,238685.0,DOL,eta539_c3_aggregate
-2024-06-29,ICSA,US Initial Jobless Claims,241308.0,DOL,eta539_c3_aggregate
-2024-07-06,ICSA,US Initial Jobless Claims,279167.0,DOL,eta539_c3_aggregate
-2024-07-13,ICSA,US Initial Jobless Claims,224875.0,DOL,eta539_c3_aggregate
-2024-07-20,ICSA,US Initial Jobless Claims,215943.0,DOL,eta539_c3_aggregate
-2024-07-27,ICSA,US Initial Jobless Claims,203527.0,DOL,eta539_c3_aggregate
-2024-08-03,ICSA,US Initial Jobless Claims,200188.0,DOL,eta539_c3_aggregate
-2024-08-10,ICSA,US Initial Jobless Claims,191796.0,DOL,eta539_c3_aggregate
-2024-08-17,ICSA,US Initial Jobless Claims,192192.0,DOL,eta539_c3_aggregate
-2024-08-24,ICSA,US Initial Jobless Claims,189903.0,DOL,eta539_c3_aggregate
-2024-08-31,ICSA,US Initial Jobless Claims,178144.0,DOL,eta539_c3_aggregate
-2024-09-07,ICSA,US Initial Jobless Claims,186262.0,DOL,eta539_c3_aggregate
-2024-09-14,ICSA,US Initial Jobless Claims,180899.0,DOL,eta539_c3_aggregate
-2024-09-21,ICSA,US Initial Jobless Claims,180651.0,DOL,eta539_c3_aggregate
-2024-09-28,ICSA,US Initial Jobless Claims,235154.0,DOL,eta539_c3_aggregate
-2024-10-05,ICSA,US Initial Jobless Claims,224413.0,DOL,eta539_c3_aggregate
-2024-10-12,ICSA,US Initial Jobless Claims,202697.0,DOL,eta539_c3_aggregate
-2024-10-19,ICSA,US Initial Jobless Claims,200379.0,DOL,eta539_c3_aggregate
-2024-10-26,ICSA,US Initial Jobless Claims,211893.0,DOL,eta539_c3_aggregate
-2024-11-02,ICSA,US Initial Jobless Claims,230008.0,DOL,eta539_c3_aggregate
-2024-11-09,ICSA,US Initial Jobless Claims,213421.0,DOL,eta539_c3_aggregate
-2024-11-16,ICSA,US Initial Jobless Claims,244471.0,DOL,eta539_c3_aggregate
-2024-11-23,ICSA,US Initial Jobless Claims,210416.0,DOL,eta539_c3_aggregate
-2024-11-30,ICSA,US Initial Jobless Claims,308473.0,DOL,eta539_c3_aggregate
-2024-12-07,ICSA,US Initial Jobless Claims,251300.0,DOL,eta539_c3_aggregate
-2024-12-14,ICSA,US Initial Jobless Claims,274816.0,DOL,eta539_c3_aggregate
-2024-12-21,ICSA,US Initial Jobless Claims,282770.0,DOL,eta539_c3_aggregate
-2024-12-28,ICSA,US Initial Jobless Claims,305010.0,DOL,eta539_c3_aggregate
-2025-01-04,ICSA,US Initial Jobless Claims,351735.0,DOL,eta539_c3_aggregate
-2025-01-11,ICSA,US Initial Jobless Claims,283769.0,DOL,eta539_c3_aggregate
-2025-01-18,ICSA,US Initial Jobless Claims,227664.0,DOL,eta539_c3_aggregate
-2025-01-25,ICSA,US Initial Jobless Claims,240323.0,DOL,eta539_c3_aggregate
-2025-02-01,ICSA,US Initial Jobless Claims,231740.0,DOL,eta539_c3_aggregate
-2025-02-08,ICSA,US Initial Jobless Claims,222714.0,DOL,eta539_c3_aggregate
-2025-02-15,ICSA,US Initial Jobless Claims,220126.0,DOL,eta539_c3_aggregate
-2025-02-22,ICSA,US Initial Jobless Claims,225268.0,DOL,eta539_c3_aggregate
-2025-03-01,ICSA,US Initial Jobless Claims,213341.0,DOL,eta539_c3_aggregate
-2025-03-08,ICSA,US Initial Jobless Claims,206811.0,DOL,eta539_c3_aggregate
-2025-03-15,ICSA,US Initial Jobless Claims,199248.0,DOL,eta539_c3_aggregate
-2025-03-22,ICSA,US Initial Jobless Claims,199433.0,DOL,eta539_c3_aggregate
-2025-03-29,ICSA,US Initial Jobless Claims,215772.0,DOL,eta539_c3_aggregate
-2025-04-05,ICSA,US Initial Jobless Claims,220289.0,DOL,eta539_c3_aggregate
-2025-04-12,ICSA,US Initial Jobless Claims,210174.0,DOL,eta539_c3_aggregate
-2025-04-19,ICSA,US Initial Jobless Claims,223384.0,DOL,eta539_c3_aggregate
-2025-04-26,ICSA,US Initial Jobless Claims,206016.0,DOL,eta539_c3_aggregate
-2025-05-03,ICSA,US Initial Jobless Claims,202898.0,DOL,eta539_c3_aggregate
-2025-05-10,ICSA,US Initial Jobless Claims,199966.0,DOL,eta539_c3_aggregate
-2025-05-17,ICSA,US Initial Jobless Claims,209570.0,DOL,eta539_c3_aggregate
-2025-05-24,ICSA,US Initial Jobless Claims,206857.0,DOL,eta539_c3_aggregate
-2025-05-31,ICSA,US Initial Jobless Claims,243394.0,DOL,eta539_c3_aggregate
-2025-06-07,ICSA,US Initial Jobless Claims,234258.0,DOL,eta539_c3_aggregate
-2025-06-14,ICSA,US Initial Jobless Claims,226864.0,DOL,eta539_c3_aggregate
-2025-06-21,ICSA,US Initial Jobless Claims,229634.0,DOL,eta539_c3_aggregate
-2025-06-28,ICSA,US Initial Jobless Claims,240534.0,DOL,eta539_c3_aggregate
-2025-07-05,ICSA,US Initial Jobless Claims,260103.0,DOL,eta539_c3_aggregate
-2025-07-12,ICSA,US Initial Jobless Claims,214748.0,DOL,eta539_c3_aggregate
-2025-07-19,ICSA,US Initial Jobless Claims,193038.0,DOL,eta539_c3_aggregate
-2025-07-26,ICSA,US Initial Jobless Claims,194689.0,DOL,eta539_c3_aggregate
-2025-08-02,ICSA,US Initial Jobless Claims,198584.0,DOL,eta539_c3_aggregate
-2025-08-09,ICSA,US Initial Jobless Claims,193476.0,DOL,eta539_c3_aggregate
-2025-08-16,ICSA,US Initial Jobless Claims,190301.0,DOL,eta539_c3_aggregate
-2025-08-23,ICSA,US Initial Jobless Claims,196016.0,DOL,eta539_c3_aggregate
-2025-08-30,ICSA,US Initial Jobless Claims,204284.0,DOL,eta539_c3_aggregate
-2025-09-06,ICSA,US Initial Jobless Claims,194781.0,DOL,eta539_c3_aggregate
-2025-09-13,ICSA,US Initial Jobless Claims,180264.0,DOL,eta539_c3_aggregate
-2025-09-20,ICSA,US Initial Jobless Claims,178555.0,DOL,eta539_c3_aggregate
-2025-09-27,ICSA,US Initial Jobless Claims,206470.0,DOL,eta539_c3_aggregate
-2025-10-04,ICSA,US Initial Jobless Claims,210105.0,DOL,eta539_c3_aggregate
-2025-10-11,ICSA,US Initial Jobless Claims,204767.0,DOL,eta539_c3_aggregate
-2025-10-18,ICSA,US Initial Jobless Claims,202084.0,DOL,eta539_c3_aggregate
-2025-10-25,ICSA,US Initial Jobless Claims,215159.0,DOL,eta539_c3_aggregate
-2025-11-01,ICSA,US Initial Jobless Claims,237867.0,DOL,eta539_c3_aggregate
-2025-11-08,ICSA,US Initial Jobless Claims,217204.0,DOL,eta539_c3_aggregate
-2025-11-15,ICSA,US Initial Jobless Claims,243772.0,DOL,eta539_c3_aggregate
-2025-11-22,ICSA,US Initial Jobless Claims,197287.0,DOL,eta539_c3_aggregate
-2025-11-29,ICSA,US Initial Jobless Claims,313815.0,DOL,eta539_c3_aggregate
-2025-12-06,ICSA,US Initial Jobless Claims,254238.0,DOL,eta539_c3_aggregate
-2025-12-13,ICSA,US Initial Jobless Claims,263724.0,DOL,eta539_c3_aggregate
-2025-12-20,ICSA,US Initial Jobless Claims,270523.0,DOL,eta539_c3_aggregate
-2025-12-27,ICSA,US Initial Jobless Claims,297561.0,DOL,eta539_c3_aggregate
-2026-01-03,ICSA,US Initial Jobless Claims,329958.0,DOL,eta539_c3_aggregate
-2026-01-10,ICSA,US Initial Jobless Claims,271532.0,DOL,eta539_c3_aggregate
-2026-01-17,ICSA,US Initial Jobless Claims,230861.0,DOL,eta539_c3_aggregate
-2026-01-24,ICSA,US Initial Jobless Claims,252176.0,DOL,eta539_c3_aggregate
-2026-01-31,ICSA,US Initial Jobless Claims,249443.0,DOL,eta539_c3_aggregate
-2026-02-07,ICSA,US Initial Jobless Claims,208946.0,DOL,eta539_c3_aggregate
-2026-02-14,ICSA,US Initial Jobless Claims,193292.0,DOL,eta539_c3_aggregate
-2026-02-21,ICSA,US Initial Jobless Claims,213516.0,DOL,eta539_c3_aggregate
-2026-02-28,ICSA,US Initial Jobless Claims,206542.0,DOL,eta539_c3_aggregate
-2026-03-07,ICSA,US Initial Jobless Claims,190279.0,DOL,eta539_c3_aggregate
-2026-03-14,ICSA,US Initial Jobless Claims,186187.0,DOL,eta539_c3_aggregate
-2026-03-21,ICSA,US Initial Jobless Claims,185628.0,DOL,eta539_c3_aggregate
-2026-03-28,ICSA,US Initial Jobless Claims,200945.0,DOL,eta539_c3_aggregate
-2026-04-04,ICSA,US Initial Jobless Claims,214377.0,DOL,eta539_c3_aggregate
-2026-04-11,ICSA,US Initial Jobless Claims,205799.0,DOL,eta539_c3_aggregate
-2026-04-18,ICSA,US Initial Jobless Claims,180055.0,DOL,eta539_c3_aggregate
-2026-04-25,ICSA,US Initial Jobless Claims,179815.0,DOL,eta539_c3_aggregate
-2026-05-02,ICSA,US Initial Jobless Claims,190941.0,DOL,eta539_c3_aggregate
-2026-05-09,ICSA,US Initial Jobless Claims,185744.0,DOL,eta539_c3_aggregate
-2026-05-16,ICSA,US Initial Jobless Claims,187669.0,DOL,eta539_c3_aggregate
-2026-05-23,ICSA,US Initial Jobless Claims,188091.0,DOL,eta539_c3_aggregate
-2026-05-30,ICSA,US Initial Jobless Claims,228433.0,DOL,eta539_c3_aggregate
-2026-06-06,ICSA,US Initial Jobless Claims,220094.0,DOL,eta539_c3_aggregate
-2026-06-13,ICSA,US Initial Jobless Claims,207532.0,DOL,eta539_c3_aggregate
-2026-06-20,ICSA,US Initial Jobless Claims,214098.0,DOL,eta539_c3_aggregate
-2026-06-27,ICSA,US Initial Jobless Claims,225637.0,DOL,eta539_c3_aggregate
-2026-07-04,ICSA,US Initial Jobless Claims,245434.0,DOL,eta539_c3_aggregate
-2026-07-11,ICSA,US Initial Jobless Claims,192834.0,DOL,eta539_c3_aggregate
-2026-07-18,ICSA,US Initial Jobless Claims,176108.0,DOL,eta539_c3_aggregate
-2026-07-25,ICSA,US Initial Jobless Claims,172053.0,DOL,eta539_c3_aggregate
-2026-08-01,ICSA,US Initial Jobless Claims,188718.0,DOL,eta539_c3_aggregate
-2026-08-08,ICSA,US Initial Jobless Claims,172476.0,DOL,eta539_c3_aggregate
-2026-08-15,ICSA,US Initial Jobless Claims,169096.0,DOL,eta539_c3_aggregate
-2026-08-22,ICSA,US Initial Jobless Claims,169778.0,DOL,eta539_c3_aggregate
-2026-08-29,ICSA,US Initial Jobless Claims,177273.0,DOL,eta539_c3_aggregate
-2026-09-05,ICSA,US Initial Jobless Claims,153097.0,DOL,eta539_c3_aggregate
-2026-09-12,ICSA,US Initial Jobless Claims,164306.0,DOL,eta539_c3_aggregate
-2026-09-19,ICSA,US Initial Jobless Claims,157824.0,DOL,eta539_c3_aggregate
-2026-09-26,ICSA,US Initial Jobless Claims,170732.0,DOL,eta539_c3_aggregate
-2026-10-03,ICSA,US Initial Jobless Claims,191099.0,DOL,eta539_c3_aggregate
-2026-10-10,ICSA,US Initial Jobless Claims,172640.0,DOL,eta539_c3_aggregate
-2026-10-17,ICSA,US Initial Jobless Claims,179009.0,DOL,eta539_c3_aggregate
-2026-10-24,ICSA,US Initial Jobless Claims,177399.0,DOL,eta539_c3_aggregate
-2026-10-31,ICSA,US Initial Jobless Claims,208526.0,DOL,eta539_c3_aggregate
-2026-11-07,ICSA,US Initial Jobless Claims,196119.0,DOL,eta539_c3_aggregate
-2026-11-14,ICSA,US Initial Jobless Claims,213445.0,DOL,eta539_c3_aggregate
-2026-11-21,ICSA,US Initial Jobless Claims,181457.0,DOL,eta539_c3_aggregate
-2026-11-28,ICSA,US Initial Jobless Claims,265613.0,DOL,eta539_c3_aggregate
+2006-12-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),323000.0,FRED API,ICSA
+2006-12-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),341000.0,FRED API,ICSA
+2007-01-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),330000.0,FRED API,ICSA
+2007-01-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),296000.0,FRED API,ICSA
+2007-01-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),335000.0,FRED API,ICSA
+2007-01-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),308000.0,FRED API,ICSA
+2007-02-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),310000.0,FRED API,ICSA
+2007-02-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),338000.0,FRED API,ICSA
+2007-02-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),321000.0,FRED API,ICSA
+2007-02-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),322000.0,FRED API,ICSA
+2007-03-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),320000.0,FRED API,ICSA
+2007-03-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),308000.0,FRED API,ICSA
+2007-03-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),309000.0,FRED API,ICSA
+2007-03-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),303000.0,FRED API,ICSA
+2007-03-31,ICSA,US Initial Jobless Claims (Seasonally Adjusted),307000.0,FRED API,ICSA
+2007-04-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),332000.0,FRED API,ICSA
+2007-04-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),327000.0,FRED API,ICSA
+2007-04-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),321000.0,FRED API,ICSA
+2007-04-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),301000.0,FRED API,ICSA
+2007-05-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),300000.0,FRED API,ICSA
+2007-05-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),297000.0,FRED API,ICSA
+2007-05-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),310000.0,FRED API,ICSA
+2007-05-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),310000.0,FRED API,ICSA
+2007-06-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),313000.0,FRED API,ICSA
+2007-06-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),313000.0,FRED API,ICSA
+2007-06-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),320000.0,FRED API,ICSA
+2007-06-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),313000.0,FRED API,ICSA
+2007-06-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),317000.0,FRED API,ICSA
+2007-07-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),321000.0,FRED API,ICSA
+2007-07-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),317000.0,FRED API,ICSA
+2007-07-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),310000.0,FRED API,ICSA
+2007-07-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),305000.0,FRED API,ICSA
+2007-08-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),314000.0,FRED API,ICSA
+2007-08-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),316000.0,FRED API,ICSA
+2007-08-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),321000.0,FRED API,ICSA
+2007-08-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),329000.0,FRED API,ICSA
+2007-09-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),314000.0,FRED API,ICSA
+2007-09-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),321000.0,FRED API,ICSA
+2007-09-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),313000.0,FRED API,ICSA
+2007-09-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),302000.0,FRED API,ICSA
+2007-09-29,ICSA,US Initial Jobless Claims (Seasonally Adjusted),317000.0,FRED API,ICSA
+2007-10-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),316000.0,FRED API,ICSA
+2007-10-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),335000.0,FRED API,ICSA
+2007-10-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),334000.0,FRED API,ICSA
+2007-10-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),328000.0,FRED API,ICSA
+2007-11-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),327000.0,FRED API,ICSA
+2007-11-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),333000.0,FRED API,ICSA
+2007-11-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),332000.0,FRED API,ICSA
+2007-11-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),352000.0,FRED API,ICSA
+2007-12-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),344000.0,FRED API,ICSA
+2007-12-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),332000.0,FRED API,ICSA
+2007-12-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),350000.0,FRED API,ICSA
+2007-12-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),355000.0,FRED API,ICSA
+2007-12-29,ICSA,US Initial Jobless Claims (Seasonally Adjusted),360000.0,FRED API,ICSA
+2008-01-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),346000.0,FRED API,ICSA
+2008-01-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),322000.0,FRED API,ICSA
+2008-01-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),321000.0,FRED API,ICSA
+2008-01-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),366000.0,FRED API,ICSA
+2008-02-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),350000.0,FRED API,ICSA
+2008-02-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),344000.0,FRED API,ICSA
+2008-02-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),339000.0,FRED API,ICSA
+2008-02-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),354000.0,FRED API,ICSA
+2008-03-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),345000.0,FRED API,ICSA
+2008-03-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),348000.0,FRED API,ICSA
+2008-03-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),369000.0,FRED API,ICSA
+2008-03-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),368000.0,FRED API,ICSA
+2008-03-29,ICSA,US Initial Jobless Claims (Seasonally Adjusted),387000.0,FRED API,ICSA
+2008-04-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),354000.0,FRED API,ICSA
+2008-04-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),365000.0,FRED API,ICSA
+2008-04-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),349000.0,FRED API,ICSA
+2008-04-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),370000.0,FRED API,ICSA
+2008-05-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),370000.0,FRED API,ICSA
+2008-05-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),366000.0,FRED API,ICSA
+2008-05-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),367000.0,FRED API,ICSA
+2008-05-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),369000.0,FRED API,ICSA
+2008-05-31,ICSA,US Initial Jobless Claims (Seasonally Adjusted),362000.0,FRED API,ICSA
+2008-06-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),382000.0,FRED API,ICSA
+2008-06-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),378000.0,FRED API,ICSA
+2008-06-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),381000.0,FRED API,ICSA
+2008-06-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),392000.0,FRED API,ICSA
+2008-07-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),371000.0,FRED API,ICSA
+2008-07-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),385000.0,FRED API,ICSA
+2008-07-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),402000.0,FRED API,ICSA
+2008-07-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),434000.0,FRED API,ICSA
+2008-08-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),448000.0,FRED API,ICSA
+2008-08-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),430000.0,FRED API,ICSA
+2008-08-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),424000.0,FRED API,ICSA
+2008-08-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),421000.0,FRED API,ICSA
+2008-08-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),442000.0,FRED API,ICSA
+2008-09-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),441000.0,FRED API,ICSA
+2008-09-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),449000.0,FRED API,ICSA
+2008-09-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),483000.0,FRED API,ICSA
+2008-09-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),483000.0,FRED API,ICSA
+2008-10-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),482000.0,FRED API,ICSA
+2008-10-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),461000.0,FRED API,ICSA
+2008-10-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),478000.0,FRED API,ICSA
+2008-10-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),480000.0,FRED API,ICSA
+2008-11-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),490000.0,FRED API,ICSA
+2008-11-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),512000.0,FRED API,ICSA
+2008-11-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),536000.0,FRED API,ICSA
+2008-11-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),532000.0,FRED API,ICSA
+2008-11-29,ICSA,US Initial Jobless Claims (Seasonally Adjusted),529000.0,FRED API,ICSA
+2008-12-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),570000.0,FRED API,ICSA
+2008-12-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),566000.0,FRED API,ICSA
+2008-12-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),587000.0,FRED API,ICSA
+2008-12-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),533000.0,FRED API,ICSA
+2009-01-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),503000.0,FRED API,ICSA
+2009-01-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),551000.0,FRED API,ICSA
+2009-01-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),591000.0,FRED API,ICSA
+2009-01-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),586000.0,FRED API,ICSA
+2009-01-31,ICSA,US Initial Jobless Claims (Seasonally Adjusted),629000.0,FRED API,ICSA
+2009-02-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),637000.0,FRED API,ICSA
+2009-02-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),632000.0,FRED API,ICSA
+2009-02-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),655000.0,FRED API,ICSA
+2009-02-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),652000.0,FRED API,ICSA
+2009-03-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),660000.0,FRED API,ICSA
+2009-03-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),651000.0,FRED API,ICSA
+2009-03-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),661000.0,FRED API,ICSA
+2009-03-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),665000.0,FRED API,ICSA
+2009-04-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),653000.0,FRED API,ICSA
+2009-04-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),599000.0,FRED API,ICSA
+2009-04-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),639000.0,FRED API,ICSA
+2009-04-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),620000.0,FRED API,ICSA
+2009-05-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),602000.0,FRED API,ICSA
+2009-05-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),625000.0,FRED API,ICSA
+2009-05-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),620000.0,FRED API,ICSA
+2009-05-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),606000.0,FRED API,ICSA
+2009-05-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),607000.0,FRED API,ICSA
+2009-06-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),596000.0,FRED API,ICSA
+2009-06-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),595000.0,FRED API,ICSA
+2009-06-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),608000.0,FRED API,ICSA
+2009-06-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),594000.0,FRED API,ICSA
+2009-07-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),573000.0,FRED API,ICSA
+2009-07-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),546000.0,FRED API,ICSA
+2009-07-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),560000.0,FRED API,ICSA
+2009-07-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),587000.0,FRED API,ICSA
+2009-08-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),555000.0,FRED API,ICSA
+2009-08-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),555000.0,FRED API,ICSA
+2009-08-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),562000.0,FRED API,ICSA
+2009-08-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),560000.0,FRED API,ICSA
+2009-08-29,ICSA,US Initial Jobless Claims (Seasonally Adjusted),564000.0,FRED API,ICSA
+2009-09-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),558000.0,FRED API,ICSA
+2009-09-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),542000.0,FRED API,ICSA
+2009-09-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),536000.0,FRED API,ICSA
+2009-09-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),554000.0,FRED API,ICSA
+2009-10-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),533000.0,FRED API,ICSA
+2009-10-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),511000.0,FRED API,ICSA
+2009-10-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),531000.0,FRED API,ICSA
+2009-10-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),530000.0,FRED API,ICSA
+2009-10-31,ICSA,US Initial Jobless Claims (Seasonally Adjusted),522000.0,FRED API,ICSA
+2009-11-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),512000.0,FRED API,ICSA
+2009-11-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),507000.0,FRED API,ICSA
+2009-11-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),482000.0,FRED API,ICSA
+2009-11-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),475000.0,FRED API,ICSA
+2009-12-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),497000.0,FRED API,ICSA
+2009-12-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),498000.0,FRED API,ICSA
+2009-12-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),479000.0,FRED API,ICSA
+2009-12-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),468000.0,FRED API,ICSA
+2010-01-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),456000.0,FRED API,ICSA
+2010-01-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),469000.0,FRED API,ICSA
+2010-01-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),507000.0,FRED API,ICSA
+2010-01-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),471000.0,FRED API,ICSA
+2010-01-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),496000.0,FRED API,ICSA
+2010-02-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),466000.0,FRED API,ICSA
+2010-02-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),489000.0,FRED API,ICSA
+2010-02-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),500000.0,FRED API,ICSA
+2010-02-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),488000.0,FRED API,ICSA
+2010-03-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),472000.0,FRED API,ICSA
+2010-03-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),478000.0,FRED API,ICSA
+2010-03-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),472000.0,FRED API,ICSA
+2010-03-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),459000.0,FRED API,ICSA
+2010-04-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),479000.0,FRED API,ICSA
+2010-04-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),479000.0,FRED API,ICSA
+2010-04-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),469000.0,FRED API,ICSA
+2010-04-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),449000.0,FRED API,ICSA
+2010-05-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),451000.0,FRED API,ICSA
+2010-05-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),451000.0,FRED API,ICSA
+2010-05-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),474000.0,FRED API,ICSA
+2010-05-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),463000.0,FRED API,ICSA
+2010-05-29,ICSA,US Initial Jobless Claims (Seasonally Adjusted),458000.0,FRED API,ICSA
+2010-06-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),459000.0,FRED API,ICSA
+2010-06-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),467000.0,FRED API,ICSA
+2010-06-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),452000.0,FRED API,ICSA
+2010-06-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),464000.0,FRED API,ICSA
+2010-07-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),454000.0,FRED API,ICSA
+2010-07-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),439000.0,FRED API,ICSA
+2010-07-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),462000.0,FRED API,ICSA
+2010-07-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),465000.0,FRED API,ICSA
+2010-07-31,ICSA,US Initial Jobless Claims (Seasonally Adjusted),476000.0,FRED API,ICSA
+2010-08-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),483000.0,FRED API,ICSA
+2010-08-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),486000.0,FRED API,ICSA
+2010-08-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),464000.0,FRED API,ICSA
+2010-08-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),467000.0,FRED API,ICSA
+2010-09-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),452000.0,FRED API,ICSA
+2010-09-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),444000.0,FRED API,ICSA
+2010-09-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),459000.0,FRED API,ICSA
+2010-09-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),459000.0,FRED API,ICSA
+2010-10-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),446000.0,FRED API,ICSA
+2010-10-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),459000.0,FRED API,ICSA
+2010-10-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),444000.0,FRED API,ICSA
+2010-10-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),432000.0,FRED API,ICSA
+2010-10-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),453000.0,FRED API,ICSA
+2010-11-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),434000.0,FRED API,ICSA
+2010-11-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),432000.0,FRED API,ICSA
+2010-11-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),407000.0,FRED API,ICSA
+2010-11-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),432000.0,FRED API,ICSA
+2010-12-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),428000.0,FRED API,ICSA
+2010-12-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),425000.0,FRED API,ICSA
+2010-12-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),424000.0,FRED API,ICSA
+2010-12-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),404000.0,FRED API,ICSA
+2011-01-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),413000.0,FRED API,ICSA
+2011-01-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),434000.0,FRED API,ICSA
+2011-01-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),421000.0,FRED API,ICSA
+2011-01-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),446000.0,FRED API,ICSA
+2011-01-29,ICSA,US Initial Jobless Claims (Seasonally Adjusted),420000.0,FRED API,ICSA
+2011-02-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),402000.0,FRED API,ICSA
+2011-02-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),425000.0,FRED API,ICSA
+2011-02-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),394000.0,FRED API,ICSA
+2011-02-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),385000.0,FRED API,ICSA
+2011-03-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),414000.0,FRED API,ICSA
+2011-03-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),404000.0,FRED API,ICSA
+2011-03-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),407000.0,FRED API,ICSA
+2011-03-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),399000.0,FRED API,ICSA
+2011-04-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),395000.0,FRED API,ICSA
+2011-04-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),416000.0,FRED API,ICSA
+2011-04-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),402000.0,FRED API,ICSA
+2011-04-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),422000.0,FRED API,ICSA
+2011-04-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),468000.0,FRED API,ICSA
+2011-05-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),435000.0,FRED API,ICSA
+2011-05-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),414000.0,FRED API,ICSA
+2011-05-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),423000.0,FRED API,ICSA
+2011-05-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),418000.0,FRED API,ICSA
+2011-06-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),423000.0,FRED API,ICSA
+2011-06-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),413000.0,FRED API,ICSA
+2011-06-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),416000.0,FRED API,ICSA
+2011-06-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),421000.0,FRED API,ICSA
+2011-07-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),418000.0,FRED API,ICSA
+2011-07-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),408000.0,FRED API,ICSA
+2011-07-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),420000.0,FRED API,ICSA
+2011-07-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),411000.0,FRED API,ICSA
+2011-07-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),406000.0,FRED API,ICSA
+2011-08-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),405000.0,FRED API,ICSA
+2011-08-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),409000.0,FRED API,ICSA
+2011-08-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),415000.0,FRED API,ICSA
+2011-08-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),409000.0,FRED API,ICSA
+2011-09-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),414000.0,FRED API,ICSA
+2011-09-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),429000.0,FRED API,ICSA
+2011-09-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),422000.0,FRED API,ICSA
+2011-09-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),406000.0,FRED API,ICSA
+2011-10-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),405000.0,FRED API,ICSA
+2011-10-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),410000.0,FRED API,ICSA
+2011-10-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),395000.0,FRED API,ICSA
+2011-10-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),403000.0,FRED API,ICSA
+2011-10-29,ICSA,US Initial Jobless Claims (Seasonally Adjusted),399000.0,FRED API,ICSA
+2011-11-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),392000.0,FRED API,ICSA
+2011-11-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),383000.0,FRED API,ICSA
+2011-11-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),385000.0,FRED API,ICSA
+2011-11-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),397000.0,FRED API,ICSA
+2011-12-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),387000.0,FRED API,ICSA
+2011-12-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),368000.0,FRED API,ICSA
+2011-12-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),368000.0,FRED API,ICSA
+2011-12-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),386000.0,FRED API,ICSA
+2011-12-31,ICSA,US Initial Jobless Claims (Seasonally Adjusted),376000.0,FRED API,ICSA
+2012-01-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),391000.0,FRED API,ICSA
+2012-01-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),367000.0,FRED API,ICSA
+2012-01-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),381000.0,FRED API,ICSA
+2012-01-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),372000.0,FRED API,ICSA
+2012-02-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),368000.0,FRED API,ICSA
+2012-02-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),361000.0,FRED API,ICSA
+2012-02-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),359000.0,FRED API,ICSA
+2012-02-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),365000.0,FRED API,ICSA
+2012-03-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),375000.0,FRED API,ICSA
+2012-03-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),369000.0,FRED API,ICSA
+2012-03-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),368000.0,FRED API,ICSA
+2012-03-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),363000.0,FRED API,ICSA
+2012-03-31,ICSA,US Initial Jobless Claims (Seasonally Adjusted),358000.0,FRED API,ICSA
+2012-04-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),387000.0,FRED API,ICSA
+2012-04-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),381000.0,FRED API,ICSA
+2012-04-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),387000.0,FRED API,ICSA
+2012-04-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),372000.0,FRED API,ICSA
+2012-05-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),373000.0,FRED API,ICSA
+2012-05-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),369000.0,FRED API,ICSA
+2012-05-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),371000.0,FRED API,ICSA
+2012-05-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),381000.0,FRED API,ICSA
+2012-06-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),377000.0,FRED API,ICSA
+2012-06-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),383000.0,FRED API,ICSA
+2012-06-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),384000.0,FRED API,ICSA
+2012-06-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),380000.0,FRED API,ICSA
+2012-06-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),372000.0,FRED API,ICSA
+2012-07-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),360000.0,FRED API,ICSA
+2012-07-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),390000.0,FRED API,ICSA
+2012-07-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),368000.0,FRED API,ICSA
+2012-07-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),372000.0,FRED API,ICSA
+2012-08-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),371000.0,FRED API,ICSA
+2012-08-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),369000.0,FRED API,ICSA
+2012-08-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),376000.0,FRED API,ICSA
+2012-08-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),377000.0,FRED API,ICSA
+2012-09-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),371000.0,FRED API,ICSA
+2012-09-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),393000.0,FRED API,ICSA
+2012-09-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),392000.0,FRED API,ICSA
+2012-09-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),377000.0,FRED API,ICSA
+2012-09-29,ICSA,US Initial Jobless Claims (Seasonally Adjusted),376000.0,FRED API,ICSA
+2012-10-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),350000.0,FRED API,ICSA
+2012-10-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),386000.0,FRED API,ICSA
+2012-10-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),374000.0,FRED API,ICSA
+2012-10-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),364000.0,FRED API,ICSA
+2012-11-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),365000.0,FRED API,ICSA
+2012-11-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),446000.0,FRED API,ICSA
+2012-11-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),406000.0,FRED API,ICSA
+2012-11-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),388000.0,FRED API,ICSA
+2012-12-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),375000.0,FRED API,ICSA
+2012-12-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),340000.0,FRED API,ICSA
+2012-12-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),356000.0,FRED API,ICSA
+2012-12-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),362000.0,FRED API,ICSA
+2012-12-29,ICSA,US Initial Jobless Claims (Seasonally Adjusted),362000.0,FRED API,ICSA
+2013-01-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),363000.0,FRED API,ICSA
+2013-01-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),344000.0,FRED API,ICSA
+2013-01-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),339000.0,FRED API,ICSA
+2013-01-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),366000.0,FRED API,ICSA
+2013-02-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),361000.0,FRED API,ICSA
+2013-02-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),347000.0,FRED API,ICSA
+2013-02-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),362000.0,FRED API,ICSA
+2013-02-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),342000.0,FRED API,ICSA
+2013-03-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),340000.0,FRED API,ICSA
+2013-03-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),343000.0,FRED API,ICSA
+2013-03-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),343000.0,FRED API,ICSA
+2013-03-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),358000.0,FRED API,ICSA
+2013-03-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),375000.0,FRED API,ICSA
+2013-04-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),359000.0,FRED API,ICSA
+2013-04-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),356000.0,FRED API,ICSA
+2013-04-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),343000.0,FRED API,ICSA
+2013-04-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),331000.0,FRED API,ICSA
+2013-05-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),335000.0,FRED API,ICSA
+2013-05-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),360000.0,FRED API,ICSA
+2013-05-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),343000.0,FRED API,ICSA
+2013-05-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),353000.0,FRED API,ICSA
+2013-06-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),346000.0,FRED API,ICSA
+2013-06-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),337000.0,FRED API,ICSA
+2013-06-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),353000.0,FRED API,ICSA
+2013-06-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),347000.0,FRED API,ICSA
+2013-06-29,ICSA,US Initial Jobless Claims (Seasonally Adjusted),340000.0,FRED API,ICSA
+2013-07-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),351000.0,FRED API,ICSA
+2013-07-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),344000.0,FRED API,ICSA
+2013-07-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),355000.0,FRED API,ICSA
+2013-07-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),334000.0,FRED API,ICSA
+2013-08-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),339000.0,FRED API,ICSA
+2013-08-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),327000.0,FRED API,ICSA
+2013-08-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),340000.0,FRED API,ICSA
+2013-08-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),336000.0,FRED API,ICSA
+2013-08-31,ICSA,US Initial Jobless Claims (Seasonally Adjusted),325000.0,FRED API,ICSA
+2013-09-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),300000.0,FRED API,ICSA
+2013-09-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),323000.0,FRED API,ICSA
+2013-09-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),314000.0,FRED API,ICSA
+2013-09-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),319000.0,FRED API,ICSA
+2013-10-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),368000.0,FRED API,ICSA
+2013-10-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),368000.0,FRED API,ICSA
+2013-10-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),351000.0,FRED API,ICSA
+2013-10-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),347000.0,FRED API,ICSA
+2013-11-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),342000.0,FRED API,ICSA
+2013-11-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),340000.0,FRED API,ICSA
+2013-11-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),331000.0,FRED API,ICSA
+2013-11-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),316000.0,FRED API,ICSA
+2013-11-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),312000.0,FRED API,ICSA
+2013-12-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),354000.0,FRED API,ICSA
+2013-12-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),364000.0,FRED API,ICSA
+2013-12-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),334000.0,FRED API,ICSA
+2013-12-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),332000.0,FRED API,ICSA
+2014-01-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),322000.0,FRED API,ICSA
+2014-01-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),318000.0,FRED API,ICSA
+2014-01-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),327000.0,FRED API,ICSA
+2014-01-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),340000.0,FRED API,ICSA
+2014-02-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),331000.0,FRED API,ICSA
+2014-02-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),337000.0,FRED API,ICSA
+2014-02-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),332000.0,FRED API,ICSA
+2014-02-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),341000.0,FRED API,ICSA
+2014-03-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),319000.0,FRED API,ICSA
+2014-03-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),322000.0,FRED API,ICSA
+2014-03-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),321000.0,FRED API,ICSA
+2014-03-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),313000.0,FRED API,ICSA
+2014-03-29,ICSA,US Initial Jobless Claims (Seasonally Adjusted),330000.0,FRED API,ICSA
+2014-04-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),311000.0,FRED API,ICSA
+2014-04-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),308000.0,FRED API,ICSA
+2014-04-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),327000.0,FRED API,ICSA
+2014-04-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),345000.0,FRED API,ICSA
+2014-05-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),325000.0,FRED API,ICSA
+2014-05-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),303000.0,FRED API,ICSA
+2014-05-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),324000.0,FRED API,ICSA
+2014-05-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),305000.0,FRED API,ICSA
+2014-05-31,ICSA,US Initial Jobless Claims (Seasonally Adjusted),312000.0,FRED API,ICSA
+2014-06-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),317000.0,FRED API,ICSA
+2014-06-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),314000.0,FRED API,ICSA
+2014-06-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),315000.0,FRED API,ICSA
+2014-06-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),308000.0,FRED API,ICSA
+2014-07-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),302000.0,FRED API,ICSA
+2014-07-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),308000.0,FRED API,ICSA
+2014-07-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),294000.0,FRED API,ICSA
+2014-07-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),303000.0,FRED API,ICSA
+2014-08-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),295000.0,FRED API,ICSA
+2014-08-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),309000.0,FRED API,ICSA
+2014-08-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),303000.0,FRED API,ICSA
+2014-08-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),300000.0,FRED API,ICSA
+2014-08-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),303000.0,FRED API,ICSA
+2014-09-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),307000.0,FRED API,ICSA
+2014-09-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),288000.0,FRED API,ICSA
+2014-09-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),295000.0,FRED API,ICSA
+2014-09-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),290000.0,FRED API,ICSA
+2014-10-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),293000.0,FRED API,ICSA
+2014-10-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),281000.0,FRED API,ICSA
+2014-10-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),290000.0,FRED API,ICSA
+2014-10-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),291000.0,FRED API,ICSA
+2014-11-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),280000.0,FRED API,ICSA
+2014-11-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),291000.0,FRED API,ICSA
+2014-11-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),293000.0,FRED API,ICSA
+2014-11-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),303000.0,FRED API,ICSA
+2014-11-29,ICSA,US Initial Jobless Claims (Seasonally Adjusted),291000.0,FRED API,ICSA
+2014-12-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),291000.0,FRED API,ICSA
+2014-12-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),286000.0,FRED API,ICSA
+2014-12-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),276000.0,FRED API,ICSA
+2014-12-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),285000.0,FRED API,ICSA
+2015-01-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),294000.0,FRED API,ICSA
+2015-01-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),304000.0,FRED API,ICSA
+2015-01-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),298000.0,FRED API,ICSA
+2015-01-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),261000.0,FRED API,ICSA
+2015-01-31,ICSA,US Initial Jobless Claims (Seasonally Adjusted),281000.0,FRED API,ICSA
+2015-02-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),298000.0,FRED API,ICSA
+2015-02-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),285000.0,FRED API,ICSA
+2015-02-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),305000.0,FRED API,ICSA
+2015-02-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),317000.0,FRED API,ICSA
+2015-03-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),293000.0,FRED API,ICSA
+2015-03-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),290000.0,FRED API,ICSA
+2015-03-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),284000.0,FRED API,ICSA
+2015-03-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),269000.0,FRED API,ICSA
+2015-04-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),282000.0,FRED API,ICSA
+2015-04-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),298000.0,FRED API,ICSA
+2015-04-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),295000.0,FRED API,ICSA
+2015-04-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),269000.0,FRED API,ICSA
+2015-05-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),267000.0,FRED API,ICSA
+2015-05-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),271000.0,FRED API,ICSA
+2015-05-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),276000.0,FRED API,ICSA
+2015-05-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),281000.0,FRED API,ICSA
+2015-05-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),275000.0,FRED API,ICSA
+2015-06-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),278000.0,FRED API,ICSA
+2015-06-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),269000.0,FRED API,ICSA
+2015-06-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),273000.0,FRED API,ICSA
+2015-06-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),275000.0,FRED API,ICSA
+2015-07-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),292000.0,FRED API,ICSA
+2015-07-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),285000.0,FRED API,ICSA
+2015-07-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),265000.0,FRED API,ICSA
+2015-07-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),269000.0,FRED API,ICSA
+2015-08-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),270000.0,FRED API,ICSA
+2015-08-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),274000.0,FRED API,ICSA
+2015-08-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),279000.0,FRED API,ICSA
+2015-08-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),274000.0,FRED API,ICSA
+2015-08-29,ICSA,US Initial Jobless Claims (Seasonally Adjusted),279000.0,FRED API,ICSA
+2015-09-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),273000.0,FRED API,ICSA
+2015-09-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),264000.0,FRED API,ICSA
+2015-09-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),269000.0,FRED API,ICSA
+2015-09-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),272000.0,FRED API,ICSA
+2015-10-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),267000.0,FRED API,ICSA
+2015-10-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),265000.0,FRED API,ICSA
+2015-10-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),264000.0,FRED API,ICSA
+2015-10-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),264000.0,FRED API,ICSA
+2015-10-31,ICSA,US Initial Jobless Claims (Seasonally Adjusted),275000.0,FRED API,ICSA
+2015-11-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),276000.0,FRED API,ICSA
+2015-11-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),272000.0,FRED API,ICSA
+2015-11-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),261000.0,FRED API,ICSA
+2015-11-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),265000.0,FRED API,ICSA
+2015-12-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),280000.0,FRED API,ICSA
+2015-12-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),268000.0,FRED API,ICSA
+2015-12-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),260000.0,FRED API,ICSA
+2015-12-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),276000.0,FRED API,ICSA
+2016-01-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),273000.0,FRED API,ICSA
+2016-01-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),284000.0,FRED API,ICSA
+2016-01-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),290000.0,FRED API,ICSA
+2016-01-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),269000.0,FRED API,ICSA
+2016-01-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),282000.0,FRED API,ICSA
+2016-02-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),266000.0,FRED API,ICSA
+2016-02-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),262000.0,FRED API,ICSA
+2016-02-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),270000.0,FRED API,ICSA
+2016-02-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),269000.0,FRED API,ICSA
+2016-03-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),255000.0,FRED API,ICSA
+2016-03-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),263000.0,FRED API,ICSA
+2016-03-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),264000.0,FRED API,ICSA
+2016-03-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),271000.0,FRED API,ICSA
+2016-04-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),273000.0,FRED API,ICSA
+2016-04-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),263000.0,FRED API,ICSA
+2016-04-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),257000.0,FRED API,ICSA
+2016-04-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),259000.0,FRED API,ICSA
+2016-04-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),278000.0,FRED API,ICSA
+2016-05-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),289000.0,FRED API,ICSA
+2016-05-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),279000.0,FRED API,ICSA
+2016-05-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),267000.0,FRED API,ICSA
+2016-05-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),263000.0,FRED API,ICSA
+2016-06-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),265000.0,FRED API,ICSA
+2016-06-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),273000.0,FRED API,ICSA
+2016-06-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),261000.0,FRED API,ICSA
+2016-06-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),262000.0,FRED API,ICSA
+2016-07-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),255000.0,FRED API,ICSA
+2016-07-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),252000.0,FRED API,ICSA
+2016-07-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),260000.0,FRED API,ICSA
+2016-07-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),264000.0,FRED API,ICSA
+2016-07-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),266000.0,FRED API,ICSA
+2016-08-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),265000.0,FRED API,ICSA
+2016-08-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),264000.0,FRED API,ICSA
+2016-08-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),264000.0,FRED API,ICSA
+2016-08-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),261000.0,FRED API,ICSA
+2016-09-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),257000.0,FRED API,ICSA
+2016-09-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),252000.0,FRED API,ICSA
+2016-09-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),250000.0,FRED API,ICSA
+2016-09-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),247000.0,FRED API,ICSA
+2016-10-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),245000.0,FRED API,ICSA
+2016-10-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),250000.0,FRED API,ICSA
+2016-10-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),263000.0,FRED API,ICSA
+2016-10-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),256000.0,FRED API,ICSA
+2016-10-29,ICSA,US Initial Jobless Claims (Seasonally Adjusted),265000.0,FRED API,ICSA
+2016-11-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),250000.0,FRED API,ICSA
+2016-11-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),232000.0,FRED API,ICSA
+2016-11-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),246000.0,FRED API,ICSA
+2016-11-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),255000.0,FRED API,ICSA
+2016-12-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),248000.0,FRED API,ICSA
+2016-12-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),252000.0,FRED API,ICSA
+2016-12-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),260000.0,FRED API,ICSA
+2016-12-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),257000.0,FRED API,ICSA
+2016-12-31,ICSA,US Initial Jobless Claims (Seasonally Adjusted),244000.0,FRED API,ICSA
+2017-01-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),245000.0,FRED API,ICSA
+2017-01-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),240000.0,FRED API,ICSA
+2017-01-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),250000.0,FRED API,ICSA
+2017-01-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),241000.0,FRED API,ICSA
+2017-02-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),230000.0,FRED API,ICSA
+2017-02-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),233000.0,FRED API,ICSA
+2017-02-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),237000.0,FRED API,ICSA
+2017-02-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),221000.0,FRED API,ICSA
+2017-03-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),236000.0,FRED API,ICSA
+2017-03-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),228000.0,FRED API,ICSA
+2017-03-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),235000.0,FRED API,ICSA
+2017-03-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),236000.0,FRED API,ICSA
+2017-04-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),216000.0,FRED API,ICSA
+2017-04-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),222000.0,FRED API,ICSA
+2017-04-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),231000.0,FRED API,ICSA
+2017-04-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),238000.0,FRED API,ICSA
+2017-04-29,ICSA,US Initial Jobless Claims (Seasonally Adjusted),232000.0,FRED API,ICSA
+2017-05-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),233000.0,FRED API,ICSA
+2017-05-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),234000.0,FRED API,ICSA
+2017-05-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),236000.0,FRED API,ICSA
+2017-05-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),253000.0,FRED API,ICSA
+2017-06-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),251000.0,FRED API,ICSA
+2017-06-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),245000.0,FRED API,ICSA
+2017-06-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),249000.0,FRED API,ICSA
+2017-06-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),247000.0,FRED API,ICSA
+2017-07-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),256000.0,FRED API,ICSA
+2017-07-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),259000.0,FRED API,ICSA
+2017-07-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),245000.0,FRED API,ICSA
+2017-07-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),249000.0,FRED API,ICSA
+2017-07-29,ICSA,US Initial Jobless Claims (Seasonally Adjusted),245000.0,FRED API,ICSA
+2017-08-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),254000.0,FRED API,ICSA
+2017-08-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),245000.0,FRED API,ICSA
+2017-08-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),245000.0,FRED API,ICSA
+2017-08-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),247000.0,FRED API,ICSA
+2017-09-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),297000.0,FRED API,ICSA
+2017-09-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),280000.0,FRED API,ICSA
+2017-09-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),261000.0,FRED API,ICSA
+2017-09-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),264000.0,FRED API,ICSA
+2017-09-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),260000.0,FRED API,ICSA
+2017-10-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),252000.0,FRED API,ICSA
+2017-10-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),235000.0,FRED API,ICSA
+2017-10-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),241000.0,FRED API,ICSA
+2017-10-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),241000.0,FRED API,ICSA
+2017-11-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),248000.0,FRED API,ICSA
+2017-11-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),254000.0,FRED API,ICSA
+2017-11-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),246000.0,FRED API,ICSA
+2017-11-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),243000.0,FRED API,ICSA
+2017-12-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),241000.0,FRED API,ICSA
+2017-12-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),229000.0,FRED API,ICSA
+2017-12-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),244000.0,FRED API,ICSA
+2017-12-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),251000.0,FRED API,ICSA
+2017-12-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),248000.0,FRED API,ICSA
+2018-01-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),252000.0,FRED API,ICSA
+2018-01-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),230000.0,FRED API,ICSA
+2018-01-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),231000.0,FRED API,ICSA
+2018-01-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),228000.0,FRED API,ICSA
+2018-02-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),224000.0,FRED API,ICSA
+2018-02-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),225000.0,FRED API,ICSA
+2018-02-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),219000.0,FRED API,ICSA
+2018-02-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),216000.0,FRED API,ICSA
+2018-03-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),228000.0,FRED API,ICSA
+2018-03-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),223000.0,FRED API,ICSA
+2018-03-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),225000.0,FRED API,ICSA
+2018-03-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),221000.0,FRED API,ICSA
+2018-03-31,ICSA,US Initial Jobless Claims (Seasonally Adjusted),232000.0,FRED API,ICSA
+2018-04-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),234000.0,FRED API,ICSA
+2018-04-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),236000.0,FRED API,ICSA
+2018-04-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),207000.0,FRED API,ICSA
+2018-04-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),209000.0,FRED API,ICSA
+2018-05-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),211000.0,FRED API,ICSA
+2018-05-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),222000.0,FRED API,ICSA
+2018-05-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),230000.0,FRED API,ICSA
+2018-05-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),222000.0,FRED API,ICSA
+2018-06-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),223000.0,FRED API,ICSA
+2018-06-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),222000.0,FRED API,ICSA
+2018-06-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),218000.0,FRED API,ICSA
+2018-06-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),222000.0,FRED API,ICSA
+2018-06-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),228000.0,FRED API,ICSA
+2018-07-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),216000.0,FRED API,ICSA
+2018-07-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),205000.0,FRED API,ICSA
+2018-07-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),210000.0,FRED API,ICSA
+2018-07-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),207000.0,FRED API,ICSA
+2018-08-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),210000.0,FRED API,ICSA
+2018-08-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),206000.0,FRED API,ICSA
+2018-08-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),207000.0,FRED API,ICSA
+2018-08-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),211000.0,FRED API,ICSA
+2018-09-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),201000.0,FRED API,ICSA
+2018-09-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),204000.0,FRED API,ICSA
+2018-09-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),206000.0,FRED API,ICSA
+2018-09-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),205000.0,FRED API,ICSA
+2018-09-29,ICSA,US Initial Jobless Claims (Seasonally Adjusted),210000.0,FRED API,ICSA
+2018-10-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),211000.0,FRED API,ICSA
+2018-10-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),208000.0,FRED API,ICSA
+2018-10-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),217000.0,FRED API,ICSA
+2018-10-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),216000.0,FRED API,ICSA
+2018-11-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),218000.0,FRED API,ICSA
+2018-11-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),221000.0,FRED API,ICSA
+2018-11-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),225000.0,FRED API,ICSA
+2018-11-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),237000.0,FRED API,ICSA
+2018-12-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),232000.0,FRED API,ICSA
+2018-12-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),208000.0,FRED API,ICSA
+2018-12-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),217000.0,FRED API,ICSA
+2018-12-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),228000.0,FRED API,ICSA
+2018-12-29,ICSA,US Initial Jobless Claims (Seasonally Adjusted),238000.0,FRED API,ICSA
+2019-01-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),225000.0,FRED API,ICSA
+2019-01-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),218000.0,FRED API,ICSA
+2019-01-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),214000.0,FRED API,ICSA
+2019-01-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),234000.0,FRED API,ICSA
+2019-02-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),232000.0,FRED API,ICSA
+2019-02-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),226000.0,FRED API,ICSA
+2019-02-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),211000.0,FRED API,ICSA
+2019-02-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),221000.0,FRED API,ICSA
+2019-03-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),216000.0,FRED API,ICSA
+2019-03-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),218000.0,FRED API,ICSA
+2019-03-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),212000.0,FRED API,ICSA
+2019-03-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),210000.0,FRED API,ICSA
+2019-03-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),203000.0,FRED API,ICSA
+2019-04-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),196000.0,FRED API,ICSA
+2019-04-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),197000.0,FRED API,ICSA
+2019-04-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),222000.0,FRED API,ICSA
+2019-04-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),224000.0,FRED API,ICSA
+2019-05-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),225000.0,FRED API,ICSA
+2019-05-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),212000.0,FRED API,ICSA
+2019-05-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),215000.0,FRED API,ICSA
+2019-05-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),222000.0,FRED API,ICSA
+2019-06-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),223000.0,FRED API,ICSA
+2019-06-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),226000.0,FRED API,ICSA
+2019-06-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),217000.0,FRED API,ICSA
+2019-06-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),234000.0,FRED API,ICSA
+2019-06-29,ICSA,US Initial Jobless Claims (Seasonally Adjusted),226000.0,FRED API,ICSA
+2019-07-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),215000.0,FRED API,ICSA
+2019-07-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),211000.0,FRED API,ICSA
+2019-07-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),202000.0,FRED API,ICSA
+2019-07-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),206000.0,FRED API,ICSA
+2019-08-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),208000.0,FRED API,ICSA
+2019-08-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),212000.0,FRED API,ICSA
+2019-08-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),207000.0,FRED API,ICSA
+2019-08-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),213000.0,FRED API,ICSA
+2019-08-31,ICSA,US Initial Jobless Claims (Seasonally Adjusted),215000.0,FRED API,ICSA
+2019-09-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),207000.0,FRED API,ICSA
+2019-09-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),205000.0,FRED API,ICSA
+2019-09-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),211000.0,FRED API,ICSA
+2019-09-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),215000.0,FRED API,ICSA
+2019-10-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),209000.0,FRED API,ICSA
+2019-10-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),215000.0,FRED API,ICSA
+2019-10-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),210000.0,FRED API,ICSA
+2019-10-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),215000.0,FRED API,ICSA
+2019-11-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),214000.0,FRED API,ICSA
+2019-11-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),227000.0,FRED API,ICSA
+2019-11-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),229000.0,FRED API,ICSA
+2019-11-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),221000.0,FRED API,ICSA
+2019-11-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),231000.0,FRED API,ICSA
+2019-12-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),247000.0,FRED API,ICSA
+2019-12-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),236000.0,FRED API,ICSA
+2019-12-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),230000.0,FRED API,ICSA
+2019-12-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),231000.0,FRED API,ICSA
+2020-01-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),224000.0,FRED API,ICSA
+2020-01-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),207000.0,FRED API,ICSA
+2020-01-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),221000.0,FRED API,ICSA
+2020-01-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),210000.0,FRED API,ICSA
+2020-02-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),207000.0,FRED API,ICSA
+2020-02-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),202000.0,FRED API,ICSA
+2020-02-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),209000.0,FRED API,ICSA
+2020-02-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),218000.0,FRED API,ICSA
+2020-02-29,ICSA,US Initial Jobless Claims (Seasonally Adjusted),215000.0,FRED API,ICSA
+2020-03-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),208000.0,FRED API,ICSA
+2020-03-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),273000.0,FRED API,ICSA
+2020-03-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),2914000.0,FRED API,ICSA
+2020-03-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),5946000.0,FRED API,ICSA
+2020-04-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),6137000.0,FRED API,ICSA
+2020-04-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),4869000.0,FRED API,ICSA
+2020-04-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),4201000.0,FRED API,ICSA
+2020-04-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),3446000.0,FRED API,ICSA
+2020-05-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),2796000.0,FRED API,ICSA
+2020-05-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),2335000.0,FRED API,ICSA
+2020-05-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),2176000.0,FRED API,ICSA
+2020-05-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),1921000.0,FRED API,ICSA
+2020-05-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),1639000.0,FRED API,ICSA
+2020-06-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),1575000.0,FRED API,ICSA
+2020-06-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),1473000.0,FRED API,ICSA
+2020-06-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),1467000.0,FRED API,ICSA
+2020-06-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),1446000.0,FRED API,ICSA
+2020-07-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),1413000.0,FRED API,ICSA
+2020-07-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),1468000.0,FRED API,ICSA
+2020-07-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),1393000.0,FRED API,ICSA
+2020-07-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),1260000.0,FRED API,ICSA
+2020-08-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),1044000.0,FRED API,ICSA
+2020-08-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),884000.0,FRED API,ICSA
+2020-08-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),927000.0,FRED API,ICSA
+2020-08-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),876000.0,FRED API,ICSA
+2020-08-29,ICSA,US Initial Jobless Claims (Seasonally Adjusted),881000.0,FRED API,ICSA
+2020-09-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),892000.0,FRED API,ICSA
+2020-09-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),861000.0,FRED API,ICSA
+2020-09-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),859000.0,FRED API,ICSA
+2020-09-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),795000.0,FRED API,ICSA
+2020-10-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),785000.0,FRED API,ICSA
+2020-10-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),839000.0,FRED API,ICSA
+2020-10-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),804000.0,FRED API,ICSA
+2020-10-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),776000.0,FRED API,ICSA
+2020-10-31,ICSA,US Initial Jobless Claims (Seasonally Adjusted),773000.0,FRED API,ICSA
+2020-11-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),737000.0,FRED API,ICSA
+2020-11-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),738000.0,FRED API,ICSA
+2020-11-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),793000.0,FRED API,ICSA
+2020-11-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),737000.0,FRED API,ICSA
+2020-12-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),873000.0,FRED API,ICSA
+2020-12-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),886000.0,FRED API,ICSA
+2020-12-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),815000.0,FRED API,ICSA
+2020-12-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),773000.0,FRED API,ICSA
+2021-01-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),803000.0,FRED API,ICSA
+2021-01-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),890000.0,FRED API,ICSA
+2021-01-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),844000.0,FRED API,ICSA
+2021-01-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),799000.0,FRED API,ICSA
+2021-01-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),803000.0,FRED API,ICSA
+2021-02-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),812000.0,FRED API,ICSA
+2021-02-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),802000.0,FRED API,ICSA
+2021-02-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),702000.0,FRED API,ICSA
+2021-02-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),704000.0,FRED API,ICSA
+2021-03-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),693000.0,FRED API,ICSA
+2021-03-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),699000.0,FRED API,ICSA
+2021-03-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),627000.0,FRED API,ICSA
+2021-03-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),658000.0,FRED API,ICSA
+2021-04-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),645000.0,FRED API,ICSA
+2021-04-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),571000.0,FRED API,ICSA
+2021-04-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),566000.0,FRED API,ICSA
+2021-04-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),574000.0,FRED API,ICSA
+2021-05-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),517000.0,FRED API,ICSA
+2021-05-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),494000.0,FRED API,ICSA
+2021-05-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),467000.0,FRED API,ICSA
+2021-05-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),441000.0,FRED API,ICSA
+2021-05-29,ICSA,US Initial Jobless Claims (Seasonally Adjusted),427000.0,FRED API,ICSA
+2021-06-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),420000.0,FRED API,ICSA
+2021-06-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),428000.0,FRED API,ICSA
+2021-06-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),422000.0,FRED API,ICSA
+2021-06-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),368000.0,FRED API,ICSA
+2021-07-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),371000.0,FRED API,ICSA
+2021-07-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),333000.0,FRED API,ICSA
+2021-07-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),387000.0,FRED API,ICSA
+2021-07-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),380000.0,FRED API,ICSA
+2021-07-31,ICSA,US Initial Jobless Claims (Seasonally Adjusted),379000.0,FRED API,ICSA
+2021-08-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),361000.0,FRED API,ICSA
+2021-08-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),367000.0,FRED API,ICSA
+2021-08-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),358000.0,FRED API,ICSA
+2021-08-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),353000.0,FRED API,ICSA
+2021-09-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),335000.0,FRED API,ICSA
+2021-09-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),342000.0,FRED API,ICSA
+2021-09-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),367000.0,FRED API,ICSA
+2021-09-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),375000.0,FRED API,ICSA
+2021-10-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),312000.0,FRED API,ICSA
+2021-10-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),291000.0,FRED API,ICSA
+2021-10-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),289000.0,FRED API,ICSA
+2021-10-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),269000.0,FRED API,ICSA
+2021-10-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),261000.0,FRED API,ICSA
+2021-11-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),251000.0,FRED API,ICSA
+2021-11-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),250000.0,FRED API,ICSA
+2021-11-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),224000.0,FRED API,ICSA
+2021-11-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),221000.0,FRED API,ICSA
+2021-12-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),206000.0,FRED API,ICSA
+2021-12-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),227000.0,FRED API,ICSA
+2021-12-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),215000.0,FRED API,ICSA
+2021-12-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),217000.0,FRED API,ICSA
+2022-01-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),229000.0,FRED API,ICSA
+2022-01-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),250000.0,FRED API,ICSA
+2022-01-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),246000.0,FRED API,ICSA
+2022-01-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),240000.0,FRED API,ICSA
+2022-01-29,ICSA,US Initial Jobless Claims (Seasonally Adjusted),231000.0,FRED API,ICSA
+2022-02-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),210000.0,FRED API,ICSA
+2022-02-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),234000.0,FRED API,ICSA
+2022-02-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),224000.0,FRED API,ICSA
+2022-02-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),208000.0,FRED API,ICSA
+2022-03-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),222000.0,FRED API,ICSA
+2022-03-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),217000.0,FRED API,ICSA
+2022-03-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),207000.0,FRED API,ICSA
+2022-03-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),214000.0,FRED API,ICSA
+2022-04-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),214000.0,FRED API,ICSA
+2022-04-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),214000.0,FRED API,ICSA
+2022-04-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),210000.0,FRED API,ICSA
+2022-04-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),209000.0,FRED API,ICSA
+2022-04-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),218000.0,FRED API,ICSA
+2022-05-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),204000.0,FRED API,ICSA
+2022-05-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),225000.0,FRED API,ICSA
+2022-05-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),211000.0,FRED API,ICSA
+2022-05-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),199000.0,FRED API,ICSA
+2022-06-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),213000.0,FRED API,ICSA
+2022-06-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),211000.0,FRED API,ICSA
+2022-06-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),214000.0,FRED API,ICSA
+2022-06-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),212000.0,FRED API,ICSA
+2022-07-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),214000.0,FRED API,ICSA
+2022-07-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),212000.0,FRED API,ICSA
+2022-07-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),216000.0,FRED API,ICSA
+2022-07-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),221000.0,FRED API,ICSA
+2022-07-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),228000.0,FRED API,ICSA
+2022-08-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),221000.0,FRED API,ICSA
+2022-08-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),220000.0,FRED API,ICSA
+2022-08-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),215000.0,FRED API,ICSA
+2022-08-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),210000.0,FRED API,ICSA
+2022-09-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),203000.0,FRED API,ICSA
+2022-09-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),195000.0,FRED API,ICSA
+2022-09-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),202000.0,FRED API,ICSA
+2022-09-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),190000.0,FRED API,ICSA
+2022-10-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),203000.0,FRED API,ICSA
+2022-10-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),207000.0,FRED API,ICSA
+2022-10-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),199000.0,FRED API,ICSA
+2022-10-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),202000.0,FRED API,ICSA
+2022-10-29,ICSA,US Initial Jobless Claims (Seasonally Adjusted),202000.0,FRED API,ICSA
+2022-11-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),204000.0,FRED API,ICSA
+2022-11-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),210000.0,FRED API,ICSA
+2022-11-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),220000.0,FRED API,ICSA
+2022-11-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),209000.0,FRED API,ICSA
+2022-12-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),209000.0,FRED API,ICSA
+2022-12-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),209000.0,FRED API,ICSA
+2022-12-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),213000.0,FRED API,ICSA
+2022-12-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),205000.0,FRED API,ICSA
+2022-12-31,ICSA,US Initial Jobless Claims (Seasonally Adjusted),205000.0,FRED API,ICSA
+2023-01-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),210000.0,FRED API,ICSA
+2023-01-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),204000.0,FRED API,ICSA
+2023-01-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),204000.0,FRED API,ICSA
+2023-01-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),200000.0,FRED API,ICSA
+2023-02-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),215000.0,FRED API,ICSA
+2023-02-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),220000.0,FRED API,ICSA
+2023-02-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),217000.0,FRED API,ICSA
+2023-02-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),207000.0,FRED API,ICSA
+2023-03-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),230000.0,FRED API,ICSA
+2023-03-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),222000.0,FRED API,ICSA
+2023-03-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),230000.0,FRED API,ICSA
+2023-03-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),234000.0,FRED API,ICSA
+2023-04-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),217000.0,FRED API,ICSA
+2023-04-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),220000.0,FRED API,ICSA
+2023-04-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),223000.0,FRED API,ICSA
+2023-04-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),209000.0,FRED API,ICSA
+2023-04-29,ICSA,US Initial Jobless Claims (Seasonally Adjusted),213000.0,FRED API,ICSA
+2023-05-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),223000.0,FRED API,ICSA
+2023-05-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),225000.0,FRED API,ICSA
+2023-05-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),227000.0,FRED API,ICSA
+2023-05-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),229000.0,FRED API,ICSA
+2023-06-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),252000.0,FRED API,ICSA
+2023-06-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),256000.0,FRED API,ICSA
+2023-06-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),259000.0,FRED API,ICSA
+2023-06-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),236000.0,FRED API,ICSA
+2023-07-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),248000.0,FRED API,ICSA
+2023-07-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),230000.0,FRED API,ICSA
+2023-07-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),229000.0,FRED API,ICSA
+2023-07-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),231000.0,FRED API,ICSA
+2023-07-29,ICSA,US Initial Jobless Claims (Seasonally Adjusted),238000.0,FRED API,ICSA
+2023-08-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),258000.0,FRED API,ICSA
+2023-08-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),248000.0,FRED API,ICSA
+2023-08-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),240000.0,FRED API,ICSA
+2023-08-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),234000.0,FRED API,ICSA
+2023-09-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),225000.0,FRED API,ICSA
+2023-09-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),225000.0,FRED API,ICSA
+2023-09-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),211000.0,FRED API,ICSA
+2023-09-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),216000.0,FRED API,ICSA
+2023-09-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),216000.0,FRED API,ICSA
+2023-10-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),210000.0,FRED API,ICSA
+2023-10-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),200000.0,FRED API,ICSA
+2023-10-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),214000.0,FRED API,ICSA
+2023-10-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),217000.0,FRED API,ICSA
+2023-11-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),216000.0,FRED API,ICSA
+2023-11-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),230000.0,FRED API,ICSA
+2023-11-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),213000.0,FRED API,ICSA
+2023-11-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),213000.0,FRED API,ICSA
+2023-12-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),215000.0,FRED API,ICSA
+2023-12-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),203000.0,FRED API,ICSA
+2023-12-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),209000.0,FRED API,ICSA
+2023-12-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),212000.0,FRED API,ICSA
+2023-12-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),200000.0,FRED API,ICSA
+2024-01-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),201000.0,FRED API,ICSA
+2024-01-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),195000.0,FRED API,ICSA
+2024-01-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),224000.0,FRED API,ICSA
+2024-01-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),226000.0,FRED API,ICSA
+2024-02-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),213000.0,FRED API,ICSA
+2024-02-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),213000.0,FRED API,ICSA
+2024-02-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),202000.0,FRED API,ICSA
+2024-02-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),212000.0,FRED API,ICSA
+2024-03-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),213000.0,FRED API,ICSA
+2024-03-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),213000.0,FRED API,ICSA
+2024-03-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),213000.0,FRED API,ICSA
+2024-03-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),214000.0,FRED API,ICSA
+2024-03-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),223000.0,FRED API,ICSA
+2024-04-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),213000.0,FRED API,ICSA
+2024-04-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),212000.0,FRED API,ICSA
+2024-04-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),209000.0,FRED API,ICSA
+2024-04-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),207000.0,FRED API,ICSA
+2024-05-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),230000.0,FRED API,ICSA
+2024-05-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),222000.0,FRED API,ICSA
+2024-05-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),216000.0,FRED API,ICSA
+2024-05-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),220000.0,FRED API,ICSA
+2024-06-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),227000.0,FRED API,ICSA
+2024-06-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),240000.0,FRED API,ICSA
+2024-06-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),236000.0,FRED API,ICSA
+2024-06-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),233000.0,FRED API,ICSA
+2024-06-29,ICSA,US Initial Jobless Claims (Seasonally Adjusted),238000.0,FRED API,ICSA
+2024-07-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),223000.0,FRED API,ICSA
+2024-07-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),241000.0,FRED API,ICSA
+2024-07-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),237000.0,FRED API,ICSA
+2024-07-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),248000.0,FRED API,ICSA
+2024-08-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),234000.0,FRED API,ICSA
+2024-08-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),228000.0,FRED API,ICSA
+2024-08-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),232000.0,FRED API,ICSA
+2024-08-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),232000.0,FRED API,ICSA
+2024-08-31,ICSA,US Initial Jobless Claims (Seasonally Adjusted),227000.0,FRED API,ICSA
+2024-09-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),227000.0,FRED API,ICSA
+2024-09-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),223000.0,FRED API,ICSA
+2024-09-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),221000.0,FRED API,ICSA
+2024-09-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),227000.0,FRED API,ICSA
+2024-10-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),258000.0,FRED API,ICSA
+2024-10-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),241000.0,FRED API,ICSA
+2024-10-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),227000.0,FRED API,ICSA
+2024-10-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),219000.0,FRED API,ICSA
+2024-11-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),221000.0,FRED API,ICSA
+2024-11-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),218000.0,FRED API,ICSA
+2024-11-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),216000.0,FRED API,ICSA
+2024-11-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),219000.0,FRED API,ICSA
+2024-11-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),222000.0,FRED API,ICSA
+2024-12-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),238000.0,FRED API,ICSA
+2024-12-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),222000.0,FRED API,ICSA
+2024-12-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),219000.0,FRED API,ICSA
+2024-12-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),212000.0,FRED API,ICSA
+2025-01-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),206000.0,FRED API,ICSA
+2025-01-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),219000.0,FRED API,ICSA
+2025-01-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),223000.0,FRED API,ICSA
+2025-01-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),212000.0,FRED API,ICSA
+2025-02-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),220000.0,FRED API,ICSA
+2025-02-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),216000.0,FRED API,ICSA
+2025-02-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),223000.0,FRED API,ICSA
+2025-02-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),241000.0,FRED API,ICSA
+2025-03-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),224000.0,FRED API,ICSA
+2025-03-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),222000.0,FRED API,ICSA
+2025-03-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),225000.0,FRED API,ICSA
+2025-03-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),224000.0,FRED API,ICSA
+2025-03-29,ICSA,US Initial Jobless Claims (Seasonally Adjusted),220000.0,FRED API,ICSA
+2025-04-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),223000.0,FRED API,ICSA
+2025-04-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),217000.0,FRED API,ICSA
+2025-04-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),224000.0,FRED API,ICSA
+2025-04-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),239000.0,FRED API,ICSA
+2025-05-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),228000.0,FRED API,ICSA
+2025-05-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),226000.0,FRED API,ICSA
+2025-05-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),225000.0,FRED API,ICSA
+2025-05-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),236000.0,FRED API,ICSA
+2025-05-31,ICSA,US Initial Jobless Claims (Seasonally Adjusted),244000.0,FRED API,ICSA
+2025-06-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),246000.0,FRED API,ICSA
+2025-06-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),243000.0,FRED API,ICSA
+2025-06-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),236000.0,FRED API,ICSA
+2025-06-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),231000.0,FRED API,ICSA
+2025-07-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),228000.0,FRED API,ICSA
+2025-07-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),221000.0,FRED API,ICSA
+2025-07-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),218000.0,FRED API,ICSA
+2025-07-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),219000.0,FRED API,ICSA
+2025-08-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),226000.0,FRED API,ICSA
+2025-08-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),224000.0,FRED API,ICSA
+2025-08-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),233000.0,FRED API,ICSA
+2025-08-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),229000.0,FRED API,ICSA
+2025-08-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),236000.0,FRED API,ICSA
+2025-09-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),259000.0,FRED API,ICSA
+2025-09-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),233000.0,FRED API,ICSA
+2025-09-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),219000.0,FRED API,ICSA
+2025-09-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),225000.0,FRED API,ICSA
+2025-10-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),233000.0,FRED API,ICSA
+2025-10-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),222000.0,FRED API,ICSA
+2025-10-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),231000.0,FRED API,ICSA
+2025-10-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),221000.0,FRED API,ICSA
+2025-11-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),228000.0,FRED API,ICSA
+2025-11-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),228000.0,FRED API,ICSA
+2025-11-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),222000.0,FRED API,ICSA
+2025-11-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),218000.0,FRED API,ICSA
+2025-11-29,ICSA,US Initial Jobless Claims (Seasonally Adjusted),216000.0,FRED API,ICSA
+2025-12-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),235000.0,FRED API,ICSA
+2025-12-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),224000.0,FRED API,ICSA
+2025-12-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),215000.0,FRED API,ICSA
+2025-12-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),203000.0,FRED API,ICSA
+2026-01-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),207000.0,FRED API,ICSA
+2026-01-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),201000.0,FRED API,ICSA
+2026-01-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),210000.0,FRED API,ICSA
+2026-01-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),211000.0,FRED API,ICSA
+2026-01-31,ICSA,US Initial Jobless Claims (Seasonally Adjusted),230000.0,FRED API,ICSA
+2026-02-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),230000.0,FRED API,ICSA
+2026-02-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),208000.0,FRED API,ICSA
+2026-02-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),211000.0,FRED API,ICSA
+2026-02-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),214000.0,FRED API,ICSA
+2026-03-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),213000.0,FRED API,ICSA
+2026-03-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),205000.0,FRED API,ICSA
+2026-03-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),211000.0,FRED API,ICSA
+2026-03-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),203000.0,FRED API,ICSA
+2026-04-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),218000.0,FRED API,ICSA
+2026-04-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),208000.0,FRED API,ICSA
+2026-04-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),215000.0,FRED API,ICSA
+2026-04-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),190000.0,FRED API,ICSA
+2026-05-02,ICSA,US Initial Jobless Claims (Seasonally Adjusted),199000.0,FRED API,ICSA
+2026-05-09,ICSA,US Initial Jobless Claims (Seasonally Adjusted),212000.0,FRED API,ICSA
+2026-05-16,ICSA,US Initial Jobless Claims (Seasonally Adjusted),210000.0,FRED API,ICSA
+2026-05-23,ICSA,US Initial Jobless Claims (Seasonally Adjusted),212000.0,FRED API,ICSA
+2026-05-30,ICSA,US Initial Jobless Claims (Seasonally Adjusted),225000.0,FRED API,ICSA
+2026-06-06,ICSA,US Initial Jobless Claims (Seasonally Adjusted),230000.0,FRED API,ICSA
+2026-06-13,ICSA,US Initial Jobless Claims (Seasonally Adjusted),227000.0,FRED API,ICSA
+2026-06-20,ICSA,US Initial Jobless Claims (Seasonally Adjusted),216000.0,FRED API,ICSA
+2026-06-27,ICSA,US Initial Jobless Claims (Seasonally Adjusted),217000.0,FRED API,ICSA
+2026-07-04,ICSA,US Initial Jobless Claims (Seasonally Adjusted),217000.0,FRED API,ICSA
+2026-07-11,ICSA,US Initial Jobless Claims (Seasonally Adjusted),209000.0,FRED API,ICSA
+2026-07-18,ICSA,US Initial Jobless Claims (Seasonally Adjusted),189000.0,FRED API,ICSA
+2026-07-25,ICSA,US Initial Jobless Claims (Seasonally Adjusted),198000.0,FRED API,ICSA
+2026-08-01,ICSA,US Initial Jobless Claims (Seasonally Adjusted),200000.0,FRED API,ICSA
+2026-08-08,ICSA,US Initial Jobless Claims (Seasonally Adjusted),212000.0,FRED API,ICSA
+2026-08-15,ICSA,US Initial Jobless Claims (Seasonally Adjusted),207000.0,FRED API,ICSA
+2026-08-22,ICSA,US Initial Jobless Claims (Seasonally Adjusted),204000.0,FRED API,ICSA
+2026-08-29,ICSA,US Initial Jobless Claims (Seasonally Adjusted),207000.0,FRED API,ICSA
+2026-09-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),207000.0,FRED API,ICSA
+2026-09-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),198000.0,FRED API,ICSA
+2026-09-19,ICSA,US Initial Jobless Claims (Seasonally Adjusted),198000.0,FRED API,ICSA
+2026-09-26,ICSA,US Initial Jobless Claims (Seasonally Adjusted),199000.0,FRED API,ICSA
+2026-10-03,ICSA,US Initial Jobless Claims (Seasonally Adjusted),198000.0,FRED API,ICSA
+2026-10-10,ICSA,US Initial Jobless Claims (Seasonally Adjusted),200000.0,FRED API,ICSA
+2026-10-17,ICSA,US Initial Jobless Claims (Seasonally Adjusted),195000.0,FRED API,ICSA
+2026-10-24,ICSA,US Initial Jobless Claims (Seasonally Adjusted),195000.0,FRED API,ICSA
+2026-10-31,ICSA,US Initial Jobless Claims (Seasonally Adjusted),191000.0,FRED API,ICSA
+2026-11-07,ICSA,US Initial Jobless Claims (Seasonally Adjusted),202000.0,FRED API,ICSA
+2026-11-14,ICSA,US Initial Jobless Claims (Seasonally Adjusted),202000.0,FRED API,ICSA
+2026-11-21,ICSA,US Initial Jobless Claims (Seasonally Adjusted),191000.0,FRED API,ICSA
+2026-11-28,ICSA,US Initial Jobless Claims (Seasonally Adjusted),181000.0,FRED API,ICSA
+2026-12-05,ICSA,US Initial Jobless Claims (Seasonally Adjusted),195000.0,FRED API,ICSA
+2026-12-12,ICSA,US Initial Jobless Claims (Seasonally Adjusted),181000.0,FRED API,ICSA
 2006-06-02,NFCI,Chicago Fed NFCI,-0.568,,
 2006-06-09,NFCI,Chicago Fed NFCI,-0.554,,
 2006-06-16,NFCI,Chicago Fed NFCI,-0.542,,
