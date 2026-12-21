@@ -2,6 +2,8 @@ from __future__ import annotations
 
 from datetime import datetime, timezone
 from pathlib import Path
+import hashlib
+import re
 import shutil
 import sys
 
@@ -108,19 +110,28 @@ def add_dataframe_table(doc: Document, title: str, rows) -> None:
             set_run_font(run, size=10)
 
 
-def archive_previous_docx(path: Path) -> None:
+def memory_revision(bundle) -> str:
+    # The latest scan timestamp changes each run. Do not create a Word backup
+    # unless the human-maintained content or the outcome changelog changed.
+    durable_context = re.sub(
+        r"(?ms)^<!-- routine-memory:start -->\n.*?^<!-- routine-memory:end -->$",
+        "",
+        bundle.active_context,
+    ).strip()
+    digest = hashlib.sha256()
+    for part in (
+        bundle.project_memory, bundle.conversation_log, durable_context,
+        bundle.decision_register.to_csv(index=False), bundle.memory_changelog.to_csv(index=False),
+    ):
+        data = part.encode("utf-8")
+        digest.update(str(len(data)).encode("ascii") + b":" + data)
+    return "project-memory:" + digest.hexdigest()
+
+
+def archive_previous_docx(path: Path, revision: str) -> None:
     if not path.exists():
         return
-    source_files = [
-        PROJECT_MEMORY_FILE,
-        CONVERSATION_LOG_FILE,
-        ACTIVE_CONTEXT_FILE,
-        DECISION_REGISTER_FILE,
-        MEMORY_CHANGELOG_FILE,
-    ]
-    # Routine checks may rebuild the Word view frequently. Archive only when
-    # the underlying memory content changed, preventing archive-file growth.
-    if not any(source.exists() and source.stat().st_mtime > path.stat().st_mtime for source in source_files):
+    if Document(path).core_properties.identifier == revision:
         return
     stamp = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
     archive_path = MEMORY_ARCHIVE_DIR / f"專案記憶與討論摘要_{stamp}.docx"
@@ -131,9 +142,11 @@ def build_doc() -> Path:
     bundle = load_memory_bundle()
     MEMORY_DIR.mkdir(parents=True, exist_ok=True)
     MEMORY_ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
-    archive_previous_docx(MEMORY_DOCX_FILE)
+    revision = memory_revision(bundle)
+    archive_previous_docx(MEMORY_DOCX_FILE, revision)
 
     doc = Document()
+    doc.core_properties.identifier = revision
     section = doc.sections[0]
     section.top_margin = Inches(1)
     section.bottom_margin = Inches(1)
