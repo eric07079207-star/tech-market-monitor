@@ -1,8 +1,6 @@
 from __future__ import annotations
 
 import json
-import csv
-import io
 import os
 import re
 import xml.etree.ElementTree as ET
@@ -33,10 +31,6 @@ BLS_PUBLIC_SERIES = {
 
 BEA_PAGE_SERIES = {
     "PCEPI": {"label": "US PCE YoY"},
-}
-
-DOL_SERIES = {
-    "ICSA": {"label": "US Initial Jobless Claims"},
 }
 
 TREASURY_SERIES = {
@@ -215,7 +209,11 @@ def _fetch_fred_csv(series_id: str, start_ts: pd.Timestamp) -> pd.DataFrame:
         if not api_data.empty:
             return api_data
 
-    url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series_id}&cosd={start_ts:%Y-%m-%d}"
+    url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series_id}"
+    # ICSA is a small weekly series. Request the full public CSV (the date-filtered
+    # URL can be rejected); fetch_fred_series applies the requested start locally.
+    if series_id != "ICSA":
+        url += f"&cosd={start_ts:%Y-%m-%d}"
     for attempt in range(2):
         try:
             response = requests.get(
@@ -417,42 +415,6 @@ def fetch_bea_pce_series(start: date | str | None = None) -> pd.DataFrame:
     return pd.DataFrame(rows).drop_duplicates(subset=["series", "date"]).sort_values("date").reset_index(drop=True)
 
 
-def fetch_dol_initial_claims_series(start: date | str | None = None) -> pd.DataFrame:
-    start_ts = pd.to_datetime(start or default_start_date())
-    try:
-        response = HTTP.get(
-            "https://oui.doleta.gov/unemploy/csv/ar539.csv",
-            timeout=HTTP_TIMEOUT_LONG,
-        )
-        response.raise_for_status()
-    except Exception:
-        return pd.DataFrame(columns=["date", "series", "label", "value", "source", "provider_series"])
-
-    try:
-        reader = csv.DictReader(io.StringIO(response.text))
-        rows = list(reader)
-    except Exception:
-        return pd.DataFrame(columns=["date", "series", "label", "value", "source", "provider_series"])
-
-    if not rows:
-        return pd.DataFrame(columns=["date", "series", "label", "value", "source", "provider_series"])
-
-    data = pd.DataFrame(rows)
-    if "c2" not in data or "c3" not in data:
-        return pd.DataFrame(columns=["date", "series", "label", "value", "source", "provider_series"])
-
-    data["date"] = pd.to_datetime(data["c2"], errors="coerce")
-    data["value"] = pd.to_numeric(data["c3"], errors="coerce")
-    data = data.dropna(subset=["date", "value"])
-    data = data[data["date"] >= start_ts]
-    weekly = data.groupby("date", as_index=False)["value"].sum().sort_values("date")
-    weekly["series"] = "ICSA"
-    weekly["label"] = DOL_SERIES["ICSA"]["label"]
-    weekly["source"] = "DOL"
-    weekly["provider_series"] = "eta539_c3_aggregate"
-    return weekly[["date", "series", "label", "value", "source", "provider_series"]]
-
-
 def fetch_macro_series(start: date | str | None = None, previous: pd.DataFrame | None = None) -> pd.DataFrame:
     previous = previous.copy() if previous is not None else pd.DataFrame()
     official_canonicals = set(BLS_PUBLIC_SERIES)
@@ -463,7 +425,6 @@ def fetch_macro_series(start: date | str | None = None, previous: pd.DataFrame |
         fetch_treasury_yields(start=start),
         fetch_bls_series(start=start),
         fetch_bea_pce_series(start=start),
-        fetch_dol_initial_claims_series(start=start),
     ]
 
     if previous.empty and all(frame.empty for frame in frames):
@@ -473,7 +434,7 @@ def fetch_macro_series(start: date | str | None = None, previous: pd.DataFrame |
 
 def _merge_macro_frames(previous: pd.DataFrame, frames: list[pd.DataFrame]) -> pd.DataFrame:
     pieces = []
-    candidate_series = set(FRED_SERIES) | set(BLS_PUBLIC_SERIES) | set(BEA_PAGE_SERIES) | set(DOL_SERIES)
+    candidate_series = set(FRED_SERIES) | set(BLS_PUBLIC_SERIES) | set(BEA_PAGE_SERIES)
     previous = previous.copy()
     if not previous.empty and "date" in previous:
         previous["date"] = pd.to_datetime(previous["date"], errors="coerce")
@@ -485,6 +446,13 @@ def _merge_macro_frames(previous: pd.DataFrame, frames: list[pd.DataFrame]) -> p
     for series_id in sorted(candidate_series):
         new_slice = combined_new[combined_new["series"] == series_id].copy() if not combined_new.empty else pd.DataFrame()
         old_slice = previous[previous["series"] == series_id].copy() if not previous.empty and "series" in previous else pd.DataFrame()
+        if series_id == "ICSA":
+            # Legacy caches used the unadjusted ETA 539 aggregate under this key.
+            # Keep only provenance-verified, seasonally adjusted FRED rows. If
+            # no compatible data remain, the existing required-series gate
+            # must reject the refresh rather than relabeling old values.
+            old_slice = _official_icsa_rows(old_slice)
+            new_slice = _official_icsa_rows(new_slice)
         merged_slice = _merge_macro_series_slice(new_slice, old_slice)
         if not merged_slice.empty:
             pieces.append(merged_slice)
@@ -498,6 +466,15 @@ def _merge_macro_frames(previous: pd.DataFrame, frames: list[pd.DataFrame]) -> p
         merged["provider_series"] = merged["series"]
     merged = merged.drop_duplicates(subset=["series", "date"], keep="last").sort_values(["series", "date"]).reset_index(drop=True)
     return merged
+
+
+def _official_icsa_rows(frame: pd.DataFrame) -> pd.DataFrame:
+    if not {"source", "provider_series"}.issubset(frame.columns):
+        return frame.iloc[0:0]
+    return frame.loc[
+        frame["source"].isin({"FRED API", "FRED CSV fallback"})
+        & frame["provider_series"].eq("ICSA")
+    ]
 
 
 def _merge_macro_series_slice(new_slice: pd.DataFrame, old_slice: pd.DataFrame) -> pd.DataFrame:
