@@ -15,6 +15,7 @@ sys.path.insert(0, str(ROOT))
 from scripts.export_observation_data import main as export_observation_data_main
 from src.data import cache_path
 from src.health import data_health_report
+from src.routine_memory import sync_routine_memory
 
 REMOTE_CORE_CACHE_FILES = [
     "data/cache/metadata.json",
@@ -169,13 +170,14 @@ def _sync_remote_cache_if_newer(local_metadata: dict) -> tuple[bool, str, dict]:
     return True, "synced local cache from remote main", remote_metadata
 
 
-def _repair_and_refresh() -> list[str]:
+def _repair_and_refresh(metadata: dict) -> list[str]:
     """Apply only deterministic, reversible maintenance actions."""
     from scripts.build_project_memory_doc import build_doc as build_project_memory_doc
 
     actions: list[str] = []
     export_observation_data_main()
     actions.append("重新匯出觀察版資料與中文檢查檔")
+    actions.append(sync_routine_memory(metadata))
     build_project_memory_doc()
     actions.append("刷新專案記憶 Word 摘要")
     return actions
@@ -225,7 +227,7 @@ def main() -> None:
     repair_actions: list[str] = []
     if not args.check_only:
         try:
-            repair_actions = _repair_and_refresh()
+            repair_actions = _repair_and_refresh(metadata)
         except Exception as exc:
             repair_actions.append(f"修復流程失敗：{exc}")
 
