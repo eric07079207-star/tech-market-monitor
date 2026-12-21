@@ -57,6 +57,7 @@ from src.lstm import (
 from src.news import DEFAULT_TSLA_KEYWORDS, fetch_international_news, fetch_news_batch, fetch_symbol_keyword_news
 from src.official_events import OFFICIAL_EVENT_CACHE, official_events_as_historical_evidence, refresh_official_events_if_due
 from src.predictions import build_market_prediction, load_prediction_log, update_prediction_log
+from src.routine_memory import sync_routine_memory
 from src.sentiment import build_market_event_windows, build_sentiment_features
 from src.update_pipeline import (
     FrameValidation,
@@ -184,6 +185,7 @@ def _build_metadata(prices: pd.DataFrame, macro: pd.DataFrame, module_records: l
         "pipeline_failure_count": len(failed),
         "pipeline_failed_modules": failed,
         "pipeline_module_summary": {row["module_name"]: row["status"] for row in module_records},
+        "pipeline_module_scan_utc": {row["module_name"]: row["finished_at_utc"] for row in module_records},
     }
 
 
@@ -771,6 +773,8 @@ def main() -> None:
         f"discovery_news_rows={len(discovery_news)} discovery_candidates_rows={len(discovery_candidates)} "
         f"tsla_focus_rows={len(tsla_keyword_news)}"
     )
+
+    print(f"project memory: {sync_routine_memory(metadata)}")
 
     critical_failures = [row["module_name"] for row in module_records if row["critical"] and row["status"] == "failed"]
     if critical_failures:

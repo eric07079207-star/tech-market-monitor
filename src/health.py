@@ -9,6 +9,47 @@ from .config import FRED_SERIES
 from .data import cache_path
 
 
+_SCAN_MODULES = {
+    "市場價格": "market_prices",
+    "總經資料": "market_macro",
+    "標的新聞": "watchlist_news",
+    "國際新聞": "international_news",
+    "LSTM流程": "lstm_status",
+    "預測紀錄": "prediction_log",
+    "新聞探索": "discovery_news",
+    "候選觀察股": "discovery_candidates",
+    "候選歷史紀錄": "discovery_history",
+    "TSLA專題新聞": "tsla_focus_news",
+    "資料治理摘要": "governance_summary",
+    "市場情緒層": "sentiment_layer",
+    "大盤事件窗": "market_event_windows",
+    "知識圖譜事實層": "kg_fact_events",
+    "知識圖譜敘事層": "kg_narratives",
+    "知識圖譜反應層": "kg_reactions",
+}
+
+_SCAN_RESULTS = {"success": "成功", "fallback": "使用舊快取（未更新）", "failed": "失敗（未驗證更新）", "partial": "部分成功"}
+
+
+def _scan_columns(row: dict, metadata: dict) -> tuple[str, str]:
+    if row["資料項目"] == "更新流程摘要":
+        status = metadata.get("pipeline_status")
+        scan_at = metadata.get("pipeline_finished_at_utc")
+    else:
+        module = _SCAN_MODULES.get(row["資料項目"])
+        status = (metadata.get("pipeline_module_summary") or {}).get(module)
+        scan_at = (metadata.get("pipeline_module_scan_utc") or {}).get(module)
+        if status in _SCAN_RESULTS and not scan_at and metadata.get("pipeline_finished_at_utc"):
+            # Older metadata had the status but not the individual module timestamp.
+            return "未記錄模組時間", _SCAN_RESULTS[status]
+    if status not in _SCAN_RESULTS:
+        return "n/a", "未記錄"
+    result = _SCAN_RESULTS[status]
+    if status == "success" and row.get("_scan_detail"):
+        result += "；" + row["_scan_detail"]
+    return _format_datetimeish(scan_at), result
+
+
 def data_health_report(
     prices: pd.DataFrame,
     macro: pd.DataFrame,
@@ -52,9 +93,13 @@ def data_health_report(
         _row("知識圖譜敘事層", "知識圖譜", "kg/narrative_features.parquet", kg_narratives, "timestamp_utc", "量化敘事與情緒", cache_updated, 72),
         _row("知識圖譜反應層", "知識圖譜", "kg/market_reactions.parquet", kg_reactions, "validated_at_utc", "事件後市場反應", cache_updated, 72),
     ]
+    scan_values = [_scan_columns(row, metadata) for row in rows]
+    for row in rows:
+        row.pop("_scan_detail", None)
     report = pd.DataFrame(rows)
-    if "最近抓取 UTC" in report.columns:
-        report["最新掃描 UTC"] = report["最近抓取 UTC"]
+    index = report.columns.get_loc("最新資料日期") + 1
+    report.insert(index, "最新掃描 UTC", [time for time, _ in scan_values])
+    report.insert(index + 1, "掃描結果", [result for _, result in scan_values])
     return report
 
 
@@ -147,7 +192,7 @@ def _status_row(name: str, category: str, filename: str, status: dict | None, ca
         "資料分類": category,
         "資料項目": name,
         "筆數": int(payload.get("prediction_rows", 0)) + int(payload.get("backtest_rows", 0)),
-        "最新資料日期": _format_dateish(payload.get("last_predict_at_utc") or payload.get("last_backtest_at_utc") or "n/a"),
+        "最新資料日期": _format_dateish(payload.get("prediction_date") or "n/a"),
         "最近抓取 UTC": _format_datetimeish(updated_at),
         "檔案大小": file_size,
         "自動更新": "是",
@@ -184,7 +229,8 @@ def _event_window_row(
         "檔案大小": _file_size(cache_path("market_event_windows.parquet")),
         "自動更新": "是",
         "Streamlit使用": "是",
-        "說明": "VOO/QQQ 20 交易日絕對波動超過 10% 的事件樣本；" + "；".join(event_parts) + f"；掃描結果：{scan_result}",
+        "說明": "VOO/QQQ 20 交易日絕對波動超過 10% 的事件樣本；" + "；".join(event_parts) + f"；{scan_result}",
+        "_scan_detail": scan_result,
     }
 
 
