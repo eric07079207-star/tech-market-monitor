@@ -69,6 +69,7 @@ FRED_SERIES = {
     "CPIAUCSL": "US CPI",
     "UNRATE": "US Unemployment Rate",
     "PAYEMS": "US Nonfarm Payrolls",
+    "ICSA": "US Initial Jobless Claims (Seasonally Adjusted)",
 }
 
 NEWS_QUERIES = {
