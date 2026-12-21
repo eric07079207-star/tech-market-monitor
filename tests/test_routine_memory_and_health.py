@@ -1,11 +1,17 @@
 import csv
 import tempfile
 import unittest
+from dataclasses import replace
+from unittest.mock import patch
+
+from docx import Document
 from pathlib import Path
 
 import exchange_calendars as xcals
 import pandas as pd
 
+from scripts.build_project_memory_doc import archive_previous_docx, memory_revision
+from src.project_memory import MemoryBundle
 from src.health import data_health_report
 from src.lstm import build_lstm_feature_table, build_lstm_monitor_feature_table
 from src.routine_memory import sync_routine_memory
@@ -67,6 +73,30 @@ class RoutineMemoryTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "changelog"):
             self.sync(metadata())
         self.assertEqual(self.active.read_bytes(), original)
+
+
+    def test_word_archive_tracks_meaningful_changes_not_scan_time(self):
+        self.sync(metadata())
+        empty = pd.DataFrame()
+        initial = MemoryBundle("", "", self.active.read_text(encoding="utf-8"),
+                               empty, pd.DataFrame(self.rows()), empty, empty, self.active.parent)
+        revision = memory_revision(initial)
+        self.sync(metadata("2026-12-22T00:01:00Z"))
+        replay = replace(initial, active_context=self.active.read_text(encoding="utf-8"),
+                         memory_changelog=pd.DataFrame(self.rows()))
+        self.assertEqual(memory_revision(replay), revision)
+        output = self.active.parent / "memory.docx"
+        doc = Document()
+        doc.core_properties.identifier = revision
+        doc.save(output)
+        with patch("scripts.build_project_memory_doc.MEMORY_ARCHIVE_DIR", self.active.parent):
+            archive_previous_docx(output, memory_revision(replay))
+            self.assertEqual(len(list(self.active.parent.glob("*.docx"))), 1)
+            self.sync(metadata("2026-12-22T01:01:00Z", "failed", ("market_macro",)))
+            failed = replace(replay, memory_changelog=pd.DataFrame(self.rows()))
+            self.assertNotEqual(memory_revision(failed), revision)
+            archive_previous_docx(output, memory_revision(failed))
+            self.assertEqual(len(list(self.active.parent.glob("*.docx"))), 2)
 
 
 class HealthAndInferenceTests(unittest.TestCase):
