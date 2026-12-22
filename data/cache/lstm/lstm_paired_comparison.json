@@ -1,11 +1,11 @@
 {
   "status": "paired_retrospective_not_fresh_oos",
-  "rows": 754,
-  "signal_dates": 284,
-  "incumbent_accuracy": 0.4761273209549072,
-  "challenger_accuracy": 0.45490716180371354,
-  "accuracy_difference": -0.02122015915119363,
-  "challenger_up_rate": 0.3037135278514589,
-  "always_up_accuracy": 0.5517241379310345,
-  "always_down_accuracy": 0.4482758620689655
+  "rows": 192,
+  "signal_dates": 192,
+  "incumbent_accuracy": 0.5520833333333334,
+  "challenger_accuracy": 0.46875,
+  "accuracy_difference": -0.08333333333333337,
+  "challenger_up_rate": 0.16666666666666666,
+  "always_up_accuracy": 0.5,
+  "always_down_accuracy": 0.5
 }
