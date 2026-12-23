@@ -100,7 +100,8 @@ def main():
     now = pd.Timestamp.now(tz="UTC")
     raw = pd.read_parquet(ROOT / "data/cache/prices.parquet")
     prices, integrity = completed_prices(raw[raw.symbol.isin(SYMBOLS + MARKETS)], now)
-    if prices.date.max() < pd.Timestamp(integrity["last_completed_session"]):
+    from src.price_quality import price_quality
+    if not price_quality(prices, now=now, expected=str(pd.Timestamp(integrity["last_completed_session"]).date()), symbols=SYMBOLS + MARKETS)["ready"]:
         raise RuntimeError("Price cache has not reached the latest completed session; keep last good shadow cache")
     log_path = CACHE / "shadow_predictions.parquet"
     log = pd.read_parquet(log_path) if log_path.exists() else pd.DataFrame()

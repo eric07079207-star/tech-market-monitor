@@ -10,6 +10,7 @@ sys.path.insert(0, str(ROOT))
 
 from src.ai_summary import build_openai_summary, load_cached_ai_summary, openai_configuration_status, save_ai_summary
 from src.data import cache_path
+from src.price_quality import price_quality
 from src.indicators import add_price_indicators, detect_anomalies, latest_snapshot
 from src.news import portfolio_news_impact
 from src.portfolio import load_portfolio_config
@@ -40,6 +41,10 @@ def main() -> None:
 
     if prices.empty:
         raise RuntimeError("prices.parquet is missing or empty")
+
+    if not price_quality(prices)["ready"]:
+        print("skip ai summary: stale or missing daily price observations")
+        return
 
     indicators = add_price_indicators(prices)
     snapshot = latest_snapshot(indicators)

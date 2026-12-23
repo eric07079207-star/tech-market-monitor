@@ -11,7 +11,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from src.config import FRED_SERIES, NEWS_QUERIES, default_start_date
-from src.data import fetch_macro_series, fetch_price_history, load_cached_market_data
+from src.data import fetch_macro_series, fetch_price_history, fetch_individual_price_history, load_cached_market_data
+from src.price_quality import price_quality, macro_quality, choose_histories
 from src.discovery import (
     build_discovery_candidates,
     fetch_discovery_news,
@@ -174,6 +175,8 @@ def _build_metadata(prices: pd.DataFrame, macro: pd.DataFrame, module_records: l
     return {
         "updated_at_utc": fetched_at_utc,
         "start": str(default_start_date()),
+        "price_quality": price_quality(prices),
+        "macro_quality": macro_quality(macro),
         "price_rows": int(len(prices)),
         "macro_rows": int(len(macro)),
         "pipeline_run_id": RUN_ID,
@@ -235,7 +238,15 @@ def main() -> None:
 
     # Market data
     try:
-        fresh_prices = fetch_price_history(start=default_start_date())
+        previous_prices = load_cached_frame("prices.parquet")
+        try:
+            incoming_prices = fetch_price_history(start=default_start_date())
+        except Exception as exc:
+            print(f"batch quote retrieval failed: {exc}")
+            incoming_prices = pd.DataFrame()
+        expected = price_quality(incoming_prices)["expected_session"]
+        fresh_prices, price_sources = choose_histories(incoming_prices, previous_prices,
+            lambda symbol: fetch_individual_price_history(symbol, start=default_start_date()), expected)
         previous_macro = load_cached_frame("macro.parquet")
         fresh_macro = fetch_macro_series(start=default_start_date(), previous=previous_macro)
     except Exception as exc:
@@ -243,7 +254,7 @@ def main() -> None:
         fresh_macro = pd.DataFrame()
         _record(module_records, "market_data", "主資料", "failed", f"exception: {exc}", True)
     else:
-        _write_frame_module(
+        written_prices = _write_frame_module(
             module_records,
             module_name="market_prices",
             category="主資料",
@@ -253,6 +264,10 @@ def main() -> None:
             critical=True,
             latest_columns=["date"],
         )
+        coverage = price_quality(written_prices)
+        if not coverage["ready"] and module_records[-1]["status"] == "success":
+            module_records[-1].update(status="fallback", message="daily bars missing/stale: " + ", ".join(coverage["blocked_symbols"]))
+        print(f"price coverage {coverage['expected_session']}: blocked={coverage['blocked_symbols']}; source={price_sources}")
         required_macro = {"DGS10", "DGS2", "T10Y2Y", "CPIAUCSL", "UNRATE", "PAYEMS", "PCEPI", "ICSA"}
         optional_macro = {"BAMLH0A0HYM2", "BAMLC0A0CM", "NFCI"}
         available_macro = set(fresh_macro.get("series", pd.Series(dtype=str)).dropna().astype(str))
@@ -295,6 +310,7 @@ def main() -> None:
                 )
 
     prices, macro = _current_market()
+    price_ready = price_quality(prices)["ready"]
 
     # News modules
     try:
@@ -374,6 +390,8 @@ def main() -> None:
 
     # Discovery derived data
     try:
+        if not price_ready:
+            raise RuntimeError("price freshness guard: retained previous results")
         discovery_mentions, discovery_candidates = build_discovery_candidates(discovery_news, top_n=15)
         discovery_mentions = _stamp_fetch_time(discovery_mentions, fetched_at_utc)
         discovery_candidates = _stamp_fetch_time(discovery_candidates, fetched_at_utc)
@@ -455,6 +473,8 @@ def main() -> None:
 
     # Sentiment layer
     try:
+        if not price_ready:
+            raise RuntimeError("price freshness guard: retained previous results")
         sentiment = build_sentiment_features(prices, macro, news, international_news)
         market_event_windows = build_market_event_windows(prices, sentiment)
     except Exception as exc:
@@ -485,6 +505,8 @@ def main() -> None:
 
     # Knowledge graph
     try:
+        if not price_ready:
+            raise RuntimeError("price freshness guard: retained previous results")
         kg = build_knowledge_graph(news, international_news, prices, macro, regime_context=regime, run_date=fetched_at_utc[:10])
     except Exception as exc:
         _record(module_records, "knowledge_graph", "知識圖譜", "fallback", f"exception: {exc}", False)
@@ -617,6 +639,8 @@ def main() -> None:
     # point-in-time fundamentals instead of fabricating historical context.
     historical_samples = load_cached_frame(str(HISTORICAL_BACKTEST_CACHE.relative_to(HISTORICAL_BACKTEST_CACHE.parents[1])))
     try:
+        if not price_ready:
+            raise RuntimeError("price freshness guard: retained previous results")
         historical_samples = annotate_sample_fundamental_coverage(build_stratified_market_samples(prices), fundamentals)
         historical_evidence = load_historical_event_evidence()
         official_evidence = official_events_as_historical_evidence(historical_samples, official_events)
@@ -642,6 +666,8 @@ def main() -> None:
     # Keep readiness and factor reports separate from the sample source. This makes
     # missing historical event evidence visible instead of silently turning it into a signal.
     try:
+        if not price_ready:
+            raise RuntimeError("price freshness guard: retained previous results")
         kg_readiness = build_kg_backtest_readiness(historical_samples)
         _write_frame_module(
             module_records,
@@ -657,6 +683,8 @@ def main() -> None:
         _record(module_records, "kg_historical_backtest_readiness", "回測", "fallback", f"exception: {exc}", False)
 
     try:
+        if not price_ready:
+            raise RuntimeError("price freshness guard: retained previous results")
         historical_evidence = locals().get("historical_evidence", load_historical_event_evidence())
         historical_kg_backtest = build_historical_kg_backtest(historical_samples, historical_evidence)
         _write_frame_module(
@@ -674,6 +702,8 @@ def main() -> None:
         _record(module_records, "historical_kg_backtest", "回測", "fallback", f"exception: {exc}", False)
 
     try:
+        if not price_ready:
+            raise RuntimeError("price freshness guard: retained previous results")
         factor_report = build_factor_effectiveness(historical_samples)
         _write_frame_module(
             module_records,
@@ -690,6 +720,8 @@ def main() -> None:
 
     # Prediction log
     try:
+        if not price_ready:
+            raise RuntimeError("price freshness guard: retained previous results")
         prediction = build_market_prediction(regime, conclusion, snapshot)
         existing_log = load_prediction_log()
         prediction_log = update_prediction_log(indicators, prediction, existing_log=existing_log, save=False)
@@ -710,6 +742,8 @@ def main() -> None:
 
     # LSTM daily monitoring artifacts. Training features are intentionally untouched here.
     try:
+        if not price_ready:
+            raise RuntimeError("price freshness guard: retained previous results")
         if not LSTM_TRAIN_FEATURE_CACHE.exists() and LSTM_LEGACY_FEATURE_CACHE.exists():
             LSTM_TRAIN_FEATURE_CACHE.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(LSTM_LEGACY_FEATURE_CACHE, LSTM_TRAIN_FEATURE_CACHE)
@@ -744,6 +778,7 @@ def main() -> None:
             _record(module_records, "lstm_status", "模型", "failed", f"exception: {exc}", False)
 
     metadata = _build_metadata(prices, macro, module_records, started_at_utc, now_utc())
+    metadata["price_quality"]["retrieval"] = locals().get("price_sources", {})
     safe_write_json("metadata.json", metadata)
     append_update_logs(
         {

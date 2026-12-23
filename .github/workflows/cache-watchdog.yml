@@ -16,6 +16,10 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pandas exchange-calendars==4.13.2
       - name: Check cache timestamp
         id: freshness
         run: python scripts/check_refresh_freshness.py >> "$GITHUB_OUTPUT"

@@ -135,6 +135,8 @@ def build_payload(cache: Path, memory_dir: Path) -> dict:
         },
         "observations": {
             "market_prices": _source_dates(cache, "prices.parquet", "symbol"),
+            "price_quality": metadata.get("price_quality", {}),
+            "macro_quality": metadata.get("macro_quality", {}),
             "market_macro": _source_dates(cache, "macro.parquet", "series"),
         },
         "models": {

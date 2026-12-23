@@ -71,6 +71,17 @@ def main() -> None:
     if any("持倉頁密碼" in widget.label for widget in app_test.text_input):
         raise RuntimeError("private_portfolio_input_visible")
     print("dashboard_navigation_ok five main tabs, no private portfolio input")
+    from src.price_quality import price_quality, complete_bars
+    price_path = ROOT / "data/cache/prices.parquet"
+    if price_path.exists():
+        raw = pd.read_parquet(price_path)
+        quality = price_quality(raw)
+        quality = price_quality(complete_bars(raw, quality["expected_session"]), expected=quality["expected_session"])
+        if not quality["ready"]:
+            warnings = [str(w.value) for w in app_test.warning]
+            if not any("暫停即時技術訊號" in w for w in warnings):
+                raise RuntimeError("stale_price_guard_not_visible")
+            print("stale_price_guard_ok")
 
     print(f"streamlit_ok title_count={len(app_test.title)} markdown_count={len(app_test.markdown)}")
 
