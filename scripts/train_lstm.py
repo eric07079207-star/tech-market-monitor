@@ -14,6 +14,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
+from src.price_quality import price_quality, complete_bars
 from src.lstm import (
     LSTM_BACKTEST_CACHE,
     LSTM_DIR,
@@ -117,6 +118,11 @@ def main() -> None:
     if not PRICE_CACHE.exists():
         raise RuntimeError("prices.parquet is missing; run scripts/update_data.py first.")
     prices = pd.read_parquet(PRICE_CACHE)
+    coverage = price_quality(prices)
+    prices = complete_bars(prices, coverage["expected_session"])
+    if not price_quality(prices, expected=coverage["expected_session"])["ready"]:
+        print("skip LSTM training and inference: incomplete latest daily data")
+        return
     if "date" in prices:
         prices["date"] = pd.to_datetime(prices["date"])
 

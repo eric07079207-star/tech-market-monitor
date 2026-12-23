@@ -49,6 +49,7 @@ except ImportError:  # pragma: no cover - protects Streamlit Cloud during partia
     def latest_ai_history_entry(history: pd.DataFrame | None = None) -> dict:
         return {}
 from src.config import ETF_TICKERS, NEWS_QUERIES, STOCK_TICKERS, default_start_date
+from src.price_quality import price_quality, macro_quality, complete_bars
 try:
     from src.config import ANNUAL_PICK_TICKERS
 except ImportError:  # pragma: no cover - protects Streamlit Cloud during partial redeploys
@@ -831,6 +832,38 @@ if prices.empty:
     st.error("目前沒有市場資料。請等待 GitHub Actions 完成下一次資料更新。")
     st.stop()
 
+# Do not present stale daily observations as live signals. Keep the five
+# navigation categories and independent evidence accessible during degradation.
+coverage = price_quality(prices)
+prices = complete_bars(prices, coverage["expected_session"])
+coverage = price_quality(prices, expected=coverage["expected_session"])
+if not coverage["ready"]:
+    st.warning("行情資料未通過最新交易日驗證；暫停即時技術訊號、模型預測與 AI 交易解讀。歷史資料保留。")
+    st.caption(f"應有完整美股交易日：{coverage['expected_session'] or '無法核實'}；不以快取寫入時間替代行情日期。")
+    t_market, t_macro, t_stocks, t_research, t_system = st.tabs(["市場總覽", "總經與信用市場", "個股研究與候選股", "量化研究", "系統管理"])
+    with t_market:
+        st.info("目前僅顯示最後可驗證的歷史行情，不發布新的市場方向判斷。")
+        st.dataframe(prices.sort_values("date").groupby("symbol").tail(1)[["symbol", "date", "close"]], hide_index=True)
+        st.subheader("最新新聞（不與過期行情配對）")
+        st.dataframe(load_news(news_days), hide_index=True)
+    with t_macro:
+        from src.dashboard_macro import macro_observations
+        st.dataframe(macro_observations(macro), hide_index=True)
+        st.caption("信用利差、利率等依各自觀測日呈現；未宣稱同步資金流入。")
+    with t_stocks:
+        st.info("個股新訊號暫停，歷史價格及新聞仍可查閱。")
+        st.dataframe(prices.sort_values("date").groupby("symbol").tail(1)[["symbol", "date", "close"]], hide_index=True)
+    with t_research:
+        st.info("價格相關預測及技術訊號暫停；既有回測與模型歷史未刪除。")
+        st.json(load_lstm_evaluation())
+    with t_system:
+        st.subheader("逐檔行情資料品質")
+        st.dataframe(pd.DataFrame.from_dict(coverage["by_symbol"], orient="index").rename(columns={"latest":"觀測日", "status":"狀態"}))
+        st.subheader("總經資料發布週期")
+        st.dataframe(pd.DataFrame.from_dict(macro_quality(macro), orient="index"))
+        st.caption(f"快取更新：{load_metadata().get('updated_at_utc', '未知')}（非行情日期）")
+    st.stop()
+
 news = load_news(news_days)
 international_news = load_international_news(min(news_days, 7))
 discovery_news, discovery_mentions, discovery_candidates, discovery_history = load_discovery()
@@ -883,7 +916,7 @@ tsla_keyword_summary = summarize_keyword_news(keyword_discovery_news, "TSLA")
 last_date = pd.to_datetime(snapshot["date"]).max().date() if not snapshot.empty else None
 updated_at = metadata.get("updated_at_utc", "尚未寫入")
 pipeline_status = str(metadata.get("pipeline_status", "") or "")
-pipeline_badge = "資料已同步" if pipeline_status == "success" else "快取保護中"
+pipeline_badge = "行情已驗證" if pipeline_status == "success" else "快取保護中"
 st.markdown(
     f"""
     <div class="terminal-hero">
@@ -2116,6 +2149,10 @@ with tab_research:
         render_research_detail()
 
 with tab_system:
+    st.subheader("逐檔行情資料品質")
+    st.dataframe(pd.DataFrame.from_dict(coverage["by_symbol"], orient="index").rename(columns={"latest":"觀測日", "status":"狀態"}))
+    st.subheader("總經資料發布週期")
+    st.dataframe(pd.DataFrame.from_dict(macro_quality(macro), orient="index"))
     health_tab, memory_tab, api_tab = st.tabs(["資料健康", "專案記憶", "API 用量與成本"])
     with health_tab:
         st.subheader("資料健康檢查")

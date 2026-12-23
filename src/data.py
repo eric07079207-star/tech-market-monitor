@@ -164,6 +164,13 @@ def fetch_price_history(
     return prices.reset_index(drop=True)
 
 
+def fetch_individual_price_history(symbol: str, start: date | str | None = None) -> pd.DataFrame:
+    """Same adjusted-price convention as yf.download; individual endpoint retry."""
+    raw = yf.Ticker(symbol).history(start=str(start or default_start_date()),
+                                    auto_adjust=True, actions=False, timeout=YFINANCE_TIMEOUT)
+    return _normalize_yfinance(raw, [symbol])
+
+
 def _chunked(items: list[str], size: int) -> Iterable[list[str]]:
     for index in range(0, len(items), max(size, 1)):
         yield items[index : index + max(size, 1)]
