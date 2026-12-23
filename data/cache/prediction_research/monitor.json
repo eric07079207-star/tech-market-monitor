@@ -1,19 +1,14 @@
 {
-  "scanned_at_utc": "2026-12-23T06:29:12.442061+00:00",
-  "source_last_date": "2026-12-22",
-  "rows": 672,
-  "settled": 424,
-  "waiting": [
-    "1D: cached signal 2026-12-21 is too old for a new next-open prediction",
-    "5D: cached signal 2026-12-21 is too old for a new next-open prediction",
-    "10D: cached signal 2026-12-21 is too old for a new next-open prediction",
-    "20D: cached signal 2026-12-21 is too old for a new next-open prediction"
-  ],
-  "status": "waiting_for_next_close",
+  "scanned_at_utc": "2026-12-23T22:39:39.283868+00:00",
+  "source_last_date": "2026-12-23",
+  "rows": 704,
+  "settled": 440,
+  "waiting": [],
+  "status": "shadow_updated",
   "model_status": "unproven_no_production_promotion",
   "integrity": {
     "unfinished_or_non_session_rows_excluded": 3,
-    "last_completed_session": "2026-12-22",
+    "last_completed_session": "2026-12-23",
     "missing_sessions_policy": "no forward-fill of prices or targets"
   },
   "last_research_drift_warning_count": 82,
@@ -23,819 +18,819 @@
     {
       "horizon": 1,
       "feature": "ret1",
-      "psi": 0.10420270487343271,
+      "psi": 0.10216113531867975,
       "warning": false
     },
     {
       "horizon": 1,
       "feature": "ret5",
-      "psi": 0.10997722574443171,
+      "psi": 0.126063645265714,
       "warning": false
     },
     {
       "horizon": 1,
       "feature": "ret20",
-      "psi": 0.21860267261429586,
+      "psi": 0.24142576490269668,
       "warning": false
     },
     {
       "horizon": 1,
       "feature": "ret60",
-      "psi": 0.16604861914046667,
+      "psi": 0.19180052057361835,
       "warning": false
     },
     {
       "horizon": 1,
       "feature": "dist20",
-      "psi": 0.18679081193949953,
+      "psi": 0.19233048871166264,
       "warning": false
     },
     {
       "horizon": 1,
       "feature": "dist50",
-      "psi": 0.2479773285654417,
-      "warning": false
+      "psi": 0.26203804297026345,
+      "warning": true
     },
     {
       "horizon": 1,
       "feature": "dist200",
-      "psi": 0.3116068239212477,
+      "psi": 0.31334378265500806,
       "warning": true
     },
     {
       "horizon": 1,
       "feature": "vol20",
-      "psi": 0.4071183779863185,
+      "psi": 0.4050586392438043,
       "warning": true
     },
     {
       "horizon": 1,
       "feature": "vol60",
-      "psi": 0.9388126566353379,
+      "psi": 0.9397460768649144,
       "warning": true
     },
     {
       "horizon": 1,
       "feature": "volume_ratio",
-      "psi": 0.03737772576227651,
+      "psi": 0.030418452541349388,
       "warning": false
     },
     {
       "horizon": 1,
       "feature": "range",
-      "psi": 0.29657010861407324,
+      "psi": 0.2650187137450806,
       "warning": true
     },
     {
       "horizon": 1,
       "feature": "gap",
-      "psi": 0.23716361210542408,
-      "warning": false
+      "psi": 0.25195014441089925,
+      "warning": true
     },
     {
       "horizon": 1,
       "feature": "drawdown252",
-      "psi": 0.2208503416398599,
+      "psi": 0.23902608777841652,
       "warning": false
     },
     {
       "horizon": 1,
       "feature": "QQQ_ret5",
-      "psi": 1.2032096836361008,
+      "psi": 1.196195521053574,
       "warning": true
     },
     {
       "horizon": 1,
       "feature": "QQQ_ret20",
-      "psi": 1.528700028161392,
+      "psi": 1.5432981026114294,
       "warning": true
     },
     {
       "horizon": 1,
       "feature": "QQQ_vol20",
-      "psi": 4.179184839365749,
+      "psi": 3.6369879283087956,
       "warning": true
     },
     {
       "horizon": 1,
       "feature": "SPY_ret5",
-      "psi": 0.3780326693290436,
+      "psi": 0.3897745742087426,
       "warning": true
     },
     {
       "horizon": 1,
       "feature": "SPY_ret20",
-      "psi": 1.875301544817924,
+      "psi": 1.8816044027932197,
       "warning": true
     },
     {
       "horizon": 1,
       "feature": "SPY_vol20",
-      "psi": 3.4545231022179292,
+      "psi": 3.454381220111264,
       "warning": true
     },
     {
       "horizon": 1,
       "feature": "SMH_ret5",
-      "psi": 1.0174369615594552,
+      "psi": 1.0054586603173619,
       "warning": true
     },
     {
       "horizon": 1,
       "feature": "SMH_ret20",
-      "psi": 1.9210007425605993,
+      "psi": 1.8559910306315235,
       "warning": true
     },
     {
       "horizon": 1,
       "feature": "SMH_vol20",
-      "psi": 5.007823435858594,
+      "psi": 5.080185358366873,
       "warning": true
     },
     {
       "horizon": 1,
       "feature": "TLT_ret5",
-      "psi": 0.1240007309787943,
+      "psi": 0.16089524891269583,
       "warning": false
     },
     {
       "horizon": 1,
       "feature": "TLT_ret20",
-      "psi": 0.15734312601146813,
+      "psi": 0.1765587827620383,
       "warning": false
     },
     {
       "horizon": 1,
       "feature": "TLT_vol20",
-      "psi": 3.757931378567148,
+      "psi": 4.879306853638326,
       "warning": true
     },
     {
       "horizon": 1,
       "feature": "HYG_ret5",
-      "psi": 0.9536149512528415,
+      "psi": 0.901872645648564,
       "warning": true
     },
     {
       "horizon": 1,
       "feature": "HYG_ret20",
-      "psi": 1.9133603273543605,
+      "psi": 1.8782067852906583,
       "warning": true
     },
     {
       "horizon": 1,
       "feature": "HYG_vol20",
-      "psi": 4.842393507710348,
+      "psi": 4.831451878823293,
       "warning": true
     },
     {
       "horizon": 1,
       "feature": "^VIX_ret5",
-      "psi": 0.3530272716759671,
+      "psi": 0.8919282609765359,
       "warning": true
     },
     {
       "horizon": 1,
       "feature": "^VIX_ret20",
-      "psi": 0.40307085050914326,
+      "psi": 0.3833206265664926,
       "warning": true
     },
     {
       "horizon": 1,
       "feature": "^VIX_vol20",
-      "psi": 2.499517459401867,
+      "psi": 1.954727851071082,
       "warning": true
     },
     {
       "horizon": 1,
       "feature": "qqq_dist200",
-      "psi": 1.9313121413216112,
+      "psi": 1.9708760815988056,
       "warning": true
     },
     {
       "horizon": 1,
       "feature": "relative20",
-      "psi": 0.171090419573751,
+      "psi": 0.17122352797450419,
       "warning": false
     },
     {
       "horizon": 1,
       "feature": "relative60",
-      "psi": 0.1864769316625483,
+      "psi": 0.19871471632087773,
       "warning": false
     },
     {
       "horizon": 5,
       "feature": "ret1",
-      "psi": 0.1041772223394244,
+      "psi": 0.10163303905846455,
       "warning": false
     },
     {
       "horizon": 5,
       "feature": "ret5",
-      "psi": 0.10985175942337834,
+      "psi": 0.12620742798711604,
       "warning": false
     },
     {
       "horizon": 5,
       "feature": "ret20",
-      "psi": 0.21856800668988838,
+      "psi": 0.24139369275931732,
       "warning": false
     },
     {
       "horizon": 5,
       "feature": "ret60",
-      "psi": 0.16608171804820782,
+      "psi": 0.19183390942190015,
       "warning": false
     },
     {
       "horizon": 5,
       "feature": "dist20",
-      "psi": 0.18362404471925456,
+      "psi": 0.18913045590124572,
       "warning": false
     },
     {
       "horizon": 5,
       "feature": "dist50",
-      "psi": 0.24568320919874725,
-      "warning": false
+      "psi": 0.25990880587968285,
+      "warning": true
     },
     {
       "horizon": 5,
       "feature": "dist200",
-      "psi": 0.31500198576261673,
+      "psi": 0.31669855590175866,
       "warning": true
     },
     {
       "horizon": 5,
       "feature": "vol20",
-      "psi": 0.40707288872066333,
+      "psi": 0.4050110068290874,
       "warning": true
     },
     {
       "horizon": 5,
       "feature": "vol60",
-      "psi": 0.9389867669386512,
+      "psi": 0.9399172904625491,
       "warning": true
     },
     {
       "horizon": 5,
       "feature": "volume_ratio",
-      "psi": 0.03738070247224795,
+      "psi": 0.030423202611956048,
       "warning": false
     },
     {
       "horizon": 5,
       "feature": "range",
-      "psi": 0.29660084206062953,
+      "psi": 0.26504681553231524,
       "warning": true
     },
     {
       "horizon": 5,
       "feature": "gap",
-      "psi": 0.2370859483550842,
-      "warning": false
+      "psi": 0.25186682848849806,
+      "warning": true
     },
     {
       "horizon": 5,
       "feature": "drawdown252",
-      "psi": 0.22091508910629143,
+      "psi": 0.2390822675403319,
       "warning": false
     },
     {
       "horizon": 5,
       "feature": "QQQ_ret5",
-      "psi": 1.202804300341184,
+      "psi": 1.1957727842232952,
       "warning": true
     },
     {
       "horizon": 5,
       "feature": "QQQ_ret20",
-      "psi": 1.5259964213257116,
+      "psi": 1.540684019336152,
       "warning": true
     },
     {
       "horizon": 5,
       "feature": "QQQ_vol20",
-      "psi": 4.179422244453714,
+      "psi": 3.6357175424431953,
       "warning": true
     },
     {
       "horizon": 5,
       "feature": "SPY_ret5",
-      "psi": 0.37787953106022515,
+      "psi": 0.3898256613757334,
       "warning": true
     },
     {
       "horizon": 5,
       "feature": "SPY_ret20",
-      "psi": 1.8773822335805082,
+      "psi": 1.8837413613101135,
       "warning": true
     },
     {
       "horizon": 5,
       "feature": "SPY_vol20",
-      "psi": 3.4527864345765105,
+      "psi": 3.4527082448362765,
       "warning": true
     },
     {
       "horizon": 5,
       "feature": "SMH_ret5",
-      "psi": 1.01806545321176,
+      "psi": 1.006076802357714,
       "warning": true
     },
     {
       "horizon": 5,
       "feature": "SMH_ret20",
-      "psi": 1.9210244104077177,
+      "psi": 1.8558307400364402,
       "warning": true
     },
     {
       "horizon": 5,
       "feature": "SMH_vol20",
-      "psi": 5.017528360287629,
+      "psi": 5.090186874766574,
       "warning": true
     },
     {
       "horizon": 5,
       "feature": "TLT_ret5",
-      "psi": 0.12394463182305575,
+      "psi": 0.1606682005643811,
       "warning": false
     },
     {
       "horizon": 5,
       "feature": "TLT_ret20",
-      "psi": 0.15736943246167623,
+      "psi": 0.1767754574933622,
       "warning": false
     },
     {
       "horizon": 5,
       "feature": "TLT_vol20",
-      "psi": 3.758388436600012,
+      "psi": 4.878970428109232,
       "warning": true
     },
     {
       "horizon": 5,
       "feature": "HYG_ret5",
-      "psi": 0.9530982672084086,
+      "psi": 0.9012744774191496,
       "warning": true
     },
     {
       "horizon": 5,
       "feature": "HYG_ret20",
-      "psi": 1.90162750827466,
+      "psi": 1.8621122279242748,
       "warning": true
     },
     {
       "horizon": 5,
       "feature": "HYG_vol20",
-      "psi": 4.83130553222512,
+      "psi": 4.836650822374555,
       "warning": true
     },
     {
       "horizon": 5,
       "feature": "^VIX_ret5",
-      "psi": 0.35259608874716264,
+      "psi": 0.891126380489723,
       "warning": true
     },
     {
       "horizon": 5,
       "feature": "^VIX_ret20",
-      "psi": 0.4434253143614171,
+      "psi": 0.4184505580034555,
       "warning": true
     },
     {
       "horizon": 5,
       "feature": "^VIX_vol20",
-      "psi": 2.500346738788088,
+      "psi": 1.954231522953048,
       "warning": true
     },
     {
       "horizon": 5,
       "feature": "qqq_dist200",
-      "psi": 1.9310920458536454,
+      "psi": 1.9706302579176018,
       "warning": true
     },
     {
       "horizon": 5,
       "feature": "relative20",
-      "psi": 0.17144403138949743,
+      "psi": 0.17173506134310865,
       "warning": false
     },
     {
       "horizon": 5,
       "feature": "relative60",
-      "psi": 0.18640121161837617,
+      "psi": 0.19867364912127788,
       "warning": false
     },
     {
       "horizon": 10,
       "feature": "ret1",
-      "psi": 0.1041771320444821,
+      "psi": 0.10213214468285903,
       "warning": false
     },
     {
       "horizon": 10,
       "feature": "ret5",
-      "psi": 0.10868204540674799,
+      "psi": 0.12439948437524863,
       "warning": false
     },
     {
       "horizon": 10,
       "feature": "ret20",
-      "psi": 0.2185678837934174,
+      "psi": 0.2413935790705504,
       "warning": false
     },
     {
       "horizon": 10,
       "feature": "ret60",
-      "psi": 0.1646723519482512,
+      "psi": 0.19052781125713047,
       "warning": false
     },
     {
       "horizon": 10,
       "feature": "dist20",
-      "psi": 0.18432748028708903,
+      "psi": 0.1902216294272616,
       "warning": false
     },
     {
       "horizon": 10,
       "feature": "dist50",
-      "psi": 0.24836738669391825,
-      "warning": false
+      "psi": 0.2622729481593705,
+      "warning": true
     },
     {
       "horizon": 10,
       "feature": "dist200",
-      "psi": 0.32061879173759145,
+      "psi": 0.3221845935965152,
       "warning": true
     },
     {
       "horizon": 10,
       "feature": "vol20",
-      "psi": 0.4087754756891705,
+      "psi": 0.40717464455568264,
       "warning": true
     },
     {
       "horizon": 10,
       "feature": "vol60",
-      "psi": 0.9389873851826104,
+      "psi": 0.9399178984232842,
       "warning": true
     },
     {
       "horizon": 10,
       "feature": "volume_ratio",
-      "psi": 0.03734995381180669,
+      "psi": 0.030391950194252337,
       "warning": false
     },
     {
       "horizon": 10,
       "feature": "range",
-      "psi": 0.2966089637435134,
+      "psi": 0.2650601394927985,
       "warning": true
     },
     {
       "horizon": 10,
       "feature": "gap",
-      "psi": 0.23708567281881435,
-      "warning": false
+      "psi": 0.25186653288736305,
+      "warning": true
     },
     {
       "horizon": 10,
       "feature": "drawdown252",
-      "psi": 0.22607249979517677,
+      "psi": 0.2444190890482051,
       "warning": false
     },
     {
       "horizon": 10,
       "feature": "QQQ_ret5",
-      "psi": 1.2028066552621433,
+      "psi": 1.1957752527130723,
       "warning": true
     },
     {
       "horizon": 10,
       "feature": "QQQ_ret20",
-      "psi": 1.525993089865447,
+      "psi": 1.5406808238039158,
       "warning": true
     },
     {
       "horizon": 10,
       "feature": "QQQ_vol20",
-      "psi": 4.179414813952932,
+      "psi": 3.6357082840716775,
       "warning": true
     },
     {
       "horizon": 10,
       "feature": "SPY_ret5",
-      "psi": 0.3778804225828519,
+      "psi": 0.3898266948427277,
       "warning": true
     },
     {
       "horizon": 10,
       "feature": "SPY_ret20",
-      "psi": 1.8773909441233123,
+      "psi": 1.8837499182151602,
       "warning": true
     },
     {
       "horizon": 10,
       "feature": "SPY_vol20",
-      "psi": 3.4510704294862653,
+      "psi": 3.447135479869041,
       "warning": true
     },
     {
       "horizon": 10,
       "feature": "SMH_ret5",
-      "psi": 1.018070510690714,
+      "psi": 1.0060819937923127,
       "warning": true
     },
     {
       "horizon": 10,
       "feature": "SMH_ret20",
-      "psi": 1.9210301264953686,
+      "psi": 1.8558364390490574,
       "warning": true
     },
     {
       "horizon": 10,
       "feature": "SMH_vol20",
-      "psi": 5.017523688589797,
+      "psi": 5.090182340495263,
       "warning": true
     },
     {
       "horizon": 10,
       "feature": "TLT_ret5",
-      "psi": 0.12394546797061079,
+      "psi": 0.16066908273643477,
       "warning": false
     },
     {
       "horizon": 10,
       "feature": "TLT_ret20",
-      "psi": 0.22164380467805864,
+      "psi": 0.24877381205394936,
       "warning": false
     },
     {
       "horizon": 10,
       "feature": "TLT_vol20",
-      "psi": 3.7583909557105395,
+      "psi": 4.878970266503118,
       "warning": true
     },
     {
       "horizon": 10,
       "feature": "HYG_ret5",
-      "psi": 0.9531011889931098,
+      "psi": 0.9012771067963831,
       "warning": true
     },
     {
       "horizon": 10,
       "feature": "HYG_ret20",
-      "psi": 1.9016316040598424,
+      "psi": 1.8621163720848397,
       "warning": true
     },
     {
       "horizon": 10,
       "feature": "HYG_vol20",
-      "psi": 4.817283699492894,
+      "psi": 4.820813780746196,
       "warning": true
     },
     {
       "horizon": 10,
       "feature": "^VIX_ret5",
-      "psi": 0.3525967834628638,
+      "psi": 0.8911290460780183,
       "warning": true
     },
     {
       "horizon": 10,
       "feature": "^VIX_ret20",
-      "psi": 0.40878093518127034,
+      "psi": 0.3890885657595968,
       "warning": true
     },
     {
       "horizon": 10,
       "feature": "^VIX_vol20",
-      "psi": 2.496146036789477,
+      "psi": 1.949994330678808,
       "warning": true
     },
     {
       "horizon": 10,
       "feature": "qqq_dist200",
-      "psi": 1.9310973378897232,
+      "psi": 1.9706357177925302,
       "warning": true
     },
     {
       "horizon": 10,
       "feature": "relative20",
-      "psi": 0.17197666375919435,
+      "psi": 0.17242843995671198,
       "warning": false
     },
     {
       "horizon": 10,
       "feature": "relative60",
-      "psi": 0.1905757490260298,
+      "psi": 0.20351006300083554,
       "warning": false
     },
     {
       "horizon": 20,
       "feature": "ret1",
-      "psi": 0.10417694952119302,
+      "psi": 0.10213193771989824,
       "warning": false
     },
     {
       "horizon": 20,
       "feature": "ret5",
-      "psi": 0.10952854230288005,
+      "psi": 0.12579416764307572,
       "warning": false
     },
     {
       "horizon": 20,
       "feature": "ret20",
-      "psi": 0.2238081736847817,
+      "psi": 0.2411730551324199,
       "warning": false
     },
     {
       "horizon": 20,
       "feature": "ret60",
-      "psi": 0.1768649600576565,
+      "psi": 0.2030189098052072,
       "warning": false
     },
     {
       "horizon": 20,
       "feature": "dist20",
-      "psi": 0.19510321193063931,
+      "psi": 0.2012314981085632,
       "warning": false
     },
     {
       "horizon": 20,
       "feature": "dist50",
-      "psi": 0.25158849634653635,
+      "psi": 0.2657799060415306,
       "warning": true
     },
     {
       "horizon": 20,
       "feature": "dist200",
-      "psi": 0.3198070936348436,
+      "psi": 0.32241365082736717,
       "warning": true
     },
     {
       "horizon": 20,
       "feature": "vol20",
-      "psi": 0.41473728137827515,
+      "psi": 0.413654774138414,
       "warning": true
     },
     {
       "horizon": 20,
       "feature": "vol60",
-      "psi": 0.9351999737079318,
+      "psi": 0.9361475783013904,
       "warning": true
     },
     {
       "horizon": 20,
       "feature": "volume_ratio",
-      "psi": 0.035653101081375455,
+      "psi": 0.028528115673660637,
       "warning": false
     },
     {
       "horizon": 20,
       "feature": "range",
-      "psi": 0.29775822626276677,
+      "psi": 0.26625966051217254,
       "warning": true
     },
     {
       "horizon": 20,
       "feature": "gap",
-      "psi": 0.23847547064258273,
-      "warning": false
+      "psi": 0.25368781895585013,
+      "warning": true
     },
     {
       "horizon": 20,
       "feature": "drawdown252",
-      "psi": 0.2292895085001392,
+      "psi": 0.24788145290398045,
       "warning": false
     },
     {
       "horizon": 20,
       "feature": "QQQ_ret5",
-      "psi": 1.202811415834972,
+      "psi": 1.195780242860869,
       "warning": true
     },
     {
       "horizon": 20,
       "feature": "QQQ_ret20",
-      "psi": 1.5392615302219363,
+      "psi": 1.5613403952056648,
       "warning": true
     },
     {
       "horizon": 20,
       "feature": "QQQ_vol20",
-      "psi": 4.189208702384482,
+      "psi": 3.6412965380089264,
       "warning": true
     },
     {
       "horizon": 20,
       "feature": "SPY_ret5",
-      "psi": 0.3778822249607811,
+      "psi": 0.38982878415532923,
       "warning": true
     },
     {
       "horizon": 20,
       "feature": "SPY_ret20",
-      "psi": 1.8774085522990136,
+      "psi": 1.8837672158179428,
       "warning": true
     },
     {
       "horizon": 20,
       "feature": "SPY_vol20",
-      "psi": 3.451055844838623,
+      "psi": 3.447121002631401,
       "warning": true
     },
     {
       "horizon": 20,
       "feature": "SMH_ret5",
-      "psi": 1.0180807343869227,
+      "psi": 1.0060924882750018,
       "warning": true
     },
     {
       "horizon": 20,
       "feature": "SMH_ret20",
-      "psi": 1.9210416815613878,
+      "psi": 1.8558479596007418,
       "warning": true
     },
     {
       "horizon": 20,
       "feature": "SMH_vol20",
-      "psi": 5.03674442070919,
+      "psi": 5.09976554748631,
       "warning": true
     },
     {
       "horizon": 20,
       "feature": "TLT_ret5",
-      "psi": 0.141588677503446,
+      "psi": 0.17114229993828634,
       "warning": false
     },
     {
       "horizon": 20,
       "feature": "TLT_ret20",
-      "psi": 0.4203680788161483,
+      "psi": 0.4590774837515452,
       "warning": true
     },
     {
       "horizon": 20,
       "feature": "TLT_vol20",
-      "psi": 3.725483267935665,
+      "psi": 4.844698375834643,
       "warning": true
     },
     {
       "horizon": 20,
       "feature": "HYG_ret5",
-      "psi": 0.9531070954474714,
+      "psi": 0.9012824221611465,
       "warning": true
     },
     {
       "horizon": 20,
       "feature": "HYG_ret20",
-      "psi": 1.90163988368416,
+      "psi": 1.862124749498419,
       "warning": true
     },
     {
       "horizon": 20,
       "feature": "HYG_vol20",
-      "psi": 4.853669657543686,
+      "psi": 4.8592724667643905,
       "warning": true
     },
     {
       "horizon": 20,
       "feature": "^VIX_ret5",
-      "psi": 0.35259818800209786,
+      "psi": 0.8911344346416894,
       "warning": true
     },
     {
       "horizon": 20,
       "feature": "^VIX_ret20",
-      "psi": 0.4434255907352377,
+      "psi": 0.41845193485433463,
       "warning": true
     },
     {
       "horizon": 20,
       "feature": "^VIX_vol20",
-      "psi": 2.496132644588897,
+      "psi": 1.9499772678013296,
       "warning": true
     },
     {
       "horizon": 20,
       "feature": "qqq_dist200",
-      "psi": 1.921488717463106,
+      "psi": 1.9707687303687549,
       "warning": true
     },
     {
       "horizon": 20,
       "feature": "relative20",
-      "psi": 0.16966476410323228,
+      "psi": 0.1701635877980646,
       "warning": false
     },
     {
       "horizon": 20,
       "feature": "relative60",
-      "psi": 0.19303648371781762,
+      "psi": 0.2059673107373279,
       "warning": false
     }
   ],
-  "current_drift_warning_count": 86
+  "current_drift_warning_count": 93
 }
