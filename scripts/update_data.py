@@ -260,7 +260,9 @@ def main() -> None:
             category="主資料",
             filename="prices.parquet",
             frame=fresh_prices,
-            validation=FrameValidation(required_columns=("date", "symbol", "close"), latest_column="date", min_rows=5000, min_fraction_of_previous=0.2),
+            # Per-symbol chooser already prevents regression of complete bars.
+            # A global date can regress ONLY because unfinished rows were discarded.
+            validation=FrameValidation(required_columns=("date", "symbol", "close"), latest_column="date", min_rows=5000, min_fraction_of_previous=0.2, allow_latest_regression=expected is not None),
             critical=True,
             latest_columns=["date"],
         )

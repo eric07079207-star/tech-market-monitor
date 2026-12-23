@@ -73,7 +73,7 @@ def choose_histories(fresh, previous, retry, expected, symbols=EQUITY_SYMBOLS):
         new = fresh[fresh.symbol.eq(s)]
         def usable(c):
             if c.empty: return False
-            if not old.empty and (c.date.max() < old.date.max() or len(c) < 0.95 * len(old)):
+            if not old.empty and (c.date.max() < old.date.max() or len(c) < .99 * len(old) or not set(old.loc[old.date >= c.date.min(), "date"]).issubset(set(c.date))):
                 return False
             return True
         best = new if usable(new) else old
@@ -86,6 +86,8 @@ def choose_histories(fresh, previous, retry, expected, symbols=EQUITY_SYMBOLS):
                     best, provenance[s] = alternate, 'individual_retry'
             except Exception:
                 pass
+            if best.empty or best.date.max() < pd.Timestamp(expected):
+                provenance[s] += "_stale_after_retry"
         if not best.empty:
             selected.append(best)
     return (pd.concat(selected, ignore_index=True) if selected else fresh.iloc[:0]), provenance
@@ -104,4 +106,4 @@ def macro_quality(frame, now=None):
     limits = {'CPIAUCSL':70,'UNRATE':70,'PAYEMS':70,'PCEPI':100,'ICSA':21,'NFCI':21}
     return {s:{'latest': None if pd.isna(d := dates.get(s, pd.NaT)) else d.date().isoformat(),
                'status': 'missing' if pd.isna(d) else ('stale' if (now-d).days > limits.get(s,10) else 'within_publication_window'),
-               'max_age_days':limits.get(s,10)} for s in FRED_SERIES}
+               'max_age_days':limits.get(s,10)} for s in dict.fromkeys([*FRED_SERIES, *limits])}
