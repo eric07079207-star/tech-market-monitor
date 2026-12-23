@@ -286,12 +286,12 @@
   "observations": {
     "macro_quality": {
       "BAMLC0A0CM": {
-        "latest": "2026-12-21",
+        "latest": "2026-12-22",
         "max_age_days": 10,
         "status": "within_publication_window"
       },
       "BAMLH0A0HYM2": {
-        "latest": "2026-12-21",
+        "latest": "2026-12-22",
         "max_age_days": 10,
         "status": "within_publication_window"
       },
@@ -359,8 +359,8 @@
     "market_macro": {
       "available": true,
       "by_series": {
-        "BAMLC0A0CM": "2026-12-21",
-        "BAMLH0A0HYM2": "2026-12-21",
+        "BAMLC0A0CM": "2026-12-22",
+        "BAMLH0A0HYM2": "2026-12-22",
         "CPIAUCSL": "2026-11-01",
         "DGS10": "2026-12-22",
         "DGS2": "2026-12-22",
@@ -573,7 +573,7 @@
           "status": "stale"
         }
       },
-      "checked_at_utc": "2026-12-23T15:22:25.405759+00:00",
+      "checked_at_utc": "2026-12-23T20:43:37.114060+00:00",
       "expected_session": "2026-12-22",
       "ready": false,
       "retrieval": {
@@ -617,83 +617,83 @@
       "fallback": 10,
       "success": 8
     },
-    "finished_at_utc": "2026-12-23T15:22:25+00:00",
+    "finished_at_utc": "2026-12-23T20:43:37+00:00",
     "modules": {
       "discovery_candidates": {
-        "scan_at_utc": "2026-12-23T15:22:24+00:00",
+        "scan_at_utc": "2026-12-23T20:43:36+00:00",
         "status": "fallback"
       },
       "discovery_news": {
-        "scan_at_utc": "2026-12-23T15:22:16+00:00",
+        "scan_at_utc": "2026-12-23T20:43:29+00:00",
         "status": "success"
       },
       "factor_effectiveness": {
-        "scan_at_utc": "2026-12-23T15:22:25+00:00",
+        "scan_at_utc": "2026-12-23T20:43:37+00:00",
         "status": "fallback"
       },
       "governance_summary": {
-        "scan_at_utc": "2026-12-23T15:22:24+00:00",
+        "scan_at_utc": "2026-12-23T20:43:36+00:00",
         "status": "success"
       },
       "historical_kg_backtest": {
-        "scan_at_utc": "2026-12-23T15:22:25+00:00",
+        "scan_at_utc": "2026-12-23T20:43:37+00:00",
         "status": "fallback"
       },
       "historical_market_samples": {
-        "scan_at_utc": "2026-12-23T15:22:25+00:00",
+        "scan_at_utc": "2026-12-23T20:43:37+00:00",
         "status": "fallback"
       },
       "international_news": {
-        "scan_at_utc": "2026-12-23T15:22:14+00:00",
+        "scan_at_utc": "2026-12-23T20:43:27+00:00",
         "status": "success"
       },
       "kg_historical_backtest_readiness": {
-        "scan_at_utc": "2026-12-23T15:22:25+00:00",
+        "scan_at_utc": "2026-12-23T20:43:37+00:00",
         "status": "fallback"
       },
       "knowledge_graph": {
-        "scan_at_utc": "2026-12-23T15:22:25+00:00",
+        "scan_at_utc": "2026-12-23T20:43:37+00:00",
         "status": "fallback"
       },
       "lstm_monitor_features": {
-        "scan_at_utc": "2026-12-23T15:22:25+00:00",
+        "scan_at_utc": "2026-12-23T20:43:37+00:00",
         "status": "fallback"
       },
       "market_macro": {
-        "scan_at_utc": "2026-12-23T15:22:04+00:00",
+        "scan_at_utc": "2026-12-23T20:43:20+00:00",
         "status": "success"
       },
       "market_prices": {
-        "scan_at_utc": "2026-12-23T15:22:04+00:00",
+        "scan_at_utc": "2026-12-23T20:43:20+00:00",
         "status": "fallback"
       },
       "official_event_layer": {
-        "scan_at_utc": "2026-12-23T15:22:25+00:00",
+        "scan_at_utc": "2026-12-23T20:43:37+00:00",
         "status": "success"
       },
       "prediction_log": {
-        "scan_at_utc": "2026-12-23T15:22:25+00:00",
+        "scan_at_utc": "2026-12-23T20:43:37+00:00",
         "status": "fallback"
       },
       "sec_fundamental_observations": {
-        "scan_at_utc": "2026-12-23T15:22:25+00:00",
+        "scan_at_utc": "2026-12-23T20:43:37+00:00",
         "status": "success"
       },
       "sentiment_layer": {
-        "scan_at_utc": "2026-12-23T15:22:25+00:00",
+        "scan_at_utc": "2026-12-23T20:43:37+00:00",
         "status": "fallback"
       },
       "tsla_focus_news": {
-        "scan_at_utc": "2026-12-23T15:22:24+00:00",
+        "scan_at_utc": "2026-12-23T20:43:36+00:00",
         "status": "success"
       },
       "watchlist_news": {
-        "scan_at_utc": "2026-12-23T15:22:10+00:00",
+        "scan_at_utc": "2026-12-23T20:43:25+00:00",
         "status": "success"
       }
     },
     "result": "partial",
-    "run_id": "20261223T152145+0000"
+    "run_id": "20261223T204305+0000"
   },
   "schema_version": 1,
   "scope": "public_repository_confirmed_project_memory",
