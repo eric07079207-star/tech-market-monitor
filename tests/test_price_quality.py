@@ -25,7 +25,7 @@ class PriceQualityTests(unittest.TestCase):
 
     def test_retry_individually_and_preserve_other_history(self):
         old=frame([('NVDA','2026-12-20',140),('NVDA','2026-12-21',141),('TSLA','2026-12-21',390)])
-        new=frame([('NVDA','2026-12-20',140),('NVDA','2026-12-21',141),('TSLA','2026-12-22',388)])
+        new=frame([('NVDA','2026-12-20',140),('NVDA','2026-12-21',141),('TSLA','2026-12-21',390),('TSLA','2026-12-22',388)])
         def retry(s):
             self.assertEqual(s,'NVDA')
             return frame([('NVDA','2026-12-20',140),('NVDA','2026-12-21',141),('NVDA','2026-12-22',134)])
@@ -39,8 +39,15 @@ class PriceQualityTests(unittest.TestCase):
         def retry(_): raise RuntimeError('source unavailable')
         result,src=choose_histories(new,old,retry,'2026-12-22',symbols=['NVDA'])
         self.assertEqual(len(result),2)
-        self.assertEqual(src['NVDA'],'retained_cache')
+        self.assertEqual(src['NVDA'],'retained_cache_stale_after_retry')
         self.assertFalse(price_quality(result,expected='2026-12-22',symbols=['NVDA'])['ready'])
+
+    def test_unclosed_global_max_can_be_discarded_without_losing_valid_history(self):
+        old=frame([('NVDA','2026-12-21',141),('^VIX','2026-12-21',17),('^VIX','2026-12-23',18)])
+        new=frame([('NVDA','2026-12-21',141),('NVDA','2026-12-22',134),('^VIX','2026-12-21',17),('^VIX','2026-12-22',18)])
+        result,_=choose_histories(new,old,lambda s: pd.DataFrame(),'2026-12-22',symbols=['NVDA','^VIX'])
+        self.assertEqual(result.date.max().date().isoformat(),'2026-12-22')
+        self.assertTrue(price_quality(result,expected='2026-12-22',symbols=['NVDA','^VIX'])['ready'])
 
     def test_watchdog_recent_timestamp_not_enough(self):
         now=datetime(2026,12,23,13,0,tzinfo=timezone.utc)
