@@ -61,6 +61,17 @@ def main() -> None:
     if len(app_test.exception):
         raise RuntimeError(f"streamlit_app_exception: {list(app_test.exception)}")
 
+    main_tabs = ["市場總覽", "總經與信用市場", "個股研究與候選股", "量化研究", "系統管理"]
+    labels = [tab.label for tab in app_test.tabs]
+    for label in main_tabs:
+        if labels.count(label) != 1:
+            raise RuntimeError(f"dashboard_tab_missing_or_duplicate: {label}")
+    if any(label in labels for label in ("我的持倉", "持倉數據", "量化數據中心", "Word 網頁版")):
+        raise RuntimeError("removed_dashboard_tab_visible")
+    if any("持倉頁密碼" in widget.label for widget in app_test.text_input):
+        raise RuntimeError("private_portfolio_input_visible")
+    print("dashboard_navigation_ok five main tabs, no private portfolio input")
+
     print(f"streamlit_ok title_count={len(app_test.title)} markdown_count={len(app_test.markdown)}")
 
 
