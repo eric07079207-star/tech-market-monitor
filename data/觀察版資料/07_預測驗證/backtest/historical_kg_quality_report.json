@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-23T13:12:04+00:00",
+  "generated_at_utc": "2026-12-23T22:38:10+00:00",
   "candidate_samples": 500,
   "qualified_samples": 296,
   "regimes": [
@@ -59,7 +59,7 @@
     "official_article_ratio": 0.5465,
     "official_event_evidence_count": 3950,
     "confirmed_cluster_count": 2134,
-    "cross_source_confirmation_ratio": 0.3243,
+    "cross_source_confirmation_ratio": 0.3279,
     "top_source_domain": "sec.gov",
     "top_source_ratio": 0.1906
   },
@@ -78,7 +78,7 @@
     },
     {
       "reason": "基本面：僅 5/8 家具備營收與營運現金流",
-      "sample_count": 30
+      "sample_count": 29
     },
     {
       "reason": "基本面：僅 4/8 家具備營收與營運現金流",
