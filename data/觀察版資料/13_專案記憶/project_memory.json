@@ -340,6 +340,11 @@
         "max_age_days": 70,
         "status": "within_publication_window"
       },
+      "PCEPI": {
+        "latest": "2026-11-01",
+        "max_age_days": 100,
+        "status": "within_publication_window"
+      },
       "T10Y2Y": {
         "latest": "2026-12-22",
         "max_age_days": 10,
@@ -378,7 +383,7 @@
         "AMD": "2026-12-21",
         "AMZN": "2026-12-21",
         "CRWD": "2026-12-21",
-        "DX-Y.NYB": "2026-12-23",
+        "DX-Y.NYB": "2026-12-21",
         "GOOGL": "2026-12-21",
         "HOOD": "2026-12-21",
         "HYG": "2026-12-21",
@@ -404,9 +409,9 @@
         "VOO": "2026-12-21",
         "VST": "2026-12-21",
         "XLK": "2026-12-21",
-        "^VIX": "2026-12-23"
+        "^VIX": "2026-12-21"
       },
-      "latest_observation_date": "2026-12-23"
+      "latest_observation_date": "2026-12-21"
     },
     "price_quality": {
       "blocked_symbols": [
@@ -460,8 +465,8 @@
           "status": "stale"
         },
         "DX-Y.NYB": {
-          "latest": "2026-12-23",
-          "status": "unclosed"
+          "latest": "2026-12-21",
+          "status": "stale"
         },
         "GOOGL": {
           "latest": "2026-12-21",
@@ -564,45 +569,45 @@
           "status": "stale"
         },
         "^VIX": {
-          "latest": "2026-12-23",
-          "status": "unclosed"
+          "latest": "2026-12-21",
+          "status": "stale"
         }
       },
-      "checked_at_utc": "2026-12-23T15:16:03.250800+00:00",
+      "checked_at_utc": "2026-12-23T15:22:25.405759+00:00",
       "expected_session": "2026-12-22",
       "ready": false,
       "retrieval": {
-        "AAPL": "primary",
-        "AMD": "primary",
-        "AMZN": "primary",
-        "CRWD": "primary",
-        "DX-Y.NYB": "primary",
-        "GOOGL": "primary",
-        "HOOD": "primary",
-        "HYG": "primary",
-        "IGV": "primary",
-        "IONQ": "primary",
-        "IWM": "primary",
-        "IYW": "primary",
-        "META": "primary",
-        "MSFT": "primary",
-        "NVDA": "primary",
-        "OKLO": "primary",
-        "PLTR": "primary",
-        "QQQ": "primary",
-        "RKLB": "primary",
-        "SMH": "primary",
-        "SOFI": "primary",
-        "SOXX": "primary",
-        "SPY": "primary",
-        "TLT": "primary",
-        "TMDX": "primary",
-        "TSLA": "primary",
-        "VGT": "primary",
-        "VOO": "primary",
-        "VST": "primary",
-        "XLK": "primary",
-        "^VIX": "primary"
+        "AAPL": "primary_stale_after_retry",
+        "AMD": "primary_stale_after_retry",
+        "AMZN": "primary_stale_after_retry",
+        "CRWD": "primary_stale_after_retry",
+        "DX-Y.NYB": "primary_stale_after_retry",
+        "GOOGL": "primary_stale_after_retry",
+        "HOOD": "primary_stale_after_retry",
+        "HYG": "primary_stale_after_retry",
+        "IGV": "primary_stale_after_retry",
+        "IONQ": "primary_stale_after_retry",
+        "IWM": "primary_stale_after_retry",
+        "IYW": "primary_stale_after_retry",
+        "META": "primary_stale_after_retry",
+        "MSFT": "primary_stale_after_retry",
+        "NVDA": "primary_stale_after_retry",
+        "OKLO": "primary_stale_after_retry",
+        "PLTR": "primary_stale_after_retry",
+        "QQQ": "primary_stale_after_retry",
+        "RKLB": "primary_stale_after_retry",
+        "SMH": "primary_stale_after_retry",
+        "SOFI": "primary_stale_after_retry",
+        "SOXX": "primary_stale_after_retry",
+        "SPY": "primary_stale_after_retry",
+        "TLT": "primary_stale_after_retry",
+        "TMDX": "primary_stale_after_retry",
+        "TSLA": "primary_stale_after_retry",
+        "VGT": "primary_stale_after_retry",
+        "VOO": "primary_stale_after_retry",
+        "VST": "primary_stale_after_retry",
+        "XLK": "primary_stale_after_retry",
+        "^VIX": "primary_stale_after_retry"
       }
     }
   },
@@ -612,83 +617,83 @@
       "fallback": 10,
       "success": 8
     },
-    "finished_at_utc": "2026-12-23T15:16:03+00:00",
+    "finished_at_utc": "2026-12-23T15:22:25+00:00",
     "modules": {
       "discovery_candidates": {
-        "scan_at_utc": "2026-12-23T15:16:02+00:00",
+        "scan_at_utc": "2026-12-23T15:22:24+00:00",
         "status": "fallback"
       },
       "discovery_news": {
-        "scan_at_utc": "2026-12-23T15:15:52+00:00",
+        "scan_at_utc": "2026-12-23T15:22:16+00:00",
         "status": "success"
       },
       "factor_effectiveness": {
-        "scan_at_utc": "2026-12-23T15:16:03+00:00",
+        "scan_at_utc": "2026-12-23T15:22:25+00:00",
         "status": "fallback"
       },
       "governance_summary": {
-        "scan_at_utc": "2026-12-23T15:16:02+00:00",
+        "scan_at_utc": "2026-12-23T15:22:24+00:00",
         "status": "success"
       },
       "historical_kg_backtest": {
-        "scan_at_utc": "2026-12-23T15:16:03+00:00",
+        "scan_at_utc": "2026-12-23T15:22:25+00:00",
         "status": "fallback"
       },
       "historical_market_samples": {
-        "scan_at_utc": "2026-12-23T15:16:03+00:00",
+        "scan_at_utc": "2026-12-23T15:22:25+00:00",
         "status": "fallback"
       },
       "international_news": {
-        "scan_at_utc": "2026-12-23T15:15:50+00:00",
+        "scan_at_utc": "2026-12-23T15:22:14+00:00",
         "status": "success"
       },
       "kg_historical_backtest_readiness": {
-        "scan_at_utc": "2026-12-23T15:16:03+00:00",
+        "scan_at_utc": "2026-12-23T15:22:25+00:00",
         "status": "fallback"
       },
       "knowledge_graph": {
-        "scan_at_utc": "2026-12-23T15:16:03+00:00",
+        "scan_at_utc": "2026-12-23T15:22:25+00:00",
         "status": "fallback"
       },
       "lstm_monitor_features": {
-        "scan_at_utc": "2026-12-23T15:16:03+00:00",
+        "scan_at_utc": "2026-12-23T15:22:25+00:00",
         "status": "fallback"
       },
       "market_macro": {
-        "scan_at_utc": "2026-12-23T15:15:44+00:00",
+        "scan_at_utc": "2026-12-23T15:22:04+00:00",
         "status": "success"
       },
       "market_prices": {
-        "scan_at_utc": "2026-12-23T15:15:44+00:00",
+        "scan_at_utc": "2026-12-23T15:22:04+00:00",
         "status": "fallback"
       },
       "official_event_layer": {
-        "scan_at_utc": "2026-12-23T15:16:03+00:00",
+        "scan_at_utc": "2026-12-23T15:22:25+00:00",
         "status": "success"
       },
       "prediction_log": {
-        "scan_at_utc": "2026-12-23T15:16:03+00:00",
+        "scan_at_utc": "2026-12-23T15:22:25+00:00",
         "status": "fallback"
       },
       "sec_fundamental_observations": {
-        "scan_at_utc": "2026-12-23T15:16:03+00:00",
+        "scan_at_utc": "2026-12-23T15:22:25+00:00",
         "status": "success"
       },
       "sentiment_layer": {
-        "scan_at_utc": "2026-12-23T15:16:03+00:00",
+        "scan_at_utc": "2026-12-23T15:22:25+00:00",
         "status": "fallback"
       },
       "tsla_focus_news": {
-        "scan_at_utc": "2026-12-23T15:16:02+00:00",
+        "scan_at_utc": "2026-12-23T15:22:24+00:00",
         "status": "success"
       },
       "watchlist_news": {
-        "scan_at_utc": "2026-12-23T15:15:48+00:00",
+        "scan_at_utc": "2026-12-23T15:22:10+00:00",
         "status": "success"
       }
     },
     "result": "partial",
-    "run_id": "20261223T151531+0000"
+    "run_id": "20261223T152145+0000"
   },
   "schema_version": 1,
   "scope": "public_repository_confirmed_project_memory",
