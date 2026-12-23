@@ -1,0 +1,481 @@
+{
+  "decisions": {
+    "implemented": [
+      {
+        "category": "部署",
+        "date": "2026-05-18",
+        "decision": "儀表板部署到 GitHub 與 Streamlit Community Cloud",
+        "decision_id": "D-001",
+        "impact_scope": "前台與更新流程",
+        "reason": "讓手機與電腦關閉時仍可查看",
+        "status": "已執行",
+        "title": "Streamlit Cloud 雲端部署"
+      },
+      {
+        "category": "更新機制",
+        "date": "2026-05-19",
+        "decision": "市場資料與新聞更新應盡量不依賴 Codex 常駐",
+        "decision_id": "D-002",
+        "impact_scope": "資料更新與快取",
+        "reason": "降低人工介入與本機依賴",
+        "status": "已執行",
+        "title": "資料更新改走 GitHub Actions"
+      },
+      {
+        "category": "持倉",
+        "date": "2026-05-20",
+        "decision": "加入持倉頁總覽風險警示與操作建議",
+        "decision_id": "D-003",
+        "impact_scope": "持倉頁與組合分析",
+        "reason": "讓個人投資部位與市場風險連動可視化",
+        "status": "已執行",
+        "title": "新增我的持倉監控"
+      },
+      {
+        "category": "探索",
+        "date": "2026-05-21",
+        "decision": "系統每天記錄 Top 15 但前台預設顯示 Top 5",
+        "decision_id": "D-004",
+        "impact_scope": "候選觀察股與歷史排行",
+        "reason": "兼顧資訊密度與可讀性",
+        "status": "已執行",
+        "title": "候選觀察股改為每日 Top 15 紀錄"
+      },
+      {
+        "category": "知識圖譜",
+        "date": "2026-05-22",
+        "decision": "以 Fact Narrative Market Reaction 為核心",
+        "decision_id": "D-005",
+        "impact_scope": "金融知識圖譜",
+        "reason": "避免系統退化成情緒化摘要",
+        "status": "已執行",
+        "title": "建立 KG v2 基礎架構"
+      },
+      {
+        "category": "治理",
+        "date": "2026-05-23",
+        "decision": "正式資料觀察資料拒收資料分層並對不確定資訊設保留期",
+        "decision_id": "D-006",
+        "impact_scope": "新聞與治理流程",
+        "reason": "降低垃圾資料污染",
+        "status": "已執行",
+        "title": "資料治理採分層處理"
+      },
+      {
+        "category": "記憶",
+        "date": "2026-07-15",
+        "decision": "避免聊天壓縮後遺失重要上下文與已確認決策",
+        "decision_id": "D-007",
+        "impact_scope": "",
+        "reason": "專案管理與長期維運",
+        "status": "已執行",
+        "title": "建立專案記憶系統"
+      },
+      {
+        "category": "資料健康",
+        "date": "2026-07-17",
+        "decision": "區分最後一筆符合條件資料與系統最後一次掃描避免誤判未更新",
+        "decision_id": "D-008",
+        "impact_scope": "",
+        "reason": "資料健康檢查與大盤事件窗",
+        "status": "已執行",
+        "title": "增加最新掃描時間與掃描結果"
+      },
+      {
+        "category": "LSTM",
+        "date": "2026-07-17",
+        "decision": "避免每6小時更新覆蓋訓練資料；即時推論不等待未來報酬標籤",
+        "decision_id": "D-009",
+        "impact_scope": "",
+        "reason": "模型資料層與預測頁",
+        "status": "已執行",
+        "title": "分離訓練特徵與日常監控特徵並加入即時推論"
+      },
+      {
+        "category": "知識圖譜",
+        "date": "2026-07-24",
+        "decision": "KG V2 改為事實、敘事、技術、市場壓力與跨來源確認的多因子趨勢觀察；保留 V1，結果以實際報酬與最大回撤呈現。",
+        "decision_id": "D-010",
+        "impact_scope": "金融知識圖譜、預測頁、量化數據中心、雲端更新快取",
+        "reason": "降低單一來源與二元命中標籤造成的假確定性，保留可回測的原始數值。",
+        "status": "已執行",
+        "title": "KG 預測 V2 多因子趨勢觀察"
+      },
+      {
+        "category": "記憶",
+        "date": "2026-07-24",
+        "decision": "已確認決策與完成的功能必須經結構化寫入器更新長期記憶、討論摘要、上下文、決策登錄與變更紀錄，再重建 Word。",
+        "decision_id": "D-011",
+        "impact_scope": "專案記憶、Word 摘要、Streamlit 記憶頁、例行檢查流程",
+        "reason": "GitHub Actions 能重建 Word，但無法理解私人聊天內容；必須避免未確認討論被誤寫為既定規則。",
+        "status": "已執行",
+        "title": "專案記憶受控寫入流程"
+      },
+      {
+        "category": "回測",
+        "date": "2026-07-24",
+        "decision": "建立固定 seed 的 500 個分層歷史市場樣本，納入當時技術、量能、VIX、HYG 與後續 1D/5D/20D 實際報酬及回撤。",
+        "decision_id": "D-013",
+        "impact_scope": "歷史回測、量化數據中心、資料治理",
+        "reason": "先建立不含未來洩漏的市場技術基線，再逐步補齊多來源 KG 新聞與 point-in-time 基本面。",
+        "status": "已執行",
+        "title": "分層歷史市場樣本基線已建立"
+      },
+      {
+        "category": "資料治理",
+        "date": "2026-07-24",
+        "decision": "Google News RSS 需讀取原始出版者網址與網域，不可把 Google 轉址當成唯一來源；KG 跨來源確認依出版者網域計算。",
+        "decision_id": "D-014",
+        "impact_scope": "新聞抓取、新聞品質、金融知識圖譜、KG V2 信心",
+        "reason": "避免不同媒體被誤判為單一 Google 來源，也避免同一家轉載被虛增為多重證據。",
+        "status": "已執行",
+        "title": "KG 新聞出版者與跨來源識別修正"
+      },
+      {
+        "category": "基本面",
+        "date": "2026-07-24",
+        "decision": "以 SEC Company Facts 的 filing date 保存核心科技股營收、現金流、資產、負債、EPS 與資本支出，並回填分層歷史樣本的基本面覆蓋率。",
+        "decision_id": "D-015",
+        "impact_scope": "基本面資料層、分層歷史樣本、金融知識圖譜、量化數據中心",
+        "reason": "讓歷史回測只使用當時已公開的官方基本面，避免未來資訊洩漏。",
+        "status": "已執行",
+        "title": "SEC point-in-time 基本面歷史資料"
+      },
+      {
+        "category": "回測",
+        "date": "2026-07-26",
+        "decision": "新增歷史 KG 回測資格層與技術因子有效性報告；只有同時具備多來源事件和 point-in-time 基本面者才能進完整 KG 回測。",
+        "decision_id": "D-016",
+        "impact_scope": "金融知識圖譜、量化數據中心、資料匯出、GitHub Actions 更新流程",
+        "reason": "將市場技術基線與知識圖譜證據分開，避免缺少歷史新聞時產生虛假的 KG 回測結論。",
+        "status": "已執行",
+        "title": "KG 歷史回測資格與因子有效性報告"
+      },
+      {
+        "category": "模型",
+        "date": "2026-07-26",
+        "decision": "LSTM 評估新增持續偏多基準、方向報酬差與預測機率分桶校準。",
+        "decision_id": "D-017",
+        "impact_scope": "LSTM 預測驗證、模型評估、資料健康與量化數據中心",
+        "reason": "只看準確率容易被市場方向偏態誤導，需與持續偏多及實際方向報酬比較。",
+        "status": "已執行",
+        "title": "LSTM 基準比較與機率校準"
+      },
+      {
+        "category": "AI摘要",
+        "date": "2026-08-02",
+        "decision": "每日摘要依使用者的持倉關注、科技市場、宏觀與國際風險自動排序，只寫當日最相關的三至四個研究焦點。",
+        "decision_id": "D-018",
+        "impact_scope": "AI摘要、新聞與摘要頁、摘要歷史、雲端每日排程",
+        "reason": "固定八段式模板使內容重複且無法反映使用者真正關心的標的與題材。",
+        "status": "已執行",
+        "title": "AI 摘要改為個人研究優先模式"
+      },
+      {
+        "category": "LSTM",
+        "date": "2026-10-21",
+        "decision": "建立 AAPL、MSFT、NVDA、AMD、META、GOOGL、AMZN、TSLA 八檔共享模型，另保留 TSLA 專屬模型；使用 2013 年起的多市場週期資料、5 日取樣、20 日預測目標與時間序列隔離回測。",
+        "decision_id": "D-019",
+        "impact_scope": "LSTM 訓練、即時推論、回測、模型評估與預測驗證頁",
+        "reason": "增加跨個股樣本與不同市場環境，同時保留 TSLA 的個別行為；評估不得只看準確率，還要比較持續偏多基準、QQQ 方向、個股表現、機率校準與低信心不交易。",
+        "status": "已執行",
+        "title": "八檔共享模型與 TSLA 專屬模型"
+      },
+      {
+        "category": "部署",
+        "date": "2026-10-21",
+        "decision": "可重建的大型 LSTM 訓練特徵與切分中間檔不納入日常 GitHub 提交；只發布模型、即時預測、回測、評估與狀態等前台需要的成果，並對單次暫存提交設定 40 MB 安全門檻。",
+        "decision_id": "D-020",
+        "impact_scope": "GitHub Actions、LSTM 快取、GitHub 發布與 Streamlit 部署",
+        "reason": "避免大型特徵檔造成 GitHub 推送逾時、並行更新衝突、Streamlit 部署延遲與儲存庫持續膨脹。",
+        "status": "已執行",
+        "title": "模型快取精簡發布與 40 MB 安全門檻"
+      },
+      {
+        "category": "回測",
+        "date": "2026-10-21",
+        "decision": "建立獨立的歷史事件證據層、每日低速回補排程與完整 KG 回測結果；只有同日期以前、相同核心事件且至少兩個獨立出版者的證據可進入回測。",
+        "decision_id": "D-021",
+        "impact_scope": "歷史新聞、KG 回測、資料治理、GitHub Actions、Streamlit 金融知識圖譜頁",
+        "reason": "補足 500 個分層歷史樣本的消息面缺口，同時避免未來資訊、同源轉載與單一市場狀態造成假準確率。",
+        "status": "已執行",
+        "title": "歷史多來源事件回補與 KG 回測管線"
+      },
+      {
+        "category": "資料治理",
+        "date": "2026-10-21",
+        "decision": "KG 歷史回補新增五種市場環境進度、來源品質、缺口原因、未來洩漏、重複事件與單一媒體集中檢查；官方資料搜尋優先 SEC、Fed、BLS、BEA 與主要公司 IR。",
+        "decision_id": "D-023",
+        "impact_scope": "歷史新聞回補、KG 回測、資料治理、Streamlit 金融知識圖譜頁、例行檢查",
+        "reason": "讓歷史回補是否可用能被直接檢查，並降低 Google News 歷史索引不完整、重複報導與單一媒體偏差。",
+        "status": "已執行",
+        "title": "KG 歷史回補品質控制台與官方來源優先"
+      },
+      {
+        "category": "資料工程",
+        "date": "2026-10-21",
+        "decision": "建立 SEC、Fed、BLS、BEA 官方事件與觀測層；修正 SEC 歷史 XBRL concept 遺漏；基本面缺口改為可補、部分可用或官方範圍外；歷史回補依各市場環境合格樣本數由少至多排序，每日上限由 8 調為 12。",
+        "decision_id": "D-024",
+        "impact_scope": "官方事件層、SEC 基本面、KG 回測資格、歷史回補排程、Streamlit 品質控制台",
+        "reason": "提高 point-in-time 官方證據覆蓋，避免舊 XBRL 欄位被誤判為缺值，並修正高波動樣本過度集中的問題。",
+        "status": "已執行",
+        "title": "官方事件層、基本面歷史修復與平衡回補"
+      },
+      {
+        "category": "預測系統",
+        "date": "2026-11-14",
+        "decision": "建立隔離研究分支及1/5/10/20日比較；禁止每日自動替換既有LSTM，樣本外未證明改善則保留原版。新增影子預測與漂移雲端排程、樣本外研究頁。",
+        "decision_id": "D-025",
+        "impact_scope": "LSTM、研究回測、GitHub Actions、預測驗證與量化數據中心",
+        "reason": "修正最佳權重參照、日期隔離、事後標籤基準等問題；本輪四模型沒有穩定勝過買入持有的證據。",
+        "status": "已執行",
+        "title": "嚴格樣本外研究與基準保護"
+      }
+    ],
+    "pending": [
+      {
+        "category": "模型驗證",
+        "date": "2026-10-21",
+        "decision": "持續回補不同市場環境的歷史多來源事件；每種市場環境至少 30 個合格 KG 樣本且總數至少 150 筆時先產生初步因子有效性報告。每種環境至少 50 個且總數至少 250 筆後，才進行模型權重候選調整；新權重必須通過獨立保留期間或 walk-forward 驗證後才能取代正式版本。",
+        "decision_id": "D-022",
+        "impact_scope": "KG 歷史回測、因子有效性報告、模型權重版本、Streamlit 研究成熟度",
+        "reason": "目前只有 29 個完整 KG 回測樣本，直接調權重容易過度擬合；以分市場環境門檻與獨立驗證避免樣本集中於單一多空週期。",
+        "status": "待執行",
+        "title": "KG 因子有效性與模型權重調整啟動門檻"
+      }
+    ]
+  },
+  "interpretation": {
+    "eligibility_is_not_trading_authorization": true,
+    "missing_values_are_unknown": true,
+    "new_inference_is_not_retraining": true,
+    "scan_success_is_not_data_freshness": true
+  },
+  "models": {
+    "shared_lstm": {
+      "available": true,
+      "baseline_accuracy": 0.5573770491803278,
+      "challenger_promoted": false,
+      "confidence_is_calibrated_probability": false,
+      "holdout_accuracy": 0.4665825977301387,
+      "holdout_rows": 793,
+      "inference_at_utc": "2026-12-23T03:08:42+00:00",
+      "input_observation_date": "2026-12-21",
+      "prediction_rows": 8,
+      "production_eligible": false,
+      "retained_model_backtest_at_utc": "2026-11-11T02:37:17+00:00",
+      "retained_model_trained_at_utc": "2026-11-11T02:37:22+00:00",
+      "version": "lstm-regime-v4"
+    },
+    "tsla_specialist": {
+      "available": true,
+      "baseline_accuracy": 0.5247524752475248,
+      "challenger_promoted": false,
+      "confidence_is_calibrated_probability": false,
+      "holdout_accuracy": 0.5643564356435643,
+      "holdout_rows": 101,
+      "inference_at_utc": "2026-12-23T03:09:15+00:00",
+      "input_observation_date": "2026-12-21",
+      "prediction_rows": 1,
+      "production_eligible": true,
+      "retained_model_backtest_at_utc": "2026-11-11T02:38:11+00:00",
+      "retained_model_trained_at_utc": "2026-11-11T02:38:12+00:00",
+      "version": "lstm-regime-v4"
+    }
+  },
+  "observations": {
+    "market_macro": {
+      "available": true,
+      "by_series": {
+        "BAMLC0A0CM": "2026-12-21",
+        "BAMLH0A0HYM2": "2026-12-21",
+        "CPIAUCSL": "2026-11-01",
+        "DGS10": "2026-12-22",
+        "DGS2": "2026-12-22",
+        "DGS30": "2026-12-22",
+        "DGS3MO": "2026-12-22",
+        "DGS5": "2026-12-22",
+        "ICSA": "2026-12-12",
+        "NFCI": "2026-12-11",
+        "PAYEMS": "2026-11-01",
+        "PCEPI": "2026-10-01",
+        "T10Y2Y": "2026-12-22",
+        "UNRATE": "2026-11-01"
+      },
+      "latest_observation_date": "2026-12-22"
+    },
+    "market_prices": {
+      "available": true,
+      "by_series": {
+        "AAPL": "2026-12-21",
+        "AMD": "2026-12-21",
+        "AMZN": "2026-12-21",
+        "CRWD": "2026-12-21",
+        "DX-Y.NYB": "2026-12-22",
+        "GOOGL": "2026-12-21",
+        "HOOD": "2026-12-21",
+        "HYG": "2026-12-21",
+        "IGV": "2026-12-21",
+        "IONQ": "2026-12-21",
+        "IWM": "2026-12-21",
+        "IYW": "2026-12-21",
+        "META": "2026-12-21",
+        "MSFT": "2026-12-21",
+        "NVDA": "2026-12-21",
+        "OKLO": "2026-12-21",
+        "PLTR": "2026-12-21",
+        "QQQ": "2026-12-21",
+        "RKLB": "2026-12-21",
+        "SMH": "2026-12-21",
+        "SOFI": "2026-12-21",
+        "SOXX": "2026-12-21",
+        "SPY": "2026-12-21",
+        "TLT": "2026-12-21",
+        "TMDX": "2026-12-21",
+        "TSLA": "2026-12-21",
+        "VGT": "2026-12-21",
+        "VOO": "2026-12-21",
+        "VST": "2026-12-21",
+        "XLK": "2026-12-21",
+        "^VIX": "2026-12-22"
+      },
+      "latest_observation_date": "2026-12-22"
+    }
+  },
+  "pipeline": {
+    "counts": {
+      "failure": 0,
+      "fallback": 0,
+      "success": 29
+    },
+    "finished_at_utc": "2026-12-23T03:04:26+00:00",
+    "modules": {
+      "discovery_candidates": {
+        "scan_at_utc": "2026-12-23T03:04:11+00:00",
+        "status": "success"
+      },
+      "discovery_history": {
+        "scan_at_utc": "2026-12-23T03:04:11+00:00",
+        "status": "success"
+      },
+      "discovery_mentions": {
+        "scan_at_utc": "2026-12-23T03:04:11+00:00",
+        "status": "success"
+      },
+      "discovery_news": {
+        "scan_at_utc": "2026-12-23T03:02:58+00:00",
+        "status": "success"
+      },
+      "discovery_performance": {
+        "scan_at_utc": "2026-12-23T03:04:11+00:00",
+        "status": "success"
+      },
+      "factor_effectiveness": {
+        "scan_at_utc": "2026-12-23T03:04:23+00:00",
+        "status": "success"
+      },
+      "governance_summary": {
+        "scan_at_utc": "2026-12-23T03:04:11+00:00",
+        "status": "success"
+      },
+      "historical_kg_backtest": {
+        "scan_at_utc": "2026-12-23T03:04:23+00:00",
+        "status": "success"
+      },
+      "historical_market_samples": {
+        "scan_at_utc": "2026-12-23T03:04:23+00:00",
+        "status": "success"
+      },
+      "international_news": {
+        "scan_at_utc": "2026-12-23T03:02:56+00:00",
+        "status": "success"
+      },
+      "kg_fact_events": {
+        "scan_at_utc": "2026-12-23T03:04:14+00:00",
+        "status": "success"
+      },
+      "kg_historical_backtest_readiness": {
+        "scan_at_utc": "2026-12-23T03:04:23+00:00",
+        "status": "success"
+      },
+      "kg_links": {
+        "scan_at_utc": "2026-12-23T03:04:14+00:00",
+        "status": "success"
+      },
+      "kg_metadata": {
+        "scan_at_utc": "2026-12-23T03:04:14+00:00",
+        "status": "success"
+      },
+      "kg_narratives": {
+        "scan_at_utc": "2026-12-23T03:04:14+00:00",
+        "status": "success"
+      },
+      "kg_prediction_log": {
+        "scan_at_utc": "2026-12-23T03:04:14+00:00",
+        "status": "success"
+      },
+      "kg_prediction_v2_log": {
+        "scan_at_utc": "2026-12-23T03:04:14+00:00",
+        "status": "success"
+      },
+      "kg_reactions": {
+        "scan_at_utc": "2026-12-23T03:04:14+00:00",
+        "status": "success"
+      },
+      "lstm_monitor_features": {
+        "scan_at_utc": "2026-12-23T03:04:26+00:00",
+        "status": "success"
+      },
+      "lstm_status": {
+        "scan_at_utc": "2026-12-23T03:04:26+00:00",
+        "status": "success"
+      },
+      "market_event_windows": {
+        "scan_at_utc": "2026-12-23T03:04:13+00:00",
+        "status": "success"
+      },
+      "market_macro": {
+        "scan_at_utc": "2026-12-23T03:02:49+00:00",
+        "status": "success"
+      },
+      "market_prices": {
+        "scan_at_utc": "2026-12-23T03:02:49+00:00",
+        "status": "success"
+      },
+      "official_event_layer": {
+        "scan_at_utc": "2026-12-23T03:04:14+00:00",
+        "status": "success"
+      },
+      "prediction_log": {
+        "scan_at_utc": "2026-12-23T03:04:25+00:00",
+        "status": "success"
+      },
+      "sec_fundamental_observations": {
+        "scan_at_utc": "2026-12-23T03:04:14+00:00",
+        "status": "success"
+      },
+      "sentiment_layer": {
+        "scan_at_utc": "2026-12-23T03:04:13+00:00",
+        "status": "success"
+      },
+      "tsla_focus_news": {
+        "scan_at_utc": "2026-12-23T03:03:05+00:00",
+        "status": "success"
+      },
+      "watchlist_news": {
+        "scan_at_utc": "2026-12-23T03:02:54+00:00",
+        "status": "success"
+      }
+    },
+    "result": "success",
+    "run_id": "20261223T030239+0000"
+  },
+  "schema_version": 1,
+  "scope": "public_repository_confirmed_project_memory",
+  "sources": {
+    "changes": "memory_changelog.csv",
+    "context": "active_context.md",
+    "decisions": "decision_register.csv",
+    "pipeline": "data/cache/metadata.json"
+  }
+}
