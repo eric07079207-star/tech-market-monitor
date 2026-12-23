@@ -30,6 +30,9 @@ from src.project_memory import (  # noqa: E402
 )
 
 
+from src.project_memory_json import export_project_memory_json  # noqa: E402
+
+
 # Use the macOS Traditional Chinese family name rather than the PostScript
 # variant; LibreOffice resolves the family name consistently during export.
 DOC_FONT = "Heiti TC"
@@ -219,6 +222,7 @@ def build_doc() -> Path:
     style_paragraph(source_note, font_size=9)
 
     doc.save(MEMORY_DOCX_FILE)
+    export_project_memory_json()
     return MEMORY_DOCX_FILE
 
 

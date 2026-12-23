@@ -36,6 +36,9 @@ BEA_PAGE_SERIES = {
 TREASURY_SERIES = {
     "DGS2": {"field": "BC_2YEAR", "label": "US 2Y Yield"},
     "DGS10": {"field": "BC_10YEAR", "label": "US 10Y Yield"},
+    "DGS3MO": {"field": "BC_3MONTH", "label": "US 3M Yield"},
+    "DGS5": {"field": "BC_5YEAR", "label": "US 5Y Yield"},
+    "DGS30": {"field": "BC_30YEAR", "label": "US 30Y Yield"},
 }
 
 HTTP_TIMEOUT_SHORT = 8

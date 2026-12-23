@@ -62,6 +62,9 @@ ASSET_GROUPS = {
 FRED_SERIES = {
     "DGS10": "US 10Y Yield",
     "DGS2": "US 2Y Yield",
+    "DGS3MO": "US 3M Yield",
+    "DGS5": "US 5Y Yield",
+    "DGS30": "US 30Y Yield",
     "T10Y2Y": "10Y-2Y Curve",
     "BAMLH0A0HYM2": "High Yield OAS",
     "BAMLC0A0CM": "Investment Grade OAS",
