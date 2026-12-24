@@ -54,7 +54,31 @@ class PriceQualityTests(unittest.TestCase):
         with patch('src.price_quality.expected_session',return_value='2026-12-22'):
             self.assertTrue(needs_refresh({'updated_at_utc':now.isoformat(),'price_quality':{'ready':True,'expected_session':'2026-12-21'}},now))
             self.assertTrue(needs_refresh({'updated_at_utc':now.isoformat(),'price_quality':{'ready':False,'expected_session':'2026-12-22'}},now))
-            self.assertFalse(needs_refresh({'updated_at_utc':now.isoformat(),'price_quality':{'ready':True,'expected_session':'2026-12-22'}},now))
+            self.assertTrue(needs_refresh({'updated_at_utc':now.isoformat(),'price_quality':{'ready':True,'expected_session':'2026-12-22'}},now))
+            self.assertFalse(needs_refresh({'updated_at_utc':now.isoformat(),'price_quality':{'ready':True,'expected_session':'2026-12-22','quality_version':2,'continuity_checked':True}},now))
+
+    def test_fresh_latest_cannot_hide_missing_session(self):
+        rows=frame([('NVDA','2026-12-21',141),('NVDA','2026-12-23',140)])
+        result=price_quality(rows, expected='2026-12-23', symbols=['NVDA'])
+        self.assertFalse(result['ready'])
+        self.assertEqual(result['by_symbol']['NVDA']['status'],'gap')
+        self.assertEqual(result['by_symbol']['NVDA']['missing_sessions'],['2026-12-22'])
+
+    def test_same_latest_retry_repairs_gap_without_splicing(self):
+        old=frame([('NVDA','2026-12-21',141),('NVDA','2026-12-23',140)])
+        recovered=frame([('NVDA','2026-12-21',141),('NVDA','2026-12-22',134),('NVDA','2026-12-23',140)])
+        result,source=choose_histories(old,old,lambda s: recovered,'2026-12-23',symbols=['NVDA'])
+        self.assertEqual(source['NVDA'],'individual_retry')
+        self.assertTrue(price_quality(result,expected='2026-12-23',symbols=['NVDA'])['ready'])
+        failed,source=choose_histories(old,old,lambda s: old,'2026-12-23',symbols=['NVDA'])
+        self.assertEqual(source['NVDA'],'primary_gap_after_retry')
+        self.assertFalse(price_quality(failed,expected='2026-12-23',symbols=['NVDA'])['ready'])
+
+    def test_weekend_holiday_are_not_gaps(self):
+        rows=frame([('NVDA','2026-12-24',141),('NVDA','2026-12-28',140)])
+        result=price_quality(rows,expected='2026-12-28',symbols=['NVDA'])
+        self.assertTrue(result['ready'])
+        self.assertEqual(result['by_symbol']['NVDA']['missing_sessions'],[])
 
     def test_calendar_holiday_and_early_close(self):
         try: import exchange_calendars
