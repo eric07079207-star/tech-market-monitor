@@ -23616,3 +23616,21 @@
 20261223T223626+0000,prediction_log,模型,成功,否,462,2026-12-23T00:00:00+00:00,updated prediction_log.csv,2026-12-23T22:38:11+00:00
 20261223T223626+0000,lstm_monitor_features,模型,成功,否,8,2026-12-23T00:00:00+00:00,updated lstm/lstm_monitor_features.parquet,2026-12-23T22:38:12+00:00
 20261223T223626+0000,lstm_status,模型,成功,否,8,2026-12-23T22:38:12+00:00,updated daily monitor features without overwriting train artifacts,2026-12-23T22:38:12+00:00
+20261224T022727+0000,market_prices,主資料,回退保護,是,122605,2026-12-23T00:00:00+00:00,"daily bars missing/stale: QQQ, XLK, SMH, SOXX, IGV, IYW, VGT, AAPL, MSFT, NVDA, AMD, META, GOOGL, AMZN, TSLA, SPY, VOO, IWM, TLT, HYG, PLTR, CRWD, VST, RKLB, IONQ, OKLO, SOFI, HOOD, TMDX",2026-12-24T02:27:48+00:00
+20261224T022727+0000,market_macro,主資料,成功,是,35176,2026-12-23T00:00:00+00:00,updated macro.parquet,2026-12-24T02:27:48+00:00
+20261224T022727+0000,watchlist_news,新聞,成功,是,120,2026-12-23T22:00:03+00:00,updated news.parquet,2026-12-24T02:27:53+00:00
+20261224T022727+0000,international_news,新聞,成功,否,37,2026-12-24T00:54:09+00:00,updated international_news.parquet,2026-12-24T02:27:55+00:00
+20261224T022727+0000,discovery_news,探索,成功,否,34,2026-12-23T17:48:29+00:00,updated discovery_news.parquet,2026-12-24T02:27:57+00:00
+20261224T022727+0000,tsla_focus_news,專題,成功,否,50,2026-12-23T18:42:00+00:00,updated tsla_keyword_news.parquet,2026-12-24T02:28:05+00:00
+20261224T022727+0000,discovery_candidates,探索,回退保護,否,0,,exception: price freshness guard: retained previous results,2026-12-24T02:28:05+00:00
+20261224T022727+0000,governance_summary,治理,成功,否,4,,updated governance_summary.parquet,2026-12-24T02:28:05+00:00
+20261224T022727+0000,sentiment_layer,情緒,回退保護,否,0,,exception: price freshness guard: retained previous results,2026-12-24T02:28:05+00:00
+20261224T022727+0000,knowledge_graph,知識圖譜,回退保護,否,0,,exception: price freshness guard: retained previous results,2026-12-24T02:28:05+00:00
+20261224T022727+0000,sec_fundamental_observations,基本面,成功,否,10237,2026-08-26T00:00:00+00:00,updated fundamentals/sec_fundamental_observations.parquet,2026-12-24T02:28:05+00:00
+20261224T022727+0000,official_event_layer,知識圖譜,成功,否,3852,2026-10-19T00:00:00+00:00,updated official/official_events.parquet,2026-12-24T02:28:05+00:00
+20261224T022727+0000,historical_market_samples,回測,回退保護,否,0,,exception: price freshness guard: retained previous results,2026-12-24T02:28:05+00:00
+20261224T022727+0000,kg_historical_backtest_readiness,回測,回退保護,否,0,,exception: price freshness guard: retained previous results,2026-12-24T02:28:05+00:00
+20261224T022727+0000,historical_kg_backtest,回測,回退保護,否,0,,exception: price freshness guard: retained previous results,2026-12-24T02:28:05+00:00
+20261224T022727+0000,factor_effectiveness,回測,回退保護,否,0,,exception: price freshness guard: retained previous results,2026-12-24T02:28:05+00:00
+20261224T022727+0000,prediction_log,模型,回退保護,否,0,,exception: price freshness guard: retained previous results,2026-12-24T02:28:05+00:00
+20261224T022727+0000,lstm_monitor_features,模型,回退保護,否,0,,exception: price freshness guard: retained previous results,2026-12-24T02:28:05+00:00
