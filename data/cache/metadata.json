@@ -1,89 +1,67 @@
 {
-  "updated_at_utc": "2026-12-24T02:28:05+00:00",
+  "updated_at_utc": "2026-12-24T03:00:10+00:00",
   "start": "2006-12-24",
   "price_quality": {
     "quality_version": 2,
     "continuity_checked": true,
     "continuity_lookback_sessions": 60,
     "expected_session": "2026-12-23",
-    "checked_at_utc": "2026-12-24T02:28:05.930664+00:00",
+    "checked_at_utc": "2026-12-24T03:00:10.432979+00:00",
     "by_symbol": {
       "QQQ": {
         "latest": "2026-12-23",
-        "status": "gap",
-        "missing_sessions": [
-          "2026-12-22"
-        ]
+        "status": "fresh",
+        "missing_sessions": []
       },
       "XLK": {
         "latest": "2026-12-23",
-        "status": "gap",
-        "missing_sessions": [
-          "2026-12-22"
-        ]
+        "status": "fresh",
+        "missing_sessions": []
       },
       "SMH": {
         "latest": "2026-12-23",
-        "status": "gap",
-        "missing_sessions": [
-          "2026-12-22"
-        ]
+        "status": "fresh",
+        "missing_sessions": []
       },
       "SOXX": {
         "latest": "2026-12-23",
-        "status": "gap",
-        "missing_sessions": [
-          "2026-12-22"
-        ]
+        "status": "fresh",
+        "missing_sessions": []
       },
       "IGV": {
         "latest": "2026-12-23",
-        "status": "gap",
-        "missing_sessions": [
-          "2026-12-22"
-        ]
+        "status": "fresh",
+        "missing_sessions": []
       },
       "IYW": {
         "latest": "2026-12-23",
-        "status": "gap",
-        "missing_sessions": [
-          "2026-12-22"
-        ]
+        "status": "fresh",
+        "missing_sessions": []
       },
       "VGT": {
         "latest": "2026-12-23",
-        "status": "gap",
-        "missing_sessions": [
-          "2026-12-22"
-        ]
+        "status": "fresh",
+        "missing_sessions": []
       },
       "AAPL": {
         "latest": "2026-12-23",
-        "status": "gap",
-        "missing_sessions": [
-          "2026-12-22"
-        ]
+        "status": "fresh",
+        "missing_sessions": []
       },
       "MSFT": {
         "latest": "2026-12-23",
-        "status": "gap",
-        "missing_sessions": [
-          "2026-12-22"
-        ]
+        "status": "fresh",
+        "missing_sessions": []
       },
       "NVDA": {
         "latest": "2026-12-23",
-        "status": "gap",
-        "missing_sessions": [
-          "2026-12-22"
-        ]
+        "status": "fresh",
+        "missing_sessions": []
       },
       "AMD": {
         "latest": "2026-12-23",
-        "status": "gap",
-        "missing_sessions": [
-          "2026-12-22"
-        ]
+        "status": "fresh",
+        "missing_sessions": []
       },
       "META": {
         "latest": "2026-12-23",
@@ -94,45 +72,33 @@
       },
       "GOOGL": {
         "latest": "2026-12-23",
-        "status": "gap",
-        "missing_sessions": [
-          "2026-12-22"
-        ]
+        "status": "fresh",
+        "missing_sessions": []
       },
       "AMZN": {
         "latest": "2026-12-23",
-        "status": "gap",
-        "missing_sessions": [
-          "2026-12-22"
-        ]
+        "status": "fresh",
+        "missing_sessions": []
       },
       "TSLA": {
         "latest": "2026-12-23",
-        "status": "gap",
-        "missing_sessions": [
-          "2026-12-22"
-        ]
+        "status": "fresh",
+        "missing_sessions": []
       },
       "SPY": {
         "latest": "2026-12-23",
-        "status": "gap",
-        "missing_sessions": [
-          "2026-12-22"
-        ]
+        "status": "fresh",
+        "missing_sessions": []
       },
       "VOO": {
         "latest": "2026-12-23",
-        "status": "gap",
-        "missing_sessions": [
-          "2026-12-22"
-        ]
+        "status": "fresh",
+        "missing_sessions": []
       },
       "IWM": {
         "latest": "2026-12-23",
-        "status": "gap",
-        "missing_sessions": [
-          "2026-12-22"
-        ]
+        "status": "fresh",
+        "missing_sessions": []
       },
       "^VIX": {
         "latest": "2026-12-23",
@@ -141,17 +107,13 @@
       },
       "TLT": {
         "latest": "2026-12-23",
-        "status": "gap",
-        "missing_sessions": [
-          "2026-12-22"
-        ]
+        "status": "fresh",
+        "missing_sessions": []
       },
       "HYG": {
         "latest": "2026-12-23",
-        "status": "gap",
-        "missing_sessions": [
-          "2026-12-22"
-        ]
+        "status": "fresh",
+        "missing_sessions": []
       },
       "DX-Y.NYB": {
         "latest": "2026-12-23",
@@ -223,26 +185,7 @@
       }
     },
     "blocked_symbols": [
-      "QQQ",
-      "XLK",
-      "SMH",
-      "SOXX",
-      "IGV",
-      "IYW",
-      "VGT",
-      "AAPL",
-      "MSFT",
-      "NVDA",
-      "AMD",
       "META",
-      "GOOGL",
-      "AMZN",
-      "TSLA",
-      "SPY",
-      "VOO",
-      "IWM",
-      "TLT",
-      "HYG",
       "PLTR",
       "CRWD",
       "VST",
@@ -255,27 +198,27 @@
     ],
     "ready": false,
     "retrieval": {
-      "QQQ": "retained_cache_gap_after_retry",
-      "XLK": "retained_cache_gap_after_retry",
-      "SMH": "retained_cache_gap_after_retry",
-      "SOXX": "retained_cache_gap_after_retry",
-      "IGV": "retained_cache_gap_after_retry",
-      "IYW": "retained_cache_gap_after_retry",
-      "VGT": "retained_cache_gap_after_retry",
-      "AAPL": "retained_cache_gap_after_retry",
-      "MSFT": "retained_cache_gap_after_retry",
-      "NVDA": "retained_cache_gap_after_retry",
-      "AMD": "retained_cache_gap_after_retry",
+      "QQQ": "primary",
+      "XLK": "primary",
+      "SMH": "primary",
+      "SOXX": "primary",
+      "IGV": "primary",
+      "IYW": "primary",
+      "VGT": "primary",
+      "AAPL": "primary",
+      "MSFT": "primary",
+      "NVDA": "primary",
+      "AMD": "primary",
       "META": "retained_cache_gap_after_retry",
-      "GOOGL": "retained_cache_gap_after_retry",
-      "AMZN": "retained_cache_gap_after_retry",
-      "TSLA": "retained_cache_gap_after_retry",
-      "SPY": "retained_cache_gap_after_retry",
-      "VOO": "retained_cache_gap_after_retry",
-      "IWM": "retained_cache_gap_after_retry",
+      "GOOGL": "primary",
+      "AMZN": "primary",
+      "TSLA": "primary",
+      "SPY": "primary",
+      "VOO": "primary",
+      "IWM": "primary",
       "^VIX": "primary",
-      "TLT": "retained_cache_gap_after_retry",
-      "HYG": "retained_cache_gap_after_retry",
+      "TLT": "primary",
+      "HYG": "primary",
       "DX-Y.NYB": "primary",
       "PLTR": "retained_cache_gap_after_retry",
       "CRWD": "retained_cache_gap_after_retry",
@@ -360,11 +303,11 @@
       "max_age_days": 100
     }
   },
-  "price_rows": 122605,
+  "price_rows": 122624,
   "macro_rows": 35176,
-  "pipeline_run_id": "20261224T022727+0000",
-  "pipeline_started_at_utc": "2026-12-24T02:27:27+00:00",
-  "pipeline_finished_at_utc": "2026-12-24T02:28:05+00:00",
+  "pipeline_run_id": "20261224T025938+0000",
+  "pipeline_started_at_utc": "2026-12-24T02:59:38+00:00",
+  "pipeline_finished_at_utc": "2026-12-24T03:00:10+00:00",
   "pipeline_status": "partial",
   "pipeline_success_count": 8,
   "pipeline_fallback_count": 10,
@@ -391,23 +334,23 @@
     "lstm_monitor_features": "fallback"
   },
   "pipeline_module_scan_utc": {
-    "market_prices": "2026-12-24T02:27:48+00:00",
-    "market_macro": "2026-12-24T02:27:48+00:00",
-    "watchlist_news": "2026-12-24T02:27:53+00:00",
-    "international_news": "2026-12-24T02:27:55+00:00",
-    "discovery_news": "2026-12-24T02:27:57+00:00",
-    "tsla_focus_news": "2026-12-24T02:28:05+00:00",
-    "discovery_candidates": "2026-12-24T02:28:05+00:00",
-    "governance_summary": "2026-12-24T02:28:05+00:00",
-    "sentiment_layer": "2026-12-24T02:28:05+00:00",
-    "knowledge_graph": "2026-12-24T02:28:05+00:00",
-    "sec_fundamental_observations": "2026-12-24T02:28:05+00:00",
-    "official_event_layer": "2026-12-24T02:28:05+00:00",
-    "historical_market_samples": "2026-12-24T02:28:05+00:00",
-    "kg_historical_backtest_readiness": "2026-12-24T02:28:05+00:00",
-    "historical_kg_backtest": "2026-12-24T02:28:05+00:00",
-    "factor_effectiveness": "2026-12-24T02:28:05+00:00",
-    "prediction_log": "2026-12-24T02:28:05+00:00",
-    "lstm_monitor_features": "2026-12-24T02:28:05+00:00"
+    "market_prices": "2026-12-24T02:59:50+00:00",
+    "market_macro": "2026-12-24T02:59:50+00:00",
+    "watchlist_news": "2026-12-24T02:59:56+00:00",
+    "international_news": "2026-12-24T02:59:58+00:00",
+    "discovery_news": "2026-12-24T03:00:00+00:00",
+    "tsla_focus_news": "2026-12-24T03:00:09+00:00",
+    "discovery_candidates": "2026-12-24T03:00:09+00:00",
+    "governance_summary": "2026-12-24T03:00:10+00:00",
+    "sentiment_layer": "2026-12-24T03:00:10+00:00",
+    "knowledge_graph": "2026-12-24T03:00:10+00:00",
+    "sec_fundamental_observations": "2026-12-24T03:00:10+00:00",
+    "official_event_layer": "2026-12-24T03:00:10+00:00",
+    "historical_market_samples": "2026-12-24T03:00:10+00:00",
+    "kg_historical_backtest_readiness": "2026-12-24T03:00:10+00:00",
+    "historical_kg_backtest": "2026-12-24T03:00:10+00:00",
+    "factor_effectiveness": "2026-12-24T03:00:10+00:00",
+    "prediction_log": "2026-12-24T03:00:10+00:00",
+    "lstm_monitor_features": "2026-12-24T03:00:10+00:00"
   }
 }
