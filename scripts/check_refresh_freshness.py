@@ -26,9 +26,10 @@ def needs_refresh(metadata: dict, now: datetime | None = None) -> bool:
         return True
     quality = metadata.get("price_quality")
     if quality is not None:
-        from src.price_quality import expected_session
+        from src.price_quality import expected_session, QUALITY_VERSION
         try:
-            return not quality.get("ready") or quality.get("expected_session") != expected_session(current)
+            return (quality.get("quality_version") != QUALITY_VERSION or not quality.get("continuity_checked")
+                    or not quality.get("ready") or quality.get("expected_session") != expected_session(current))
         except Exception:
             return True
     return False

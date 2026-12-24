@@ -858,7 +858,7 @@ if not coverage["ready"]:
         st.json(load_lstm_evaluation())
     with t_system:
         st.subheader("逐檔行情資料品質")
-        st.dataframe(pd.DataFrame.from_dict(coverage["by_symbol"], orient="index").rename(columns={"latest":"觀測日", "status":"狀態"}))
+        st.dataframe(pd.DataFrame.from_dict(coverage["by_symbol"], orient="index").rename(columns={"latest":"觀測日", "status":"狀態", "missing_sessions":"近60交易日缺漏"}))
         st.subheader("總經資料發布週期")
         st.dataframe(pd.DataFrame.from_dict(macro_quality(macro), orient="index"))
         st.caption(f"快取更新：{load_metadata().get('updated_at_utc', '未知')}（非行情日期）")
@@ -2150,7 +2150,7 @@ with tab_research:
 
 with tab_system:
     st.subheader("逐檔行情資料品質")
-    st.dataframe(pd.DataFrame.from_dict(coverage["by_symbol"], orient="index").rename(columns={"latest":"觀測日", "status":"狀態"}))
+    st.dataframe(pd.DataFrame.from_dict(coverage["by_symbol"], orient="index").rename(columns={"latest":"觀測日", "status":"狀態", "missing_sessions":"近60交易日缺漏"}))
     st.subheader("總經資料發布週期")
     st.dataframe(pd.DataFrame.from_dict(macro_quality(macro), orient="index"))
     health_tab, memory_tab, api_tab = st.tabs(["資料健康", "專案記憶", "API 用量與成本"])
