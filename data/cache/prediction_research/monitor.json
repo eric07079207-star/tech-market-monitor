@@ -1,10 +1,15 @@
 {
-  "scanned_at_utc": "2026-12-29T07:38:19.026567+00:00",
+  "scanned_at_utc": "2026-12-29T14:40:37.695861+00:00",
   "source_last_date": "2026-12-28",
   "rows": 768,
   "settled": 496,
-  "waiting": [],
-  "status": "shadow_updated",
+  "waiting": [
+    "1D: cached signal 2026-12-28 is too old for a new next-open prediction",
+    "5D: cached signal 2026-12-28 is too old for a new next-open prediction",
+    "10D: cached signal 2026-12-28 is too old for a new next-open prediction",
+    "20D: cached signal 2026-12-28 is too old for a new next-open prediction"
+  ],
+  "status": "waiting_for_next_close",
   "model_status": "unproven_no_production_promotion",
   "integrity": {
     "unfinished_or_non_session_rows_excluded": 3,
