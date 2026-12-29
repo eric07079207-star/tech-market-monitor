@@ -3,9 +3,9 @@
   "rows": 188,
   "signal_dates": 188,
   "incumbent_accuracy": 0.5638297872340425,
-  "challenger_accuracy": 0.4946808510638298,
-  "accuracy_difference": -0.06914893617021273,
-  "challenger_up_rate": 0.18617021276595744,
+  "challenger_accuracy": 0.4734042553191489,
+  "accuracy_difference": -0.09042553191489361,
+  "challenger_up_rate": 0.06914893617021277,
   "always_up_accuracy": 0.48936170212765956,
   "always_down_accuracy": 0.5106382978723405
 }
