@@ -1,5 +1,5 @@
 {
-  "scanned_at_utc": "2026-12-29T23:11:23.076995+00:00",
+  "scanned_at_utc": "2026-12-30T03:24:45.930789+00:00",
   "source_last_date": "2026-12-29",
   "rows": 800,
   "settled": 528,
@@ -342,7 +342,7 @@
     {
       "horizon": 5,
       "feature": "SMH_ret20",
-      "psi": 1.698615796076695,
+      "psi": 1.6618129100193764,
       "warning": true
     },
     {
@@ -684,7 +684,7 @@
     {
       "horizon": 20,
       "feature": "volume_ratio",
-      "psi": 0.035820791656359464,
+      "psi": 0.036932392848933855,
       "warning": false
     },
     {
