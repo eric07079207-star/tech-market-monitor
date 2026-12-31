@@ -3,12 +3,12 @@
   "feature_version": "lstm-regime-v3",
   "challenger": {
     "status": "usable",
-    "rows": 809,
-    "accuracy": 0.5043263288009888,
-    "balanced_accuracy": 0.5189577965893756,
-    "baseline_accuracy": 0.5302843016069221,
-    "edge_vs_baseline": -0.02595797280593326,
-    "predicted_positive_rate": 0.2595797280593325
+    "rows": 815,
+    "accuracy": 0.505521472392638,
+    "balanced_accuracy": 0.5194194702242846,
+    "baseline_accuracy": 0.5288343558282208,
+    "edge_vs_baseline": -0.0233128834355828,
+    "predicted_positive_rate": 0.26012269938650306
   },
   "incumbent": {
     "status": "usable",
@@ -22,7 +22,7 @@
   "promotion": {
     "promoted": false,
     "reason": "研究隔離：未經樣本外審查，不自動替換既有模型",
-    "evaluated_at_utc": "2026-12-30T03:21:37+00:00"
+    "evaluated_at_utc": "2026-12-31T03:28:41+00:00"
   },
   "promotion_rules": {
     "minimum_edge_vs_majority_baseline": 0.01,
@@ -32,14 +32,14 @@
   "threshold_calibration": {
     "objective": "robust_validation_balanced_accuracy",
     "status": "calibrated",
-    "robust_score": 0.5633738138255663,
-    "balanced_accuracy": 0.5789534410207683,
-    "accuracy": 0.5878712871287128,
-    "temporal_balanced_accuracy_mean": 0.5789060427043728,
-    "temporal_balanced_accuracy_std": 0.041858424354061584,
-    "regime_balanced_accuracy_mean": 0.5529023066284817,
-    "regime_balanced_accuracy_std": 0.03926417168716932,
-    "predicted_positive_rate": 0.5532178217821783,
+    "robust_score": 0.5625353451130972,
+    "balanced_accuracy": 0.578381362706445,
+    "accuracy": 0.5871446229913473,
+    "temporal_balanced_accuracy_mean": 0.5788196748921788,
+    "temporal_balanced_accuracy_std": 0.04348008355649384,
+    "regime_balanced_accuracy_mean": 0.552109513835689,
+    "regime_balanced_accuracy_std": 0.040511289414426374,
+    "predicted_positive_rate": 0.5525339925834364,
     "temporal_block_count": 4,
     "regime_block_count": 5,
     "candidate_min": 0.25,
@@ -66,17 +66,17 @@
       {
         "fold": 3,
         "threshold": 0.48,
-        "rows": 161,
-        "balanced_accuracy": 0.5583333333333333
+        "rows": 162,
+        "balanced_accuracy": 0.5596361185983827
       },
       {
         "fold": 4,
         "threshold": 0.485,
         "rows": 161,
-        "balanced_accuracy": 0.5400127024452207
+        "balanced_accuracy": 0.5346935535090505
       }
     ],
-    "walk_forward_balanced_accuracy_mean": 0.5519911325257052,
+    "walk_forward_balanced_accuracy_mean": 0.550987041607925,
     "regime_threshold_min_rows": 60,
     "regime_thresholds": {
       "強勢反彈／轉折": 0.455,
@@ -93,10 +93,10 @@
         "balanced_accuracy": 0.6021867115222876
       },
       "明顯下跌趨勢": {
-        "rows": 92,
+        "rows": 93,
         "raw_threshold": 0.52,
         "threshold": 0.51,
-        "balanced_accuracy": 0.524024024024024
+        "balanced_accuracy": 0.5222222222222223
       },
       "橫盤／低波動": {
         "rows": 131,
