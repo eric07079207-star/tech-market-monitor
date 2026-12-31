@@ -1,5 +1,5 @@
 {
-  "scanned_at_utc": "2026-12-30T23:21:09.789509+00:00",
+  "scanned_at_utc": "2026-12-31T03:30:59.185329+00:00",
   "source_last_date": "2026-12-30",
   "rows": 832,
   "settled": 552,
@@ -72,7 +72,7 @@
     {
       "horizon": 1,
       "feature": "volume_ratio",
-      "psi": 0.044750715269421364,
+      "psi": 0.04355767029841307,
       "warning": false
     },
     {
@@ -84,7 +84,7 @@
     {
       "horizon": 1,
       "feature": "gap",
-      "psi": 0.2316037296786125,
+      "psi": 0.22782303597541034,
       "warning": false
     },
     {
@@ -276,7 +276,7 @@
     {
       "horizon": 5,
       "feature": "volume_ratio",
-      "psi": 0.04474139692552063,
+      "psi": 0.04354799871209205,
       "warning": false
     },
     {
@@ -288,7 +288,7 @@
     {
       "horizon": 5,
       "feature": "gap",
-      "psi": 0.2315355534101593,
+      "psi": 0.22775054674360712,
       "warning": false
     },
     {
@@ -480,7 +480,7 @@
     {
       "horizon": 10,
       "feature": "volume_ratio",
-      "psi": 0.04470522769191894,
+      "psi": 0.04351182822452365,
       "warning": false
     },
     {
@@ -492,7 +492,7 @@
     {
       "horizon": 10,
       "feature": "gap",
-      "psi": 0.231257997814768,
+      "psi": 0.22747297583745518,
       "warning": false
     },
     {
@@ -684,7 +684,7 @@
     {
       "horizon": 20,
       "feature": "volume_ratio",
-      "psi": 0.0428406153406218,
+      "psi": 0.04175935239685604,
       "warning": false
     },
     {
@@ -696,7 +696,7 @@
     {
       "horizon": 20,
       "feature": "gap",
-      "psi": 0.23421658114490332,
+      "psi": 0.23075940997568162,
       "warning": false
     },
     {
