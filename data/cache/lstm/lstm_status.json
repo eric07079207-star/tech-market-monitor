@@ -7,7 +7,7 @@
   "horizon_days": 20,
   "sequence_length": 60,
   "last_train_at_utc": "2026-11-11T02:37:22+00:00",
-  "last_predict_at_utc": "2027-01-01T03:35:04+00:00",
+  "last_predict_at_utc": "2027-01-02T03:09:25+00:00",
   "last_backtest_at_utc": "2026-11-11T02:37:17+00:00",
   "prediction_rows": 8,
   "backtest_rows": 793,
@@ -23,8 +23,8 @@
   "prediction_date": "2026-12-31 00:00:00+00:00",
   "prediction_target_date": "2027-02-01 00:00:00+00:00",
   "prediction_target_date_type": "exchange_calendar",
-  "monitor_updated_at_utc": "2027-01-01T23:18:31+00:00",
-  "updated_at_utc": "2027-01-01T23:18:31+00:00",
+  "monitor_updated_at_utc": "2027-01-02T03:09:25+00:00",
+  "updated_at_utc": "2027-01-02T03:04:59+00:00",
   "decision_threshold": 0.45,
   "threshold_calibration_source": "validation_only",
   "train_regime_counts": {
@@ -34,7 +34,7 @@
     "明顯下跌趨勢": 470,
     "強勢反彈／轉折": 197
   },
-  "last_challenger_at_utc": "2027-01-01T03:35:04+00:00",
+  "last_challenger_at_utc": "2027-01-02T03:09:25+00:00",
   "last_challenger_version": "lstm-regime-v6-audit",
   "last_challenger_accuracy": 0.505521472392638,
   "last_challenger_edge_vs_baseline": -0.0233128834355828,
